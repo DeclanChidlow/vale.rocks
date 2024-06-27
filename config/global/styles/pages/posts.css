@@ -1,4 +1,4 @@
-#blog-posts {
+#post-items {
 	display: flex;
 	flex-wrap: wrap;
 	gap: 2%;
@@ -42,7 +42,7 @@
 }
 
 #refine-posts {
-	/* Set to display: flex with blogrefine.js */
+	/* Set to display: flex with postsrefine.js */
 	display: none;
 	gap: 2%;
 	margin: 1rem 0;
@@ -67,7 +67,7 @@
 }
 
 @media (max-width: 1000px) {
-	#blog-posts {
+	#post-items {
 		flex-direction: column;
 
 		.post {

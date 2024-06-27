@@ -1,4 +1,4 @@
-title = "Vale.Rocks Blog"
+title = "Vale.Rocks"
 link = "https://vale.rocks"
 description = "A collection of unhinged (yet not completely insane) ramblings."
 
@@ -17,7 +17,7 @@ from_str = "../config/global/elements/navbar.html"
 style = "html"
 
 [[main.block]]
-text = "<span id='section'>Blog</span>"
+text = "<span id='section'>Posts</span>"
 style = "html"
 
 [[main.block]]

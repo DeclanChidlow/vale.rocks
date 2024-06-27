@@ -5,7 +5,7 @@ from_str = "config/global/elements/head.html"
 style = "html"
 
 [[main.block]]
-from_str = "config/pages/blog/head.html"
+from_str = "config/pages/posts/head.html"
 style = "html"
 
 [[main.block]]
@@ -13,7 +13,7 @@ from_str = "config/global/elements/navbar.html"
 style = "html"
 
 [[main.block]]
-from_str = "config/pages/blog/blog.html"
+from_str = "config/pages/posts/posts.html"
 style = "html"
 
 [[main.block]]
