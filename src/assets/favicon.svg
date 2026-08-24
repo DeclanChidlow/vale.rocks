@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+	<style>
+		path {
+			fill: #131111; 
+			@media (prefers-color-scheme: dark) {
+				fill: #ffead1;
+			}
+		}
+	</style>
+	<defs>
+		<filter id="blur" width="1.5" height="1" x="0" y="0">
+			<feGaussianBlur stdDeviation="50 0"/>
+		</filter>
+	</defs>
+  <path d="M275-252 108 219H-37l-168-471h130L11 33l26 93 25-92 88-286z" style="filter:url(#blur);opacity:.75" transform="translate(459 519)scale(1.155)"/>
+  <path d="M777 228 584 772H417L223 228h150l99 329 30 107 29-105 101-331z"/>
+</svg>
