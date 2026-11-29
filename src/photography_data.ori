@@ -3,6 +3,9 @@ functions/validate-schema.js(photography-schema.yaml/)(photography)
 	...photo
 	type: "photo"
 	file_name: Origami.basename(fileName)
+	...((photo.game || photo.tags) ? {
+		tags: [...(photo.tags ?? []), ...(photo.game ? ["gaming"] : [])]
+	} : {})
 })
 → (_) => Tree.sort(_, (photo) => photo.pub_time)
 → (_) => Tree.mapExtension(_, ".md->.html", {

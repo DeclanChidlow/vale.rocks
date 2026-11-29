@@ -10,6 +10,17 @@ patternProperties:
       - alt_text
       - pub_time
     additionalProperties: false
+    if:
+      properties:
+        game:
+          const: true
+      required:
+        - game
+    then: {}
+    else:
+      properties:
+        version: false
+        platform: false
     properties:
       image:
         type: string
@@ -30,6 +41,11 @@ patternProperties:
       location:
         type: string
         description: Where the photo was taken or what game it was taken in.
+      tags:
+        type: array
+        items:
+          type: string
+        description: List of tags for the photo.
       camera:
         type: string
         minLength: 1
