@@ -31,7 +31,7 @@
 			</div>
 		</header>
 
-		<p>${ item.description }</p>
+		<p>${ item.description }${ item.game ? ` Photograph taken in the video game <em>${ item.location }</em>.` : '' }</p>
 		<img src="${ item.image }" alt="${ item.alt_text }" />
 	</article>
 `
