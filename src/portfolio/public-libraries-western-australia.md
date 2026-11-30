@@ -20,7 +20,7 @@ We started with in-depth client consultations, moving from wireframes to **Figma
 
 The natural choice for this content-driven site, which would be managed by non-technical staff, was **WordPress**. We built the theme from the ground up, embracing WordPress's **block theme** functionality and using **Tailwind CSS** for design consistency and efficient collaboration. I specifically developed a custom **WordPress plugin** using **PHP** to handle custom post types for news, events, and workshops, ensuring the site could effectively fit PLWA's needs.
 
-<figure>
+<figure class="long">
 <img src="/assets/portfolio/public-libraries-western-australia/new-site.avif" alt="A modern looking website. At the top is a simple orange navigation menu with dropdown icons, followed by a hero image, some stats, an about section, a map plotting libraries, a horizontal list of news articles, and a large orange footer linking to all the major pages on the site.">
 <figcaption>The modernised site after we redesigned it.</figcaption>
 </figure>

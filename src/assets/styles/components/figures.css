@@ -121,9 +121,8 @@ figcaption {
 
 .blur {
 	position: absolute;
-	inset: 0;
+	inset: calc(var(--narrow-margin) * -1);
 	z-index: -1;
-	scale: 1.05;
 	filter: blur(1rem);
 	background-size: cover;
 	background-repeat: no-repeat;

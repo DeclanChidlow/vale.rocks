@@ -271,6 +271,9 @@
   release_year: 2016
 - title: Moana
   release_year: 2016
+- title: Trolls
+  release_year: 2016
+  notes: I am keenly aware that I watched this film at some point, however I have no recollection of it. This reality scares me.
 - title: "Odd Squad: The Movie"
   release_year: 2016
 - title: What Comes Next Is the Future
@@ -514,6 +517,7 @@
   release_year: 2010
 - title: Scooby-Doo! Curse of the Lake Monster
   release_year: 2010
+  notes: In my opinion this is the worst Scooby-Doo film.
 - title: Iron Man 2
   release_year: 2010
 - title: Percy Jackson and the Lightning Thief
@@ -848,6 +852,8 @@
   watches:
     - date: 2024-10-05
       format: Streaming
+- title: Home Alone 3
+  release_year: 1997
 - title: Starship Troopers
   release_year: 1997
   watches:

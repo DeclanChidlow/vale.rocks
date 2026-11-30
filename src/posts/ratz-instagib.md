@@ -67,6 +67,6 @@ You will surely be thrashed starting out, but there is a common degree of sports
 
 The game is cheap ([especially on sale](https://steamdb.info/app/338170/)), takes up a sneeze of storage space, is well optimised, allowing it to run on even weak computers, and can be bought in a multi-pack so you can share it with your friends.
 
-<iframe src="https://store.steampowered.com/widget/338170/" frameborder="0" width="100%" height="190" style="color-scheme:light;"></iframe>
+<iframe src="https://store.steampowered.com/widget/338170/" width="100%" style="color-scheme: light; block-size: 200px;"></iframe>
 
 Move sporadically, think quick, and keep me guessing when I see you online.
