@@ -78,11 +78,11 @@ Despite very little in the way of a <abbr title="Heads-Up Display">HUD</abbr> --
 
 One _must_ descend the steps into a [flow state](/posts/the-flow-state) where instinct and primal analysis take precedence over such slow mental operations as 'thinking'. <span class="hyper-demon-title">Hyper Demon</span> is addictive in the same way that [Ratz Instagib](/posts/ratz-instagib) is. It is as much about the game as it is about the state of consciousness one finds themself in. The game pushes you to play well, with a leaderboard front-and-centre and the ability to place 'Par' on the screen -- that being the difference between your current score and your best at the present point in the run. The full replay system (perhaps the best I've ever seen in a game) encourages sharing impressive moments or runs, which only makes improving more desirable.
 
-If you're dubious of your stomach and conflicted on if the delirium of drinking poison is for you, there exists a free, player-versus-player version: [<span class="hyper-demon-title">Hyper Demon PVP</span>](https://hyprd.mn/pvp). If killing divine powers wasn't enough, one can now kill their fellow man in the same stroboscopic environment, laced with smiteful effect.
+If you're dubious of your stomach and conflicted on if the delirium of hyperactive demonry is for you, there exists a free, player-versus-player version: [<span class="hyper-demon-title">Hyper Demon PVP</span>](https://hyprd.mn/pvp). If killing divine powers wasn't enough, one can now kill their fellow man in the same stroboscopic environment, laced with smiteful effect.
 
 ---
 
-<span class="hyper-demon-title">Hyper Demon</span> isn't too costly -- often on sale for cheaper than a tab -- and is sure to be an experience. Submit yourself to it; exhaust yourself with élan.
+<span class="hyper-demon-title">Hyper Demon</span> isn't too costly -- often on sale for cheaper than a tab -- and is sure to be an experience. You're supporting an independent developer, and it runs on a custom engine that performs brilliantly, so poor hardware is no excuse. Submit yourself to it; exhaust yourself with élan.
 
 <iframe src="https://store.steampowered.com/widget/1743850/" width="100%" style="color-scheme: light; block-size: 200px;"></iframe>
 
