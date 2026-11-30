@@ -2,11 +2,14 @@
 .footnote-button {
 	color: inherit;
 	text-decoration: underline 0.08rem light-dark(var(--cyan), var(--blue));
-	-webkit-text-decoration-line: underline;
-	-webkit-text-decoration-color: light-dark(var(--cyan), var(--blue));
 	text-decoration-skip-ink: none;
+	text-decoration-skip-spaces: none;
 	text-underline-offset: 0.25rem;
 	word-break: break-word;
+
+	&:visited {
+		text-decoration-color: var(--magenta);
+	}
 
 	&:hover,
 	&:active {

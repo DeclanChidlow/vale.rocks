@@ -57,7 +57,7 @@
 	}
 
 	@media (min-width: 45rem) {
-		.readable figure:not(.left, .right) {
+		.readable figure:not(.left, .right, .shorter) {
 			inline-size: clamp(calc(100% + 2.5rem), calc(100% + 2.5rem + (100cqi - 45rem) * 0.28), calc(100% + 10.5rem));
 			margin-inline-start: -1rem;
 		}
