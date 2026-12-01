@@ -307,8 +307,15 @@ hr {
 	background: var(--bright_grey);
 }
 
-mark,
+mark {
+	background: light-dark(var(--yellow), oklch(from var(--yellow) calc(l - 0.4) c h));
+	color: currentColor;
+	margin-inline: -0.2rem;
+	padding-inline: 0.2rem;
+}
+
 ::search-text {
+	/* Exact duplicate of mark styling above, because there is a Firefox bug that causes the mark styling not to apply if the two selectors are used together. */
 	background: light-dark(var(--yellow), oklch(from var(--yellow) calc(l - 0.4) c h));
 	color: currentColor;
 	margin-inline: -0.2rem;
