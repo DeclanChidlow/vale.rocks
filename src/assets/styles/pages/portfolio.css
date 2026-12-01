@@ -24,7 +24,7 @@ main > div {
 
 	@media (max-width: 45rem) {
 		margin-block-start: -6rem;
-		margin-inline: -0.8rem;
+		margin-inline: calc(var(--narrow-margin) * -1);
 		margin-block-end: 0;
 		min-block-size: calc(100vb - 3rem);
 	}
@@ -160,7 +160,7 @@ section#tools-and-technologies {
 		display: flex;
 		overflow: hidden;
 		gap: var(--gap);
-		margin-inline: -0.8rem;
+		margin-inline: calc(var(--narrow-margin) * -1);
 		position: relative;
 		opacity: var(--opacity);
 
@@ -197,7 +197,7 @@ section#tools-and-technologies {
 		}
 
 		@media (min-width: 45rem) {
-			margin-inline: -3rem;
+			margin-inline: calc(var(--wide-margin) * -1);
 
 			&::before,
 			&::after {

@@ -4,7 +4,7 @@ footer {
 	gap: 1rem;
 	margin-block-start: 5rem;
 	margin-inline: -3rem;
-	padding-inline: 3rem;
+	padding-inline: var(--wide-margin);
 	padding-block-end: calc(env(safe-area-inset-bottom) + 3rem);
 	font-size: 0.9rem;
 	background: linear-gradient(transparent, light-dark(var(--bright_yellow), var(--grey)) 75%);
@@ -48,12 +48,17 @@ footer {
 		a::after {
 			display: none;
 		}
+
+		p {
+			font-weight: bold;
+		}
 	}
 
 	.breadcrumbs ol {
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: right;
+		font-weight: bold;
 		margin: 0;
 
 		li {
@@ -71,7 +76,7 @@ footer {
 		}
 
 		a {
-			color: light-dark(var(--magenta), var(--green));
+			color: currentColor;
 		}
 	}
 
@@ -91,10 +96,11 @@ footer {
 		}
 	}
 
-	.footer-top a,
+	.footer-top nav ul a,
 	.footer-bottom p a {
-		color: light-dark(var(--red), var(--yellow));
+		color: light-dark(var(--indigo), var(--yellow));
 		text-decoration: none;
+		font-weight: 600;
 
 		&:hover {
 			opacity: 0.6;
@@ -113,8 +119,8 @@ footer {
 	}
 
 	@media (max-width: 45rem) {
-		margin-inline: -0.8rem;
-		padding-inline: 0.8rem;
+		margin-inline: calc(var(--narrow-margin) * -1);
+		padding-inline: var(--narrow-margin);
 		gap: 0;
 
 		.footer-top {
@@ -123,10 +129,18 @@ footer {
 
 			h2 {
 				block-size: auto;
-				font-size: 3rem;
-				inline-size: 21rem;
-				margin-inline: auto;
+				inline-size: 100%;
+				font-size: clamp(2rem, 13vw, 6rem);
+				line-height: 1;
+				margin-inline: 0;
 				margin-block-end: 1rem;
+				white-space: nowrap;
+
+				&::before {
+					inset-inline: 0;
+					text-align: center;
+					overflow: hidden;
+				}
 			}
 		}
 
@@ -162,11 +176,5 @@ footer {
 		.footer-bottom ul {
 			display: none;
 		}
-	}
-}
-
-@media (max-width: 26rem) {
-	.footer-top h2 {
-		display: none;
 	}
 }

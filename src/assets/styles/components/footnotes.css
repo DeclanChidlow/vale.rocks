@@ -59,7 +59,7 @@
 	box-shadow: 0 0.5rem 2rem rgb(0, 0, 0, 0.5);
 
 	@media (max-width: 45rem) {
-		inset-inline-start: 0.8rem;
+		inset-inline-start: var(--narrow-margin);
 	}
 
 	> * + * {
