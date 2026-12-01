@@ -31,7 +31,7 @@
 	z-index: 1000;
 
 	@media (max-width: 45rem) {
-		padding-inline-start: 0.8rem;
+		padding-inline-start: var(--narrow-margin);
 		padding-inline-end: 0.3rem;
 
 		&:has(.toc-button) {
@@ -164,7 +164,7 @@
 
 				@media (max-width: 45rem) {
 					margin-block: 4rem;
-					margin-inline: 0.8rem;
+					margin-inline: var(--narrow-margin);
 					text-align: center;
 				}
 			}

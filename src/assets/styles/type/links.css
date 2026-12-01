@@ -8,7 +8,7 @@
 	word-break: break-word;
 
 	&:visited {
-		text-decoration-color: var(--magenta);
+		text-decoration-color: var(--bright_indigo);
 	}
 
 	&:hover,

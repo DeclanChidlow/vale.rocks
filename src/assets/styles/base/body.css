@@ -33,6 +33,9 @@ html {
 	--cyan: oklch(71.2% 0.112 198.7);
 	--bright_cyan: oklch(78.3% 0.118 198.5);
 
+	--indigo: oklch(0.4622 0.18 291.3);
+	--bright_indigo: oklch(0.5517 0.2714 291.3);
+
 	--magenta: oklch(61.2% 0.21 5.4);
 	--bright_magenta: oklch(63.5% 0.2 4.8);
 

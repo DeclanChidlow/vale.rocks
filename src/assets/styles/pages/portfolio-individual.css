@@ -12,7 +12,7 @@
 }
 
 .article-wrapper {
-	margin-inline-start: 3rem;
+	margin-inline-start: var(--wide-margin);
 	inline-size: 100%;
 
 	header {
@@ -42,8 +42,8 @@
 			inset-block-start: 0;
 			inline-size: calc(100% + 6rem);
 			block-size: calc(100% + 20rem);
-			margin-block: -16rem -3rem;
-			margin-inline-start: -3rem;
+			margin-block: -16rem calc(var(--wide-margin) * -1);
+			margin-inline-start: calc(var(--wide-margin) * -1);
 			background: linear-gradient(var(--header_background), transparent);
 			z-index: -1;
 		}
