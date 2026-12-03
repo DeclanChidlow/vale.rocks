@@ -40,6 +40,15 @@ footer {
 			gap: 1rem;
 			inline-size: fit-content;
 		}
+
+		.tool-footer {
+			gap: 0;
+
+			&::after {
+				content: "\00A0↗" / " (External)";
+				font-size: 0.8rem;
+			}
+		}
 	}
 
 	.footer-bottom {

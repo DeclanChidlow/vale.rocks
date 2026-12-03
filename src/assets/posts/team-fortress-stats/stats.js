@@ -40,14 +40,5 @@ export default async (stats, command, argument) => {
 			return (data[`${argument}.accum.iNumberOfKills`]?.value / (data[`${argument}.accum.iPlayTime`]?.value / 3600)).toFixed(1);
 		case "share":
 			return `${((data[`${argument}.accum.iPlayTime`]?.value / sum(data, "iPlayTime")) * 100).toFixed(1)}%`;
-		case "modeTotal": {
-			let total = 0;
-			for (const [key, entry] of Object.entries(data)) {
-				if (key.startsWith(`${argument}_`) && key.endsWith(".accum.iPlayTime")) {
-					total += entry.value;
-				}
-			}
-			return total;
-		}
 	}
 };

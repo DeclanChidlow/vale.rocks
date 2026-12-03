@@ -1,0 +1,85 @@
+.weapon-reviews {
+	--weapon-icon-size: 6rem;
+
+	.weapon-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+		gap: 1rem;
+		margin-block: 1rem 3rem;
+	}
+
+	.weapon-card {
+		display: flex;
+		flex-direction: column;
+		gap: 0.5rem;
+		padding: 1rem;
+		background: light-dark(oklch(from var(--white) l c h / 0.2), oklch(from var(--dark_grey) l c h / 0.3));
+		border: 0.05rem solid light-dark(transparent, var(--grey));
+		break-inside: avoid;
+	}
+
+	.weapon-card-header {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+	}
+
+	.weapon-name {
+		margin: 0;
+		font-size: 1.05rem;
+		font-weight: 700;
+		line-height: 1.15;
+		overflow-wrap: anywhere;
+	}
+
+	.weapon-meta {
+		font-size: 0.8rem;
+	}
+
+	.weapon-icon {
+		--icon-width: var(--weapon-icon-size);
+		inline-size: var(--icon-width);
+		block-size: calc(var(--icon-width) * 0.75);
+		background-image: url(/assets/posts/team-fortress-stats/weapon-spritesheet.avif);
+		background-size: calc(16 * var(--icon-width)) auto;
+		background-position: calc(var(--sprite-x, 0) * var(--icon-width) * -1) calc(var(--sprite-y, 0) * var(--icon-width) * 0.75 * -1);
+
+		&.small {
+			--icon-width: 2rem;
+			background-size: calc(32 * var(--icon-width)) auto;
+			background-position: calc(var(--sprite-x, 0) * var(--icon-width) * -1) calc(var(--sprite-y, 0) * var(--icon-width) * -0.75 - var(--icon-width) * 15);
+		}
+	}
+
+	.weapon-variants {
+		font-size: 0.85rem;
+	}
+
+	.weapon-variant-list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem 0.75rem;
+		margin-block-start: 1rem;
+		margin-inline: 0;
+	}
+
+	.weapon-variant {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5ch;
+		max-inline-size: 100%;
+		margin: 0;
+
+		span {
+			margin: 0;
+		}
+	}
+
+	@media (max-width: 45rem) {
+		--weapon-icon-size: 4.5rem;
+
+		.weapon-grid {
+			grid-template-columns: 1fr;
+		}
+	}
+}
