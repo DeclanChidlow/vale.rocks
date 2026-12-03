@@ -1,0 +1,135 @@
+# legacy_tracking is my map play time from prior to the October 16th, 2026 tracking fix.
+
+payload:
+  - name: Badwater Basin
+    file: pl_badwater
+    legacy_tracking: 73864
+    notes: Such a fun and solid map.
+  - name: Upward
+    file: pl_upward
+    legacy_tracking: 71823
+    notes: I'd argue Upward is the best map in the game. I don't think I've *ever* had a bad match.
+  - name: Frontier
+    file: pl_frontier_final
+    legacy_tracking: 54011
+    notes: At no point is it too chokepointy, yet there are great positions to hold during defense. Really well balanced.
+  - name: Barnblitz
+    file: pl_barnblitz
+    legacy_tracking: 39320
+    notes: Barnblitz last is an experience that cannot be conveyed by any medium other than first-hand experience.
+  - name: Thunder Mountain
+    file: pl_thundermountain
+    legacy_tracking: 33187
+  - name: Gold Rush
+    file: pl_goldrush
+    legacy_tracking: 17567
+  - name: Hoodoo
+    file: pl_hoodoo_final
+    legacy_tracking: 16071
+
+payload_race:
+  - name: Hightower
+    file: plr_hightower
+    legacy_tracking: 10065
+  - name: Nightfall
+    file: plr_nightfall_final
+    legacy_tracking: 534
+  - name: Pipeline
+    file: plr_pipeline
+    legacy_tracking: 467
+
+control_points:
+  - name: Dustbowl
+    file: cp_dustbowl
+    legacy_tracking: 70535
+    notes: A narrow mess comprised exclusively of chokepoints that, from a map design perspective, hasn't held up great. From the perspective of stupid fun, though? A great map.
+  - name: Mountain Lab
+    file: cp_mountainlab
+    legacy_tracking: 4747
+  - name: Steel
+    file: cp_steel
+    legacy_tracking: 4586
+  - name: Egypt
+    file: cp_egypt_final
+    legacy_tracking: 3490
+  - name: Gorge
+    file: cp_gorge
+    legacy_tracking: 2960
+  - name: Foundry
+    file: cp_foundry
+    legacy_tracking: 2868
+  - name: Gravel Pit
+    file: cp_gravelpit
+    legacy_tracking: 2866
+  - name: Junction
+    file: cp_junction_final
+    legacy_tracking: 2674
+  - name: Mann Manor
+    file: cp_manor_event
+    legacy_tracking: 1348
+  - name: Badlands
+    file: cp_badlands
+    legacy_tracking: 1336
+  - name: Gullywash
+    file: cp_gullywash_final1
+    legacy_tracking: 745
+  - name: Yukon
+    file: cp_yukon_final
+    legacy_tracking: 675
+  - name: Well
+    file: cp_well
+    legacy_tracking: 570
+    notes: I don't feel this map has held up great. It feels very disstructured.
+  - name: Fastlane
+    file: cp_fastlane
+    legacy_tracking: 474
+  - name: Freight
+    file: cp_freight_final1
+    legacy_tracking: 170
+  - name: Coldfront
+    file: cp_coldfront
+    legacy_tracking: 152
+  - name: Snakewater
+    file: cp_snakewater
+    notes: Genuinely once had an over-90-minute game (and I joined part-way through). It was just stalemate after stalemate until my team finally managed to triumph. I managed to get 151 points and dished out some 16,507 damage as battle engie before the game finally concluded. It was the banter with the enemy team which made the game. We'd been at it so long that we were all friends by the final conclusion.
+
+king_of_the_hill:
+  - name: Harvest
+    file: koth_harvest_final
+    legacy_tracking: 11755
+    notes: A lovely amount of verticality that remains accessible to non-movement classes, as not to feel unreasonable. Snipers can really ruin a match, though.
+  - name: Sawmill
+    file: koth_sawmill
+    legacy_tracking: 5181
+  - name: Lakeside
+    file: koth_lakeside_final
+    legacy_tracking: 4184
+  - name: Nucleus
+    file: koth_nucleus
+    legacy_tracking: 3822
+  - name: Kong King
+    file: koth_king
+    legacy_tracking: 3544
+  - name: Viaduct
+    file: koth_viaduct
+    legacy_tracking: 3287
+  - name: Badlands
+    file: koth_badlands
+    legacy_tracking: 1680
+
+capture_the_flag:
+  - name: 2Fort
+    file: ctf_2fort
+    legacy_tracking: 16718
+    notes: Certainly fun, but most of my play time has been on matches that will never end.
+  - name: Turbine
+    file: ctf_turbine
+    legacy_tracking: 1712
+  - name: Double Cross
+    file: ctf_doublecross
+    legacy_tracking: 1189
+
+special_delivery:
+  - name: Doomsday
+    file: sd_doomsday
+    legacy_tracking: 429

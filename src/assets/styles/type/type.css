@@ -252,6 +252,10 @@ li {
 		margin-block-start: 0.5rem;
 	}
 
+	blockquote {
+		margin-inline-start: 0.5rem;
+	}
+
 	&::marker {
 		font-size: 0.9rem;
 	}

@@ -1,0 +1,1357 @@
+weapons:
+  - name: Baby Face's Blaster
+    classes:
+      - class: Scout
+        slot: Primary
+        review: "I like the snowball effect in concept, but I'm flippant with my lives as Scout to the point that I rarely get to reap the benefits, which generally makes it a downgrade for me."
+    availability: Craft
+    sprite: 0
+  - name: Back Scatter
+    classes:
+      - class: Scout
+        slot: Primary
+        review: "Great in the specific situation that I'm being a flanking annoyance, but too situational for general use outside of that."
+    availability: Craft
+    sprite: 1
+  - name: Force-a-Nature
+    classes:
+      - class: Scout
+        slot: Primary
+        review: "My favourite Scout primary simply for the mobility benefit. The way I play Scout is generally by getting right up in people's faces and then quickly blasting them, which is a play style the Force-a-Nature complements beautifully."
+    availability: Unlock
+    sprite: 2
+  - name: Scattergun
+    classes:
+      - class: Scout
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 3
+  - name: Shortstop
+    classes:
+      - class: Scout
+        slot: Primary
+        review: "If the shove was quicker and more impactful, I could see this being a fun weapon, but it isn't worth trading the power of a Scattergun for a glorified secondary."
+    availability: Craft
+    sprite: 4
+  - name: Soda Popper
+    classes:
+      - class: Scout
+        slot: Primary
+        review: "I'm yet to find a situation where Hype mode is actually of value to me as a player. Yes, it is fun, but it doesn't actually help much with achieving the objective."
+    availability: Craft
+    sprite: 5
+  - name: Bonk! Atomic Punch
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "Generally just not much to play against, so I don't typically use it. The exception is when drawing fire from an enemy sentry so my team can destroy it."
+    availability: Unlock
+    sprite: 6
+  - name: Crit-a-Cola
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "Not bad for getting a specific pick if planned well, but almost always a condemnation to death after making that first shot and being Marked-for-Death."
+    availability: Craft
+    sprite: 7
+  - name: Flying Guillotine
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "Despite being thrown and thus usable at range, it is awkward and projectile-based, such that I can rarely hit distant enemies moving anything more than in a straight line. When I do use it, it is more often than not close range, almost like a melee weapon. Otherwise it isn't terrible for finishing fleeing enemies who move predictably."
+    availability: Promotional/Craft
+    sprite: 8
+  - name: Mad Milk
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "Serves a bit of actual utility for my team, which is nice given how selfish Scout generally is as a class."
+    availability: Craft
+    sprite: 9
+    variants:
+      - name: Mutated Milk
+        type: Reskin
+        availability: Uncrate
+        sprite: 0
+  - name: Pistol
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: ""
+      - class: Engineer
+        slot: Secondary
+        review: ""
+    availability: Stock
+    sprite: 10
+    variants:
+      - name: Lugermorph
+        type: Reskin
+        availability: Promotional
+        sprite: 1
+      - name: C.A.P.P.E.R
+        type: Reskin
+        availability: Uncrate
+        sprite: 2
+  - name: Pretty Boy's Pocket Pistol
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "I find Scout's pistols most useful as finishing tools, so while losing some clip size is a shame, being able to get bullets into a fleeing enemy before they get away is valuable, as is making back a small bit of health at the conclusion of a fight."
+    availability: Craft
+    sprite: 11
+  - name: Winger
+    classes:
+      - class: Scout
+        slot: Secondary
+        review: "As much as I enjoy the added movement options, the tiny clip does make it a poor finishing tool."
+    availability: Craft
+    sprite: 12
+  - name: Atomizer
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Useful for getting to the objective, but the worse damage and slow weapon switching make it unviable around an actual battle. If I'm close enough for the air mini-crit, I'd usually be better off using my primary for a meat shot."
+    availability: Craft
+    sprite: 13
+  - name: Bat
+    classes:
+      - class: Scout
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 14
+    variants:
+      - name: Batsaber
+        type: Reskin
+        availability: Uncrate
+        sprite: 3
+  - name: Boston Basher
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Great for filling ÜberCharge, but otherwise rather annoying given TF2's interesting melee detection."
+    availability: Craft
+    sprite: 15
+    variants:
+      - name: Three-Rune Blade
+        type: Reskin
+        availability: Promotional/Craft
+        sprite: 4
+  - name: Candy Cane
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "The health drop is more often than not irretrievable or lost to the enemy. In exchange, one gets to enjoy being absolutely decimated by explosive damage. Not a worthy trade in my opinion."
+    availability: Craft
+    sprite: 16
+  - name: Fan O'War
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Really powerful if playing with teammates who understand to target your pick."
+    availability: Promotional/Craft
+    sprite: 17
+  - name: Holy Mackerel
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Big fan of hitting people with a fish or Spy's arm. Brilliant stuff."
+    availability: Craft
+    sprite: 18
+    variants:
+      - name: Unarmed Combat
+        type: Reskin
+        availability: Craft
+        sprite: 5
+  - name: Sandman
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Losing max health is just too much of a downside for such a situational benefit to justify using the Sandman in almost every situation."
+    availability: Unlock
+    sprite: 19
+  - name: Sun-on-a-Stick
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "Valuable if paired with a capable Pyro, but for such a thing to occur in a pub is unrealistic. More realistically, it is useful when up against a gaggle of Pyros."
+    availability: Promotional/Craft
+    sprite: 20
+  - name: Wrap Assassin
+    classes:
+      - class: Scout
+        slot: Melee
+        review: "I prefer it to the Sandman for getting bleed in on an enemy. Particularly as an opener on enemy Snipers to ruin their aim."
+    availability: Craft
+    sprite: 21
+  - name: Air Strike
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 22
+  - name: Beggar's Bazooka
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 23
+  - name: Black Box
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "I love the health regeneration when hitting shots. Weapons that reward success, like the Black Box, have this momentum that is so much fun to ride."
+    availability: Craft
+    sprite: 24
+  - name: Cow Mangler 5000
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "I just really don't enjoy using it."
+    availability: Craft
+    sprite: 25
+  - name: Direct Hit
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "I do not have the aim to wield this weapon. I'll only use it to deal with an Engie nest from a distance, though the Demoman is usually superior there."
+    availability: Unlock
+    sprite: 26
+  - name: Liberty Launcher
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "Really good for effectively getting over to the person who is going to kill you. It is a bit of a war of attrition regarding ammo, as the damage is so much less. You have to hope you can get in earlier shots on an unsuspecting enemy or that they miss."
+    availability: Craft
+    sprite: 27
+  - name: Original
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "I much prefer the centre firing rocket. Yes, I'm aware people think it looks like a penis."
+    availability: Promotional/Craft
+    sprite: 28
+  - name: Rocket Jumper
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: "The trolldier classic. Unfortunately, I am a poor trolldier. Outside of Market Gardening, the Rocket Jumper is just too much of a trade-off to choose. Soldier's secondaries just don't justify forgoing a proper rocket launcher."
+    availability: Craft
+    sprite: 29
+  - name: Rocket Launcher
+    classes:
+      - class: Soldier
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 30
+  - name: B.A.S.E. Jumper
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: ""
+      - class: Demoman
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 31
+  - name: Battalion's Backup
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "Great against a Kritzkrieg-wielding Medic."
+    availability: Craft
+    sprite: 32
+  - name: Buff Banner
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "Most useful with a capable, objective-focused team. That is to say that it is rarely optimal in pubs."
+    availability: Unlock
+    sprite: 33
+  - name: Concheror
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "Much more useful in pub matches than the Buff Banner and the faster charging speed means that deadly random crits feel much less debilitating."
+    availability: Promotional/Craft
+    sprite: 34
+  - name: Gunboats
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "Especially as someone who isn't great at rocket jumping, I appreciate the reduction in self-damage."
+    availability: Craft
+    sprite: 35
+  - name: Mantreads
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "Perhaps useful if up against a Pyro or if Übering into a sentry where knockback is a problem, but otherwise less useful than other secondaries."
+    availability: Craft
+    sprite: 36
+  - name: Panic Attack
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: ""
+      - class: Pyro
+        slot: Secondary
+        review: ""
+      - class: Heavy
+        slot: Secondary
+        review: "The best pick for playing Fat Scout. It is hard to drain your health before you can get off multiple shots when up close and personal."
+      - class: Engineer
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 37
+  - name: Reserve Shooter
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: ""
+      - class: Pyro
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 38
+  - name: Righteous Bison
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "In a departure from other retro-futuristic weapons, the Bison is genuinely a pretty good secondary, especially against a group of enemies thanks to penetration."
+    availability: Promotional/Craft
+    sprite: 39
+  - name: Shotgun
+    classes:
+      - class: Soldier
+        slot: Secondary
+        review: "I find Soldier's other secondaries to have much greater utility for my team."
+      - class: Pyro
+        slot: Secondary
+        review: ""
+      - class: Heavy
+        slot: Secondary
+        review: "Almost never my chosen pick for Heavy, given the added utility of his other secondaries."
+      - class: Engineer
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 40
+  - name: Disciplinary Action
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: "I love helping my team's Heavies get to the front line quickly."
+    availability: Craft
+    sprite: 41
+  - name: Equalizer
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: "I generally dislike weapons where having low health is rewarded, even knowing it also comes with additional downsides."
+    availability: Unlock
+    sprite: 42
+  - name: Escape Plan
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: "I dislike the weapon for the same reason I dislike the Equalizer."
+    availability: Craft
+    sprite: 43
+  - name: Half-Zatoichi
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: "Just too awkward to use to justify the risk of taking damage for unsheathing it."
+      - class: Demoman
+        slot: Melee
+        review: ""
+    availability: Promotional/Craft
+    sprite: 44
+  - name: Market Gardener
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: "The Market Gardener is really good for swinging at the air vaguely near where an enemy was before I missed them on the descent."
+    availability: Craft
+    sprite: 45
+  - name: Pain Train
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: ""
+      - class: Demoman
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 46
+  - name: Shovel
+    classes:
+      - class: Soldier
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 47
+  - name: Backburner
+    classes:
+      - class: Pyro
+        slot: Primary
+        review: "To trade-off air blasting is rarely a worthy deal, so for a weapon as situational as the Backburner, it is a bad trade. For a sacrificial flank behind enemy lines when they're bunched up it can be useful, but that strategy is quickly caught onto."
+    availability: Unlock
+    sprite: 48
+  - name: Degreaser
+    classes:
+      - class: Pyro
+        slot: Primary
+        review: "Great in one-on-one interactions when played with combo weapons like the Axtinguisher or Flare Gun."
+    availability: Craft
+    sprite: 49
+  - name: Dragon's Fury
+    classes:
+      - class: Pyro
+        slot: Primary
+        review: "In contrast to the infamous <kbd>W</kbd> + <kbd>M1</kbd> I enjoy the aim required in wielding the Dragon's Fury. The reward for accuracy is also very welcome -- even if I rarely get to benefit from it."
+    availability: Contract
+    sprite: 50
+  - name: Flame Thrower
+    classes:
+      - class: Pyro
+        slot: Primary
+        review: "I typically use the Nostromo Napalmer, as it looks way cooler."
+    availability: Stock
+    sprite: 51
+    variants:
+      - name: Rainblower
+        type: Reskin
+        availability: Craft
+        sprite: 6
+      - name: Nostromo Napalmer
+        type: Reskin
+        availability: Promotional
+        sprite: 7
+  - name: Phlogistinator
+    classes:
+      - class: Pyro
+        slot: Primary
+        review: "There is a sickening craze of once-inhibited desires shining through as the Phlog takes control of dopamine release. Knowing Phlog-cancelling locations on maps makes it so much worse. They all hate me."
+    availability: Craft
+    sprite: 52
+  - name: Detonator
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "Detonator jumping is pretty poor as a movement tool. It doesn't open many new opportunities, and it does so much damage that it is rarely worth it."
+    availability: Craft
+    sprite: 53
+  - name: Flare Gun
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "There is a fun combo system to be had here critting burning players. Especially enemies who you've already lit and have moved out of my flamethrower's range or who are weak, burning, and running to health (typically in a predictable way)."
+    availability: Unlock
+    sprite: 54
+  - name: Gas Passer
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "Outside of MvM it simply isn't of much value. All of Pyro's other secondaries have much more utility."
+    availability: Contract
+    sprite: 55
+  - name: Manmelter
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "I know it isn't well loved, but I love using the Manmelter. Concussion blasting for crits is great for actually getting people to extinguish teammates, and I love having crits for what I'd be doing anyway. It is so powerful if you put in the effort and use it in combos. It plays especially well with the Phlogistinator, as it addresses the weapon's lack of concussion blasting."
+    availability: Craft
+    sprite: 56
+  - name: Scorch Shot
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "Not too bad for *really* annoying an enemy sniper."
+    availability: Craft
+    sprite: 57
+  - name: Thermal Thruster
+    classes:
+      - class: Pyro
+        slot: Secondary
+        review: "Flying about is such a situational benefit (particularly map-dependent) but allows opportunity for some really sneaky and annoying positioning. It is obviously easy to counter due to the fixed trajectory and long windup. I do think the holster speed downside is a bit of a shame for limiting opportunity, however."
+    availability: Contract
+    sprite: 58
+  - name: Axtinguisher
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Given that as a Pyro enemies are generally on fire anyway, the Axtinguisher tends to be better than Stock in the majority of encounters."
+    availability: Unlock
+    sprite: 59
+    variants:
+      - name: Postal Pummeler
+        type: Reskin
+        availability: Craft
+        sprite: 8
+  - name: Back Scratcher
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "A pretty solid weapon, especially if in need of Über and playing with a Medic who understands the quick Übercharging potential (or who understands the Crusader's Crossbow is unaffected by the reduced healing due to a bug)."
+    availability: Craft
+    sprite: 60
+  - name: Fire Axe
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Inferior in every case due to the Third Degree having no negative stats."
+    availability: Stock
+    sprite: 61
+    variants:
+      - name: Lollichop
+        type: Reskin
+        availability: Craft
+        sprite: 9
+  - name: Homewrecker
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "It is fairly uncommon that it is the case that playing around an Engie is of more aid to my team than assisting another way, so I'll rarely play Pybro; however, I will quickly switch to the Homewrecker at spawn to destroy a sapper on a teleporter entrance."
+    availability: Craft
+    sprite: 62
+    variants:
+      - name: Maul
+        type: Reskin
+        availability: Promotional/Craft
+        sprite: 10
+  - name: Hot Hand
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Trading reliable damage in close-quarters combat with a short bit of speed is never worth it outside of -- *perhaps* -- Medieval mode."
+    availability: Contract
+    sprite: 63
+  - name: Neon Annihilator
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Great on water maps for being a Pyroshark, but otherwise a poor choice."
+    availability: Promotional/Craft
+    sprite: 64
+  - name: Powerjack
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Great for getting to the objective swiftly, but I find the damage vulnerability to be too much risk in the majority of cases."
+    availability: Craft
+    sprite: 65
+  - name: Sharpened Volcano Fragment
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "There are so many ways to set people on fire as Pyro, so to sacrifice melee damage for setting the enemy on fire is a terrible trade-off. Such a useless weapon."
+    availability: Promotional/Craft
+    sprite: 66
+  - name: Third Degree
+    classes:
+      - class: Pyro
+        slot: Melee
+        review: "Always better than the Fire Axe due to having genuinely no downsides."
+    availability: Craft
+    sprite: 67
+  - name: Ali Baba's Wee Booties
+    classes:
+      - class: Demoman
+        slot: Primary
+        review: "A staple in any Demoknight loadout, though I'll always opt for the much cooler-looking Bootlegger."
+    availability: Craft
+    sprite: 68
+    variants:
+      - name: Bootlegger
+        type: Reskin
+        availability: Craft
+        sprite: 11
+  - name: Grenade Launcher
+    classes:
+      - class: Demoman
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 69
+  - name: Iron Bomber
+    classes:
+      - class: Demoman
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 70
+  - name: Loch-n-Load
+    classes:
+      - class: Demoman
+        slot: Primary
+        review: "The obvious case for dealing with Engineer's buildings. I'll switch to it just to ruin a nest."
+    availability: Craft
+    sprite: 71
+  - name: Loose Cannon
+    classes:
+      - class: Demoman
+        slot: Primary
+        review: "I quite enjoy the Loose Cannon for its fuse control, faster projectile speed, and ability to '<span style='font-family: fantasy; color: var(--yellow); paint-order: stroke fill; -webkit-text-stroke: 2px var(--black); filter: drop-shadow(0 0 0.25rem var(--magenta));'>Donk! 2x</span>'."
+    availability: Craft
+    sprite: 72
+  - name: Chargin' Targe
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: ""
+    availability: Unlock
+    sprite: 73
+  - name: Quickiebomb Launcher
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 74
+  - name: Scottish Resistance
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: "Great for setting up traps when playing defence -- particularly huge minefields with the full large clip deployed."
+    availability: Unlock
+    sprite: 75
+  - name: Splendid Screen
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 76
+  - name: Sticky Jumper
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: "A lot more useful than the Soldier's Rocket Jumper thanks to Demo's capable primaries. Genuinely worth it for the occasional case where rushing to the objective is valuable or a map allows shenanigans."
+    availability: Craft
+    sprite: 77
+  - name: Stickybomb Launcher
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: ""
+    availability: Stock
+    sprite: 78
+  - name: Tide Turner
+    classes:
+      - class: Demoman
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 79
+  - name: Bottle
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 80
+    variants:
+      - name: Scottish Handshake
+        type: Reskin
+        availability: Craft
+        sprite: 12
+  - name: Claidheamh Mòr
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 81
+  - name: Eyelander
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: "The sheer power you accumulate on a killing spree is unparalleled. Borderline criminal."
+    availability: Unlock
+    sprite: 82
+    variants:
+      - name: Nessie's Nine Iron
+        type: Reskin
+        availability: Craft
+        sprite: 13
+      - name: Horseless Headless Horsemann's Headtaker
+        type: Reskin
+        availability: Craft
+        sprite: 14
+  - name: Persian Persuader
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 83
+  - name: Scotsman's Skullcutter
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: "Great in enclosed maps or against slow classes."
+    availability: Craft
+    sprite: 84
+  - name: Ullapool Caber
+    classes:
+      - class: Demoman
+        slot: Melee
+        review: "Shield charging straight into a grouping of the enemy with reckless abandon is the only way to wield this weapon."
+    availability: Craft
+    sprite: 85
+  - name: Brass Beast
+    classes:
+      - class: Heavy
+        slot: Primary
+        review: "I dream of a control point beholden to no Sniper sightlines that I can defend using the Brass Beast."
+    availability: Craft
+    sprite: 86
+  - name: Huo-Long Heater
+    classes:
+      - class: Heavy
+        slot: Primary
+        review: "It'd be really good for countering Spy if enemies couldn't just jump over the flames."
+    availability: Promotional/Craft
+    sprite: 87
+  - name: Minigun
+    classes:
+      - class: Heavy
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 88
+    variants:
+      - name: Iron Curtain
+        type: Reskin
+        availability: Promotional
+        sprite: 15
+  - name: Natascha
+    classes:
+      - class: Heavy
+        slot: Primary
+        review: ""
+    availability: Unlock
+    sprite: 89
+  - name: Tomislav
+    classes:
+      - class: Heavy
+        slot: Primary
+        review: "Getting into stupid positions then sneakily jumping out to ruin some poor person's day is a much more engaging way to play Heavy."
+    availability: Craft
+    sprite: 90
+  - name: Buffalo Steak Sandvich
+    classes:
+      - class: Heavy
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 91
+  - name: Dalokohs Bar
+    classes:
+      - class: Heavy
+        slot: Secondary
+        review: "A bit of a sidegrade to the Second Banana that I find to be more awkward to use."
+    availability: Craft
+    sprite: 92
+    variants:
+      - name: Fishcake
+        type: Reskin
+        availability: Promotional
+        sprite: 16
+  - name: Family Business
+    classes:
+      - class: Heavy
+        slot: Secondary
+        review: "My preference over the standard shotgun if I decide to go for a shotgun as my secondary at all."
+    availability: Craft
+    sprite: 93
+  - name: Sandvich
+    classes:
+      - class: Heavy
+        slot: Secondary
+        review: "Great when playing around a helpful team. Otherwise doom and despair is all that poor Heavy will know."
+    availability: Unlock
+    sprite: 94
+    variants:
+      - name: Robo-Sandvich
+        type: Reskin
+        availability: Promotional
+        sprite: 17
+  - name: Second Banana
+    classes:
+      - class: Heavy
+        slot: Secondary
+        review: "I find it much more useful than the Sandvich when without an actively supporting Medic."
+    availability: Contract
+    sprite: 95
+  - name: Eviction Notice
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: "The niche this weapon fills is filled for me by the Gloves of Running Urgently. I'm not sure how spiked knuckle dusters can inflict less damage than Heavy's bare fists."
+    availability: Craft
+    sprite: 96
+  - name: Fists
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 97
+    variants:
+      - name: Apoco-Fists
+        type: Reskin
+        availability: Promotional/Craft
+        sprite: 18
+  - name: Fists of Steel
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: "I don't find it too useful beyond a bit of added protection when crossing a fight (as long as I don't have dedicated attention upon me)."
+    availability: Craft
+    sprite: 98
+  - name: Gloves of Running Urgently
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: "My typical equip simply because of how long it takes to get to the frontline as Heavy."
+    availability: Craft
+    sprite: 99
+    variants:
+      - name: Bread Bite
+        type: Reskin
+        availability: Uncrate
+        sprite: 19
+  - name: Holiday Punch
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 100
+  - name: Killing Gloves of Boxing
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: "It is so useful to deliver a killing blow, get five seconds of crits, then to not be able to use them because every enemy just walks away slowly."
+    availability: Unlock
+    sprite: 101
+  - name: Warrior's Spirit
+    classes:
+      - class: Heavy
+        slot: Melee
+        review: "Focused on melee combat, which I tend to deprioritise as Heavy due to the utility provided by other unlocks."
+    availability: Craft
+    sprite: 102
+  - name: Frontier Justice
+    classes:
+      - class: Engineer
+        slot: Primary
+        review: "There is a brilliant feeling to using the Frontier Justice. When playing with the Gunslinger, it is already expected for Mini-Sentries to go down frequently, so to plop one down, fight alongside it for a bit, then have it taken out and gain crits, only to plop down another, builds this nice snowball effect. Slowly building up crits between battles elevates Battle Engie as a subclass so nicely."
+    availability: Unlock
+    sprite: 103
+  - name: Pomson 6000
+    classes:
+      - class: Engineer
+        slot: Primary
+        review: "The drain of Über from the Medic and Cloak from the Spy is too awkward to play with and is just an annoyance to play against. The projectile is also so difficult to use among such great Engineer primaries that the Pomson sits largely unused within my backpack."
+    availability: Craft
+    sprite: 104
+  - name: Rescue Ranger
+    classes:
+      - class: Engineer
+        slot: Primary
+        review: "What a great bit of utility. Not just the long-range healing, but also the long-range movement that allows truly outrageous sentry positioning."
+    availability: Craft
+    sprite: 105
+  - name: Widowmaker
+    classes:
+      - class: Engineer
+        slot: Primary
+        review: "A gun that never runs out of ammo if your aim is good. That is to say, I unwittingly use it as a quick way to deplete all of my metal."
+    availability: Promotional/Craft
+    sprite: 106
+  - name: Short Circuit
+    classes:
+      - class: Engineer
+        slot: Secondary
+        review: "Busted on Payload attack where the cart provides an infinite source of metal."
+    availability: Promotional/Craft
+    sprite: 107
+  - name: Wrangler
+    classes:
+      - class: Engineer
+        slot: Secondary
+        review: "The Wrangler is an absolutely bonkers tool. Being able to manually control a sentry (with aim assist!) is already so powerful, but the shield absorbing damage is borderline busted for getting out of bad situations. However, it doesn't generally feel unfair to play *against*, just a reasonable but significant challenge."
+    availability: Unlock
+    sprite: 108
+    variants:
+      - name: Giger Counter
+        type: Reskin
+        availability: Uncrate
+        sprite: 20
+  - name: Eureka Effect
+    classes:
+      - class: Engineer
+        slot: Melee
+        review: "I don't typically use the Eureka Effect beyond the Jag Effect rollout during defence setup."
+    availability: Craft
+    sprite: 109
+  - name: Gunslinger
+    classes:
+      - class: Engineer
+        slot: Melee
+        review: "I don't think any single weapon completely transforms a class quite like the Gunslinger, sans perhaps Demoknight's shields. It completely opens up Battle Engie as a subclass, which is such a fun class to play. Playing alongside a Mini Sentry has this great complexity to it and is also great to fight against. Who do you attack first in the situation? Where are you best to position?"
+    availability: Unlock
+    sprite: 110
+  - name: Jag
+    classes:
+      - class: Engineer
+        slot: Melee
+        review: "Beyond being a staple part of the Jag Effect rollout, it tends to be an upgrade to the stock Wrench in most situations other than when turtling (which I find a boring play style) or dealing with rabid spies."
+    availability: Craft
+    sprite: 111
+  - name: Southern Hospitality
+    classes:
+      - class: Engineer
+        slot: Melee
+        review: "The natural choice when spies are causing strife."
+    availability: Craft
+    sprite: 112
+  - name: Wrench
+    classes:
+      - class: Engineer
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 113
+    variants:
+      - name: Golden Wrench
+        type: Reskin
+        availability: Distributed
+        sprite: 21
+  - name: Blutsauger
+    classes:
+      - class: Medic
+        slot: Primary
+        review: "Trading off health regeneration for putting oneself in harm's way isn't a great trade-off. Good for Battle Medic, though."
+    availability: Unlock
+    sprite: 114
+  - name: Crusader's Crossbow
+    classes:
+      - class: Medic
+        slot: Primary
+        review: "My aim and ability to lead shots are nowhere near good enough to get the most from this weapon. It is a great asset and a staple of my loadouts nonetheless."
+    availability: Craft
+    sprite: 115
+  - name: Overdose
+    classes:
+      - class: Medic
+        slot: Primary
+        review: "Simply not that useful. The speed is surely valuable, but holding the weapon means not healing teammates. With good positioning, the weapon is unnecessary."
+    availability: Craft
+    sprite: 116
+  - name: Syringe Gun
+    classes:
+      - class: Medic
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 117
+  - name: Kritzkrieg
+    classes:
+      - class: Medic
+        slot: Secondary
+        review: "It is already a big risk to Über a player in a pub, but the Kritz only makes that gamble bigger. Paired with a capable player, though, the ability to wreak havoc is unmatched and a high unlike many others."
+    availability: Unlock
+    sprite: 118
+  - name: Medi Gun
+    classes:
+      - class: Medic
+        slot: Secondary
+        review: ""
+    availability: Stock
+    sprite: 119
+  - name: Quick-Fix
+    classes:
+      - class: Medic
+        slot: Secondary
+        review: "A master of nothing, making it most valuable against a disorganised team who cannot exploit its burst damage foible. Mirroring blast jumps, charges, and grapples is a lot of fun; however, in pubs people are oblivious, and it often involves me smashing my head while my target goes gallivanting across the map."
+    availability: Craft
+    sprite: 120
+  - name: Vaccinator
+    classes:
+      - class: Medic
+        slot: Secondary
+        review: "I love the added dynamism of managing chosen damage resistance. It is such a fun thing to juggle based on the situation. It is the fate of anyone using the Vaccinator to be called all sorts of slurs in pub games. The Vaccinator is my primary medi gun, so I've got thick skin."
+    availability: Craft
+    sprite: 121
+  - name: Amputator
+    classes:
+      - class: Medic
+        slot: Melee
+        review: "The taunt is so great for healing a group of people at once."
+    availability: Craft
+    sprite: 122
+  - name: Bonesaw
+    classes:
+      - class: Medic
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 123
+  - name: Solemn Vow
+    classes:
+      - class: Medic
+        slot: Melee
+        review: "In pubs with randoms there is little value, as communication is so poor."
+    availability: Craft
+    sprite: 124
+  - name: Vita-Saw
+    classes:
+      - class: Medic
+        slot: Melee
+        review: "The risk involved in getting a swing in to save some Über is a poor trade-off for just building up more Über safely while helping teammates in many situations."
+    availability: Craft
+    sprite: 125
+  - name: Übersaw
+    classes:
+      - class: Medic
+        slot: Melee
+        review: "There is very little reason *not* to get in a swing with the Übersaw when starting off a life."
+    availability: Unlock
+    sprite: 126
+  - name: Bazaar Bargain
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 127
+  - name: Classic
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 128
+  - name: Hitman's Heatmaker
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 129
+  - name: Huntsman
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: "The 'Lucksman' is a completely reasonable weapon, and I'm very skilled at shooting it into chokepoints and hoping."
+    availability: Unlock
+    sprite: 130
+    variants:
+      - name: Fortified Compound
+        type: Reskin
+        availability: Promotional
+        sprite: 22
+  - name: Machina
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Promotional/Craft
+    sprite: 131
+    variants:
+      - name: Shooting Star
+        type: Reskin
+        availability: Uncrate
+        sprite: 23
+  - name: Sniper Rifle
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Stock
+    sprite: 132
+    variants:
+      - name: AWPer Hand
+        type: Reskin
+        availability: Promotional/Craft
+        sprite: 24
+  - name: Sydney Sleeper
+    classes:
+      - class: Sniper
+        slot: Primary
+        review: ""
+    availability: Craft
+    sprite: 133
+  - name: Cleaner's Carbine
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 134
+  - name: Cozy Camper
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 135
+  - name: Darwin's Danger Shield
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: ""
+    availability: Craft
+    sprite: 136
+  - name: Jarate
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: "Whether in TF2 or real life, dousing people in urine is always a great deal of fun. Given how self-centred Sniper is as a class, I'm glad the Jarate exists to provide a bit of team utility."
+    availability: Unlock
+    sprite: 137
+    variants:
+      - name: Self-Aware Beauty Mark
+        type: Reskin
+        availability: Uncrate
+        sprite: 25
+  - name: Razorback
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: ""
+    availability: Unlock
+    sprite: 138
+  - name: SMG
+    classes:
+      - class: Sniper
+        slot: Secondary
+        review: ""
+    availability: Stock
+    sprite: 139
+  - name: Bushwacka
+    classes:
+      - class: Sniper
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 140
+  - name: Kukri
+    classes:
+      - class: Sniper
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 141
+  - name: Shahanshah
+    classes:
+      - class: Sniper
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 142
+  - name: Tribalman's Shiv
+    classes:
+      - class: Sniper
+        slot: Melee
+        review: ""
+    availability: Craft
+    sprite: 143
+  - name: Ambassador
+    classes:
+      - class: Spy
+        slot: Secondary
+        review: "My accuracy is poor, and thus I experience the Ambassador as a downgrade."
+    availability: Unlock
+    sprite: 144
+  - name: Diamondback
+    classes:
+      - class: Spy
+        slot: Secondary
+        review: "Many of the times I select Spy I'm aiming to specifically take out an Engineer's nest, so the crits are more or less free."
+    availability: Promotional
+    sprite: 145
+  - name: Enforcer
+    classes:
+      - class: Spy
+        slot: Secondary
+        review: "I don't have the aim to choose it, but it is the bane of my Vaccinator Medic existence. Spies tend to know what they're doing, too."
+    availability: Craft
+    sprite: 146
+  - name: L'Étranger
+    classes:
+      - class: Spy
+        slot: Secondary
+        review: "I love the extra cloak provided, and the shoot-to-refill mechanic is fantastic, if even just to take pot shots at enemies from a distance."
+    availability: Craft
+    sprite: 147
+  - name: Revolver
+    classes:
+      - class: Spy
+        slot: Secondary
+        review: ""
+    availability: Stock
+    sprite: 148
+    variants:
+      - name: Big Kill
+        type: Reskin
+        availability: Promotional
+        sprite: 26
+  - name: Big Earner
+    classes:
+      - class: Spy
+        slot: Melee
+        review: "A weapon best wielded by a Spy much more capable than I."
+    availability: Craft
+    sprite: 149
+  - name: Conniver's Kunai
+    classes:
+      - class: Spy
+        slot: Melee
+        review: "So much risk with so much potential reward. An extreme amount of fun when on a roll."
+    availability: Promotional
+    sprite: 150
+  - name: Knife
+    classes:
+      - class: Spy
+        slot: Melee
+        review: ""
+    availability: Stock
+    sprite: 151
+    variants:
+      - name: Sharp Dresser
+        type: Reskin
+        availability: Promotional
+        sprite: 27
+      - name: Black Rose
+        type: Reskin
+        availability: Promotional
+        sprite: 28
+  - name: Spy-cicle
+    classes:
+      - class: Spy
+        slot: Melee
+        review: "I'm not a convincing enough Spy for the Spy-cicle to be a worthy choice over other options."
+    availability: Craft
+    sprite: 152
+  - name: Your Eternal Reward
+    classes:
+      - class: Spy
+        slot: Melee
+        review: "My favourite Spy knife. I love how sneaky the disguise effect is. So casual and kniving. People are usually very aware of the weapon and will call out 'YER' in chat, so I opt for the Wanga Prick as a small bit of extra obfuscation."
+    availability: Craft
+    sprite: 153
+    variants:
+      - name: Wanga Prick
+        type: Reskin
+        availability: Craft
+        sprite: 29
+  - name: Cloak and Dagger
+    classes:
+      - class: Spy
+        slot: Watch
+        review: "Being able to just sit and stalk until ready to make a move is conducive to how I like to play Spy."
+    availability: Unlock
+    sprite: 154
+  - name: Dead Ringer
+    classes:
+      - class: Spy
+        slot: Watch
+        review: "How extremely annoying to play against."
+    availability: Unlock
+    sprite: 155
+  - name: Invis Watch
+    classes:
+      - class: Spy
+        slot: Watch
+        review: ""
+    availability: Stock
+    sprite: 156
+    variants:
+      - name: Enthusiast's Timepiece
+        type: Reskin
+        availability: Promotional
+        sprite: 30
+      - name: Quäckenbirdt
+        type: Reskin
+        availability: Promotional
+        sprite: 31
+  - name: Red-Tape Recorder
+    classes:
+      - class: Spy
+        slot: Building
+        review: If you want to be really annoying, then the Red-Tape Recorder is a reasonable choice. Otherwise it is only particularly valuable against mini sentries. It is so situational that it is almost always useless.
+    availability: Promotional
+    sprite: 157
+  - name: Sapper
+    classes:
+      - class: Spy
+        slot: Building
+        review: ""
+    availability: Stock
+    sprite: 158
+    variants:
+      - name: Ap-Sap
+        type: Reskin
+        availability: Promotional
+        sprite: 32
+      - name: Snack Attack
+        type: Reskin
+        availability: Uncrate
+        sprite: 33
+
+shared_melee_variants:
+  - name: Frying Pan
+    type: Multi-class
+    availability: Promotional
+    sprite: 34
+  - name: Conscientious Objector
+    type: Multi-class
+    availability: Craft
+    sprite: 35
+  - name: Freedom Staff
+    type: Multi-class
+    availability: Promotional
+    sprite: 36
+  - name: Bat Outta Hell
+    type: Multi-class
+    availability: Drop
+    sprite: 37
+  - name: Memory Maker
+    type: Multi-class
+    availability: Distributed
+    sprite: 38
+  - name: Ham Shank
+    type: Multi-class
+    availability: Promotional
+    sprite: 39
+  - name: Crossing Guard
+    type: Multi-class
+    availability: Uncrate
+    sprite: 40
+  - name: Necro Smasher
+    type: Multi-class
+    availability: Unlock
+    sprite: 41
+  - name: Saxxy
+    type: Multi-class
+    availability: Distributed
+    sprite: 42
+  - name: Golden Frying Pan
+    type: Multi-class
+    availability: Distributed
+    sprite: 43
+  - name: Prinny Machete
+    type: Multi-class
+    availability: Promotional
+    sprite: 44

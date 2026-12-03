@@ -137,6 +137,7 @@ If you wish to know more about the specifics of this site, you can read [The Des
         "3-12": " on this anniversary of the World Wide Web proposal",
         "3-15": " on this commemoration of RSS' premiere",
         "4-1": " during this period ripe for tomfoolery",
+        "4-2": " for your charming author's birthday",
         "4-12": " on from the first human leaving Earth",
         "5-3": " long past spam's advent",
         "5-11": " on the day Deep Blue checkmated humanity",
@@ -149,6 +150,7 @@ If you wish to know more about the specifics of this site, you can read [The Des
         "10-29": " on this, the anniversary of the first message over ARPANET",
         "11-2": " long past when the first worm wriggled through systems",
         "11-9": " as Firefox rose from the ashesof Netscape",
+        "11-30": " wearing a blue beanie",
         "12-31": " as the old year wanes into memory",
     };
 
