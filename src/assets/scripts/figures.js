@@ -42,6 +42,9 @@ class FigureGlowLightbox {
 		const mediaToClone = figure.querySelector("picture") || figure.querySelector("img") || figure.querySelector("svg");
 		const content = mediaToClone.cloneNode(true);
 
+		const contentMedia = content.querySelector("img") || content;
+		contentMedia.classList.add(...figure.classList);
+
 		dialog.append(content);
 
 		const figcaption = figure.querySelector("figcaption");

@@ -204,16 +204,16 @@ function cachedText(key, factory) {
 export function labelLayer(accent, primary, secondary = "", separator = " - ") {
 	const key = `label|${accent}|${primary}|${secondary}|${separator}`;
 	return cachedText(key, () => {
-		const primaryMarkup = `<span foreground="${accent}" font_desc="Work Sans Bold 21">${escapePango(primary)}</span>`;
-		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 21">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
-		return renderText(primaryMarkup + secondaryMarkup, "Work Sans 21", 1000);
+		const primaryMarkup = `<span foreground="${accent}" font_desc="Work Sans Bold 26">${escapePango(primary)}</span>`;
+		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 26">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
+		return renderText(primaryMarkup + secondaryMarkup, "Work Sans 26", 1000);
 	});
 }
 
 const BRAND_BLUR = 3.0;
 const BRAND_BLUR_PADDING = Math.ceil(BRAND_BLUR * 3);
-const BRAND_MARKUP = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 30">VALE.ROCKS</span>`;
-const BRAND_NAME_MARKUP = `<span foreground="${COLOURS.brightWhite}" font_desc="Work Sans Bold 30">VALE</span>`;
+const BRAND_MARKUP = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 37">VALE.ROCKS</span>`;
+const BRAND_NAME_MARKUP = `<span foreground="${COLOURS.brightWhite}" font_desc="Work Sans Bold 37">VALE</span>`;
 
 async function horizontalBlur(image) {
 	const { width, height } = await sharp(image).metadata();
@@ -232,7 +232,7 @@ async function horizontalBlur(image) {
 }
 
 async function renderBrand() {
-	const [brand, name] = await Promise.all([renderText(BRAND_MARKUP, "Work Sans 30", 500), renderText(BRAND_NAME_MARKUP, "Work Sans 30", 500)]);
+	const [brand, name] = await Promise.all([renderText(BRAND_MARKUP, "Work Sans 37", 500), renderText(BRAND_NAME_MARKUP, "Work Sans 37", 500)]);
 	const { width, height } = await sharp(brand).metadata();
 	const blurredBrand = await horizontalBlur(brand);
 	const padding = BRAND_BLUR_PADDING;

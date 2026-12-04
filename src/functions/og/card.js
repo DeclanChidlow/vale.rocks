@@ -21,7 +21,7 @@ import {
 const ACCENT = ACCENTS.magenta;
 
 function dateLabel(label, date) {
-	const labelMarkup = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 19">${label}</span>`;
+	const labelMarkup = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${label}</span>`;
 	const dateMarkup = `<span foreground="${COLOURS.muted}">${escapePango(date.toUpperCase())}</span>`;
 	return `${labelMarkup} ${dateMarkup}`;
 }
@@ -33,7 +33,7 @@ async function datesLayer(pubTime, modTime) {
 		parts.push(dateLabel("MODIFIED", prettyDate(modTime)));
 	}
 
-	return renderRightText(parts.join(""), "Work Sans 19", 800);
+	return renderRightText(parts.join(""), "Work Sans 25", 800);
 }
 
 async function titleLayer(title) {
