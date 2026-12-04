@@ -7,6 +7,8 @@
 	image: demo.screenshot_urls.xlarge
 	alt_text: `A screenshot of ${ demo.title }.`
 	image_type: "image/jpeg"
+	image_width: 1280
+	image_height: 720
 	stylesheet: "pages/demo-individual.css"
 	canonical: `/demos/${ demo.file_name }`
 

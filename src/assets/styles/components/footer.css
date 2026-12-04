@@ -151,6 +151,10 @@ footer {
 					overflow: hidden;
 				}
 			}
+
+			nav ul {
+				margin-block-start: 1rem;
+			}
 		}
 
 		.footer-bottom {
@@ -176,7 +180,6 @@ footer {
 
 		.breadcrumbs ol {
 			justify-content: center;
-			margin-block-end: 1rem;
 		}
 	}
 

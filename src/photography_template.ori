@@ -2,8 +2,10 @@
 	title: photography.description
 	description: photography.alt_text
 	pub_time: photography.pub_time
-	image: photography.image
+	image: photography.unsplash_link ? `${ photography.image }?w=1200&q=75&fm=webp&fit=smart-crop` : photography.image
 	alt_text: photography.alt_text
+	image_type: photography.unsplash_link ? "image/webp" : "image/avif"
+	image_width: 1200
 	stylesheet: "pages/photography-individual.css"
 	canonical: `/photography/${ photography.file_name }`
 
@@ -13,7 +15,7 @@
 		<div>
 			<article class="h-entry">
 				<figure>
-					<img src="${ photography.image }" alt="${ photography.alt_text }" data-pagefind-index-attrs="alt" class="u-photo"/>
+					<img src="${ photography.unsplash_link ? `${ photography.image }?auto=format` : photography.image }" alt="${ photography.alt_text }" data-pagefind-index-attrs="alt" class="u-photo"/>
 				</figure>
 
 				<div class="content">

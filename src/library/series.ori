@@ -5,7 +5,6 @@
 	stylesheet: "pages/library.css"
 	canonical: "/library/series"
 	image: "/assets/og/library/series.webp"
-	template_image: "library"
 
 	_body: `
 		<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Library</span>

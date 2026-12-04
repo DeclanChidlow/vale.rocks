@@ -32,7 +32,7 @@
 		</header>
 
 		<p>${ item.description }${ item.game ? ` Photograph taken in the video game <em>${ item.location }</em>.` : '' }</p>
-		<img src="${ item.image }" alt="${ item.alt_text }" />
+		<img src="${ item.unsplash_link ? `${ item.image }?w=1000&q=60&auto=format` : item.image }" alt="${ item.alt_text }" />
 	</article>
 `
 : item.type === 'elsewhere' ? `
