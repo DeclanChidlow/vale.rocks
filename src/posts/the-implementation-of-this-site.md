@@ -3,7 +3,7 @@ title: The Implementation of This Site
 description: A breakdown and overview of the implementation of Vale.Rocks, how it used to be built, how it's built now, and its associated infrastructure.
 og_description: No bodging here. None at all. Nope.
 pub_time: 2024-12-12
-mod_time: 2026-10-10
+mod_time: 2026-12-04
 section: Meta
 tags: [design, front-end]
 standardsite_rkey: 3mn2ecsiegd2b
@@ -296,6 +296,19 @@ This site is hosted via a Cloudflare Worker which rebuilds and redeploys each ti
 I collect analytics on Vale.Rocks. You can [check out my analysis and some info about why I choose to collect them](/posts/traffic-analysis).
 
 As for _how_ analytics are collected, I do it via [GoatCounter](https://www.goatcounter.com), which provides simple, lightweight, and open-source analytics. It is imported via a link in my page heads. It'll be blocked by pretty much every content blocker, which has some significant skews on the data.
+
+### Embed Images
+
+I value having embeds on websites. Not only do they make content _significantly_ more likely to be interacted with, but they also make for richer browsing or discovery experiences for users. Where available, I'll use photographs or captures from the content itself, such as the thumbnail of a video or a render of a front-end code demo. For my micros, a build step extracts the first embedded image (should one exist) to use as the `og:image`. For some sections and pages I have dedicated manually created embed images.
+
+Where there isn't something easily extracted or designated as an `og:image`, a page receives an image generated through a pipeline I constructed. My site's palette is extracted and converted from the colour variables in my CSS, and then images for every page that needs them are composed using [Sharp](https://sharp.pixelplumbing.com). Each content type has a different template that is populated with metadata I meticulously maintain across my site. Sharp uses Pango to handle all the text. Many people use a headless browser screenshot system to generate `og:images`, but my site has an obscene amount of content, so it is important to me that this generation process is quick and scalable while being easy to maintain -- all things that a complex browser screenshot system wouldn't be.
+
+<figure class="shorter">
+<img src="/assets/og/posts/the-implementation-of-this-site.webp" alt="A card with a black-to-magenta background gradient with dots and commas spaced evenly over it. At the top left is the type of content ('Post - Meta'). In the middle is the post title and og:description. At the bottom left is the 'Vale.Rocks' logo, and on the right are the publication and last modification dates.">
+<figcaption>The `og:image` for this article.</figcaption>
+</figure>
+
+Though I have a general distaste for WEBP, all images I format for the purpose of embedding are of the file type due to it having the [best combination of compatibility](https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/) and file size.
 
 ## Information Architecture
 

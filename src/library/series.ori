@@ -1,9 +1,10 @@
-(series) => main_template.ori({
+(series) => ({
 	title: "Series"
 	description: "An index of many of the series I have watched over the years. Primarily episodic television content and the likes."
 	og_description: "Series I've watched."
 	stylesheet: "pages/library.css"
 	canonical: "/library/series"
+	image: "/assets/og/library/series.webp"
 	template_image: "library"
 
 	_body: `

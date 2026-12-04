@@ -5,6 +5,8 @@
 	mod_time: demo.mod_time
 	article: true
 	image: demo.screenshot_urls.xlarge
+	alt_text: `A screenshot of ${ demo.title }.`
+	image_type: "image/jpeg"
 	stylesheet: "pages/demo-individual.css"
 	canonical: `/demos/${ demo.file_name }`
 
