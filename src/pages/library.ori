@@ -4,7 +4,6 @@
 	og_description: "A full collection of media I've consumed."
 	canonical: "/library"
 	image: "/assets/og/library/index.webp"
-	template_image: "library"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore>Library</h1>

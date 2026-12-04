@@ -6,7 +6,7 @@ export { ACCENTS, COLOURS } from "./palette.js";
 
 export const WIDTH = 1200;
 const HEIGHT = 630;
-export const MARGIN = 64;
+export const MARGIN = 85;
 export const CONTENT_WIDTH = WIDTH - MARGIN * 2;
 export const LABEL_TOP = 56;
 export const BRAND_TOP = 548;

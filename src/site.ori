@@ -35,7 +35,8 @@
 			posts/ = Tree.mapExtension(post_data.ori, ".html→.webp", {
 				value: (post) => functions/og/card.js(post)
 			})
-			micros/ = Tree.mapExtension(micro_data.ori, ".html→.webp", {
+			// Micros with an extracted image use it directly, so only generate cards for the rest.
+			micros/ = Tree.mapExtension(Tree.filter(micro_data.ori, (micro) => !micro.image), ".html→.webp", {
 				value: (micro) => functions/og/micro-card.js(micro)
 			})
 			...(functions/og/collections.js({

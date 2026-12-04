@@ -1,8 +1,9 @@
 import { COLOURS, LABEL_TOP, MARGIN, WIDTH, brandLayer, compose, escapePango, fitText, labelLayer, overlay, renderText } from "./shared.js";
 
 const TITLE_TOP = 200;
-const RULE_TOP = 360;
-const COUNT_TOP = 386;
+const DESCRIPTION_GAP = 18;
+const RULE_GAP = 24;
+const COUNT_GAP = 26;
 const FOOTER_TOP = 556;
 
 async function collectionHeader({ kind, section, title, description, accent }) {
@@ -29,16 +30,19 @@ async function collectionHeader({ kind, section, title, description, accent }) {
 		{ input: label, top: LABEL_TOP, left: MARGIN },
 		{ input: titleImage.image, top: TITLE_TOP, left: MARGIN },
 	];
+	let bottom = TITLE_TOP + titleImage.height;
 
 	if (descriptionImage) {
+		const top = bottom + DESCRIPTION_GAP;
 		layers.push({
 			input: descriptionImage.image,
-			top: TITLE_TOP + titleImage.height + 18,
+			top,
 			left: MARGIN,
 		});
+		bottom = top + descriptionImage.height;
 	}
 
-	return layers;
+	return { layers, bottom };
 }
 
 function collectionCount(count, unit, accent) {
@@ -47,18 +51,16 @@ function collectionCount(count, unit, accent) {
 	return renderText(`${countMarkup} ${unitMarkup}`, "Work Sans 28", 400);
 }
 
-function ledgerRule(accent) {
-	const line = `<line x1="${MARGIN}" y1="${RULE_TOP}" x2="${WIDTH - MARGIN}" y2="${RULE_TOP}" stroke="${accent}" stroke-opacity="0.55" stroke-width="2"/>`;
+function ledgerRule(accent, top) {
+	const line = `<line x1="${MARGIN}" y1="${top}" x2="${WIDTH - MARGIN}" y2="${top}" stroke="${accent}" stroke-opacity="0.55" stroke-width="2"/>`;
 	return overlay(line);
 }
 
 export async function collectionCard({ kind, unit, title, description, section, count, accent }) {
-	const [header, brand, rule, countLine] = await Promise.all([
-		collectionHeader({ kind, section, title, description, accent }),
-		brandLayer(),
-		ledgerRule(accent.accent),
-		collectionCount(count, unit, accent),
-	]);
+	const [header, brand, countLine] = await Promise.all([collectionHeader({ kind, section, title, description, accent }), brandLayer(), collectionCount(count, unit, accent)]);
+	const ruleTop = header.bottom + RULE_GAP;
+	const countTop = ruleTop + COUNT_GAP;
+	const rule = await ledgerRule(accent.accent, ruleTop);
 
-	return compose([{ input: rule }, ...header, { input: countLine, top: COUNT_TOP, left: MARGIN }, { input: brand, top: FOOTER_TOP, left: MARGIN }], accent);
+	return compose([{ input: rule }, ...header.layers, { input: countLine, top: countTop, left: MARGIN }, { input: brand, top: FOOTER_TOP, left: MARGIN }], accent);
 }

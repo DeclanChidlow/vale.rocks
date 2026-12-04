@@ -39,7 +39,7 @@ function makeCards({ kind, unit, accent, cards }, meta, data) {
 				collectionCard({
 					title: page.title,
 					description: page.og_description,
-					section: section ? page.title.toUpperCase() : undefined,
+					section: section ? page.title.replace(/\s+links$/i, "").toUpperCase() : undefined,
 					count: count(data),
 					kind,
 					unit,

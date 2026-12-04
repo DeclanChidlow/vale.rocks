@@ -5,7 +5,6 @@
 	stylesheet: "pages/links.css"
 	canonical: "/links/blogs"
 	image: "/assets/og/links/blogs.webp"
-	template_image: "links"
 
 _body:
 `<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Links</span>

@@ -5,9 +5,11 @@
 	og_description: video.og_description
 	pub_time: video.pub_time
 	format: video.format
-	image: `https://i.ytimg.com/vi/${ video.youtube_id }/${ video.format === 'short' ? `oar2.jpg` : `hq720.jpg` }`
+	image: `https://i.ytimg.com/vi/${ video.youtube_id }/hq720.jpg`
 	alt_text: `The thumbnail for ${ video.title }.`
 	image_type: "image/jpeg"
+	image_width: 1280
+	image_height: 720
 	stylesheet: "pages/video-individual.css"
 	canonical: `/videos/${ video.file_name }`
 

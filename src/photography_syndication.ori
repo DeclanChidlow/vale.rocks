@@ -11,7 +11,7 @@
 		id: `https://vale.rocks/photography/${ Origami.basename(fileName) }`
 		url: `https://vale.rocks/photography/${ Origami.basename(fileName) }`
 		title: photo.description
-		image: photo.image
+		image: photo.unsplash_link ? `${ photo.image }?w=1200&q=75&auto=format` : photo.image
 		content_html: photo._body
 		summary: photo.alt_text
 		date_published: photo.pub_time
