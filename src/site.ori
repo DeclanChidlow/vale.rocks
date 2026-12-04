@@ -1,6 +1,58 @@
 {
-	assets
 	.well-known
+	(links_data) = Tree.plain({
+		blogs: ./links/blogs.yaml
+		tools: ./links/tools-and-resources.yaml
+		podcasts: ./links/podcasts.yaml
+		video: ./links/video-channels.yaml
+		misc: ./links/miscellaneous.yaml
+	})
+	(links_meta) = {
+		index: ./pages/links.ori(links_data.blogs, links_data.tools, links_data.podcasts, links_data.video, links_data.misc)
+		blogs: ./links/blogs.ori(links_data.blogs)
+		tools: ./links/tools-and-resources.ori(links_data.tools)
+		podcasts: ./links/podcasts.ori(links_data.podcasts)
+		video: ./links/video-channels.ori(links_data.video)
+		miscellaneous: ./links/miscellaneous.ori(links_data.misc)
+	}
+	(library_data) = Tree.plain({
+		books: ./library/books.yaml
+		films: ./library/films.yaml
+		series: ./library/series.yaml
+		albums: ./library/albums.yaml
+		games: ./library/games.yaml
+	})
+	(library_meta) = {
+		index: ./pages/library.ori(library_data.books, library_data.films, library_data.series, library_data.albums, library_data.games)
+		books: ./library/books.ori(library_data.books)
+		films: ./library/films.ori(library_data.films)
+		series: ./library/series.ori(library_data.series)
+		music: ./library/music.ori(library_data.albums)
+		games: ./library/games.ori(library_data.games)
+	}
+	assets/ = Tree.deepMerge(./assets, {
+		og/ = {
+			posts/ = Tree.mapExtension(post_data.ori, ".html→.webp", {
+				value: (post) => functions/og/card.js(post)
+			})
+			micros/ = Tree.mapExtension(micro_data.ori, ".html→.webp", {
+				value: (micro) => functions/og/micro-card.js(micro)
+			})
+			...(functions/og/collections.js({
+				links: {
+					meta: links_meta
+					data: links_data
+				}
+				library: {
+					meta: library_meta
+					data: library_data
+				}
+			}))
+			pulse/ = Tree.mapExtension(pulse_data.ori, ".html→.webp", {
+				value: (pulse) => functions/og/pulse-card.js(pulse)
+			})
+		}
+	})
 	opensearch.xml
 	(syndication_data) = syndication_data.yaml
 	(syndication_items) = process.env.CODEPEN_API_KEY ? syndication_data.items : Tree.filter(syndication_data.items, (item) => item.url !== "vale.rocks/demos")
@@ -82,24 +134,24 @@
 	}
 
 	links/ = Tree.from({
-		index.html: pages/links.ori(./links/blogs.yaml, ./links/tools-and-resources.yaml, ./links/podcasts.yaml, ./links/video-channels.yaml, ./links/miscellaneous.yaml)
-		blogs.html: links/blogs.ori(links/blogs.yaml)
-		blogs.opml: links/opml.ori(links/blogs.yaml)
-		tools-and-resources.html: links/tools-and-resources.ori(links/tools-and-resources.yaml)
-		podcasts.html: links/podcasts.ori(links/podcasts.yaml)
-		podcasts.opml: links/opml.ori(links/podcasts.yaml)
-		video-channels.html: links/video-channels.ori(links/video-channels.yaml)
-		video-channels.opml: links/opml.ori(links/video-channels.yaml)
-		miscellaneous.html: links/miscellaneous.ori(links/miscellaneous.yaml)
+		index.html: main_template.ori(links_meta.index)
+		blogs.html: main_template.ori(links_meta.blogs)
+		blogs.opml: links/opml.ori(links_data.blogs)
+		tools-and-resources.html: main_template.ori(links_meta.tools)
+		podcasts.html: main_template.ori(links_meta.podcasts)
+		podcasts.opml: links/opml.ori(links_data.podcasts)
+		video-channels.html: main_template.ori(links_meta.video)
+		video-channels.opml: links/opml.ori(links_data.video)
+		miscellaneous.html: main_template.ori(links_meta.miscellaneous)
 	})
 
 	library/ = Tree.from({
-		index.html: pages/library.ori(./library/books.yaml, ./library/films.yaml, ./library/series.yaml, ./library/albums.yaml, ./library/games.yaml)
-		books.html: library/books.ori(library/books.yaml)
-		films.html: library/films.ori(library/films.yaml)
-		series.html: library/series.ori(library/series.yaml)
-		music.html: library/music.ori(library/albums.yaml)
-		games.html: library/games.ori(library/games.yaml)
+		index.html: main_template.ori(library_meta.index)
+		books.html: main_template.ori(library_meta.books)
+		films.html: main_template.ori(library_meta.films)
+		series.html: main_template.ori(library_meta.series)
+		music.html: main_template.ori(library_meta.music)
+		games.html: main_template.ori(library_meta.games)
 	})
 
 	(paginated_firehose) = Tree.paginate(firehose_data.ori, 30)

@@ -5,9 +5,11 @@
 	og_description: video.og_description
 	pub_time: video.pub_time
 	format: video.format
+	image: `https://i.ytimg.com/vi/${ video.youtube_id }/${ video.format === 'short' ? `oar2.jpg` : `hq720.jpg` }`
+	alt_text: `The thumbnail for ${ video.title }.`
+	image_type: "image/jpeg"
 	stylesheet: "pages/video-individual.css"
 	canonical: `/videos/${ video.file_name }`
-	image: `https://i.ytimg.com/vi/${ video.youtube_id }/${ video.format === 'short' ? `oar2.jpg` : `hq720.jpg` }`
 
 	_body: `
 		<span class="section" data-pagefind-filter="Content Type" data-pagefind-ignore aria-hidden="true">Videos</span>

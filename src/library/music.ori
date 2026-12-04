@@ -1,9 +1,10 @@
-(albums) => main_template.ori({
+(albums) => ({
 	title: "Music"
 	description: "A list of the musical albums I consider most outstanding, provided with commentary where pertinent."
 	og_description: "My favourite albums."
 	stylesheet: "pages/library.css"
 	canonical: "/library/music"
+	image: "/assets/og/library/music.webp"
 	template_image: "library"
 
 	_body: `

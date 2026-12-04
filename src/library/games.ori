@@ -1,9 +1,10 @@
-(games) => main_template.ori({
+(games) => ({
 	title: "Games"
 	description: "An index of many games I've played and assorted notes, reflections, observations, and commentary on them where applicable."
 	og_description: "Video games I've played."
 	stylesheet: "pages/library.css"
 	canonical: "/library/games"
+	image: "/assets/og/library/games.webp"
 	template_image: "library"
 
 	_body: `

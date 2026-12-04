@@ -1,9 +1,10 @@
-(podcasts) => main_template.ori({
+(podcasts) => ({
 	title: "Podcast Links"
 	description: "A collection of interesting podcasts covering a range of topics that I choose to listen to."
 	og_description: "Links to podcasts I listen to."
 	stylesheet: "pages/links.css"
 	canonical: "/links/podcasts"
+	image: "/assets/og/links/podcasts.webp"
 	template_image: "links"
 
 _body:

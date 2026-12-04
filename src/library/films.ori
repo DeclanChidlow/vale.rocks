@@ -1,9 +1,10 @@
-(films) => main_template.ori({
+(films) => ({
 	title: "Films"
 	description: "An index of many films I've watched and assorted notes, reflections, observations, and commentary on them where applicable."
 	og_description: "Films I've watched."
 	stylesheet: "pages/library.css"
 	canonical: "/library/films"
+	image: "/assets/og/library/films.webp"
 	template_image: "library"
 
 	_body: `

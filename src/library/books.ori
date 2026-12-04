@@ -1,9 +1,10 @@
-(books) => main_template.ori({
+(books) => ({
 	title: "Books"
 	description: "An index of many of the books I have read and many of those which I have given up on. Presented with further notes where applicable."
 	og_description: "Books I've read."
 	stylesheet: "pages/library.css"
 	canonical: "/library/books"
+	image: "/assets/og/library/books.webp"
 	template_image: "library"
 
 	_body: `
