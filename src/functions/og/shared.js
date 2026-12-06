@@ -278,8 +278,3 @@ export async function compose(layers, accent) {
 		.toBuffer();
 	return new Uint8Array(output);
 }
-
-export async function overlay(content) {
-	const svg = `<svg width="${WIDTH}" height="${HEIGHT}">${content}</svg>`;
-	return sharp(Buffer.from(svg)).png().toBuffer();
-}
