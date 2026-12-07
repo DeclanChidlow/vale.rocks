@@ -108,4 +108,5 @@ export const ACCENTS = {
 	blue: accent("blue"),
 	cyan: accent("cyan"),
 	amber: accent("orange"),
+	grey: accent("grey"),
 };

@@ -9,6 +9,7 @@ import {
 	TITLE_MAX_HEIGHT,
 	TITLE_SIZES,
 	WIDTH,
+	brandAlignedTop,
 	brandLayer,
 	compose,
 	contentTop,
@@ -69,12 +70,13 @@ export default async function ogCard(post) {
 
 	const blockHeight = title.height + (description ? description.height + 22 : 0);
 	const blockTop = contentTop(blockHeight);
+	const datesTop = await brandAlignedTop(dates.image);
 
 	const layers = [
 		{ input: label, top: LABEL_TOP, left: MARGIN },
 		{ input: title.image, top: blockTop, left: MARGIN },
 		{ input: brand, top: BRAND_TOP, left: MARGIN },
-		{ input: dates.image, top: BRAND_TOP + 4, left: WIDTH - MARGIN - dates.width },
+		{ input: dates.image, top: datesTop, left: WIDTH - MARGIN - dates.width },
 	];
 
 	if (description) {

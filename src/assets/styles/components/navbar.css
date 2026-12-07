@@ -316,7 +316,7 @@
 	}
 
 	.header-list-link a {
-		&[aria-current="true"] {
+		&[aria-current] {
 			font-weight: bold;
 		}
 

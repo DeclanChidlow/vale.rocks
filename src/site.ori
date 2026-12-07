@@ -30,6 +30,7 @@
 		music: ./library/music.ori(library_data.albums)
 		games: ./library/games.ori(library_data.games)
 	}
+	(grouped_by_tag) = Tree.groupBy(firehose_data.ori, (item) => item.tags)
 	assets/ = Tree.deepMerge(./assets, {
 		og/ = {
 			posts/ = Tree.mapExtension(post_data.ori, ".html→.webp", {
@@ -52,6 +53,25 @@
 			pulse/ = Tree.mapExtension(pulse_data.ori, ".html→.webp", {
 				value: (pulse) => functions/og/pulse-card.js(pulse)
 			})
+			tags/ = {
+				index.webp = functions/og/tag-card.js({
+					name: "Tags"
+					description: "All site content categorised with tags."
+					count: Tree.size(grouped_by_tag)
+					unit: "tags"
+					kind: "TAGS"
+					prefix: ""
+					shape: false
+				})
+				...Tree.map(grouped_by_tag, {
+					key: (items, tag) => `${ Origami.slug(tag) }.webp`
+					value: (items, tag) => functions/og/tag-card.js({
+						name: tag
+						info: functions/tag-info.js(tag_data.yaml, Origami.slug(tag))
+						count: Tree.size(items)
+					})
+				})
+			}
 		}
 	})
 	opensearch.xml
@@ -161,7 +181,6 @@
 		...functions/paginated-pages.js(paginated_firehose, pages/firehose.ori)
 	}
 
-	(grouped_by_tag) = Tree.groupBy(firehose_data.ori, (item) => item.tags)
 	tags/ = {
 		index.html = pages/tags.ori(grouped_by_tag, tag_data.yaml)
 		...Tree.map(grouped_by_tag, {
