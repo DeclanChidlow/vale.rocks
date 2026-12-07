@@ -12,6 +12,7 @@ class ScrollProgressIndicator {
 		this.headers = Array.from(this.els.article.querySelectorAll("h2, h3"));
 		this.isNarrow = null;
 		this.ticking = false;
+		this.activeHeaderId = null;
 
 		this.init();
 	}
@@ -56,7 +57,7 @@ class ScrollProgressIndicator {
 				const li = document.createElement("li");
 				const markerLink = this.create("a", {
 					classes: ["heading-marker-h2"],
-					attrs: { "href": `#${header.id}`, "aria-label": `Jump to ${rawText}` },
+					attrs: { href: `#${header.id}`, "aria-label": `Jump to ${rawText}` },
 					children: [this.create("span", { classes: ["heading-label"], text: rawText })],
 				});
 				li.appendChild(markerLink);
@@ -67,7 +68,7 @@ class ScrollProgressIndicator {
 		// Popover Menu (Narrow only)
 		this.els.mobileMenu = this.create("nav", {
 			classes: ["horizontal-layout-container"],
-			attrs: { "id": "toc-menu", "popover": "manual", "aria-label": "Table of contents" },
+			attrs: { id: "toc-menu", popover: "manual", "aria-label": "Table of contents" },
 		});
 
 		this.els.mobilePercent = this.create("div", { classes: ["horizontal-percentage"], text: "Article progress: 0%" });
@@ -238,13 +239,17 @@ class ScrollProgressIndicator {
 			}
 		}
 
+		const activeHeaderId = activeHeader?.id ?? null;
+		if (activeHeaderId === this.activeHeaderId) return;
+
+		this.activeHeaderId = activeHeaderId;
+
 		const updateList = (container) => {
 			if (!container) return;
 			container.querySelectorAll("[aria-current]").forEach((el) => el.removeAttribute("aria-current"));
-			if (activeHeader) {
-				const link = container.querySelector(`a[href="#${activeHeader.id}"]`);
-				if (link) link.setAttribute("aria-current", "true");
-			}
+			if (!activeHeader) return;
+			const link = container.querySelector(`a[href="#${CSS.escape(activeHeader.id)}"]`);
+			if (link) link.setAttribute("aria-current", "location");
 		};
 
 		updateList(this.els.headerList);
