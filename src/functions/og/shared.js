@@ -113,7 +113,7 @@ async function commaLayer() {
 async function renderBackground(accent) {
 	const dots = DOTS.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="${COLOURS.dot}"/>`).join("");
 	const svg = `
-		<svg xmlns="http://www.w3.org/2000/svg" width="${WIDTH}" height="${HEIGHT}">
+		<svg width="${WIDTH}" height="${HEIGHT}">
 			<defs>
 				<linearGradient id="wash" x1="0" y1="0" x2="0" y2="1">
 					<stop offset="0" stop-color="${COLOURS.background}"/>
@@ -204,13 +204,13 @@ function cachedText(key, factory) {
 export function labelLayer(accent, primary, secondary = "", separator = " - ") {
 	const key = `label|${accent}|${primary}|${secondary}|${separator}`;
 	return cachedText(key, () => {
-		const primaryMarkup = `<span foreground="${accent}" font_desc="Work Sans Bold 26">${escapePango(primary)}</span>`;
-		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 26">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
-		return renderText(primaryMarkup + secondaryMarkup, "Work Sans 26", 1000);
+		const primaryMarkup = `<span foreground="${accent}" font_desc="Work Sans Bold 25">${escapePango(primary)}</span>`;
+		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
+		return renderText(primaryMarkup + secondaryMarkup, "Work Sans 20", 1000);
 	});
 }
 
-const BRAND_BLUR = 3.0;
+const BRAND_BLUR = 5.0;
 const BRAND_BLUR_PADDING = Math.ceil(BRAND_BLUR * 3);
 const BRAND_MARKUP = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 37">VALE.ROCKS</span>`;
 const BRAND_NAME_MARKUP = `<span foreground="${COLOURS.brightWhite}" font_desc="Work Sans Bold 37">VALE</span>`;
@@ -219,7 +219,7 @@ async function horizontalBlur(image) {
 	const { width, height } = await sharp(image).metadata();
 	const padding = BRAND_BLUR_PADDING;
 	const svg = `
-		<svg xmlns="http://www.w3.org/2000/svg" width="${width + padding * 2}" height="${height + padding * 2}">
+		<svg width="${width + padding * 2}" height="${height + padding * 2}">
 			<defs>
 				<filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
 					<feGaussianBlur stdDeviation="${BRAND_BLUR} 0"/>
