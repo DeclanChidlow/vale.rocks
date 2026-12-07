@@ -1,9 +1,6 @@
-import { COLOURS, LABEL_TOP, MARGIN, brandLayer, compose, escapePango, fitText, labelLayer, renderText } from "./shared.js";
+import { BRAND_TOP, COLOURS, LABEL_TOP, MARGIN, WIDTH, brandAlignedTop, brandLayer, compose, contentTop, escapePango, fitText, labelLayer, renderRightText } from "./shared.js";
 
-const TITLE_TOP = 200;
 const DESCRIPTION_GAP = 18;
-const COUNT_TOP_GAP = 50;
-const FOOTER_TOP = 556;
 
 async function collectionHeader({ kind, section, title, description, accent }) {
 	const [label, titleImage, descriptionImage] = await Promise.all([
@@ -25,34 +22,33 @@ async function collectionHeader({ kind, section, title, description, accent }) {
 			: undefined,
 	]);
 
+	const blockHeight = titleImage.height + (descriptionImage ? DESCRIPTION_GAP + descriptionImage.height : 0);
+	const blockTop = contentTop(blockHeight);
 	const layers = [
 		{ input: label, top: LABEL_TOP, left: MARGIN },
-		{ input: titleImage.image, top: TITLE_TOP, left: MARGIN },
+		{ input: titleImage.image, top: blockTop, left: MARGIN },
 	];
-	let bottom = TITLE_TOP + titleImage.height;
-
 	if (descriptionImage) {
-		const top = bottom + DESCRIPTION_GAP;
+		const top = blockTop + titleImage.height + DESCRIPTION_GAP;
 		layers.push({
 			input: descriptionImage.image,
 			top,
 			left: MARGIN,
 		});
-		bottom = top + descriptionImage.height;
 	}
 
-	return { layers, bottom };
+	return layers;
 }
 
-function collectionCount(count, unit, accent) {
-	const countMarkup = `<span foreground="${accent.accent}" font_desc="Work Sans Bold 28">${count}</span>`;
-	const unitMarkup = `<span foreground="${COLOURS.muted}">${escapePango(unit)}</span>`;
-	return renderText(`${countMarkup} ${unitMarkup}`, "Work Sans 28", 400);
+function collectionCount(count, unit) {
+	const countMarkup = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${count}</span>`;
+	const unitMarkup = `<span foreground="${COLOURS.muted}">${escapePango(unit.toUpperCase())}</span>`;
+	return renderRightText(`${countMarkup} ${unitMarkup}`, "Work Sans 25", 400);
 }
 
 export async function collectionCard({ kind, unit, title, description, section, count, accent }) {
-	const [header, brand, countLine] = await Promise.all([collectionHeader({ kind, section, title, description, accent }), brandLayer(), collectionCount(count, unit, accent)]);
-	const countTop = header.bottom + COUNT_TOP_GAP;
+	const [layers, brand, countLine] = await Promise.all([collectionHeader({ kind, section, title, description, accent }), brandLayer(), collectionCount(count, unit)]);
+	const countTop = await brandAlignedTop(countLine.image);
 
-	return compose([...header.layers, { input: countLine, top: countTop, left: MARGIN }, { input: brand, top: FOOTER_TOP, left: MARGIN }], accent);
+	return compose([...layers, { input: countLine.image, top: countTop, left: WIDTH - MARGIN - countLine.width }, { input: brand, top: BRAND_TOP, left: MARGIN }], accent);
 }

@@ -2,6 +2,8 @@
 	title: "Tags"
 	description: "An overview of all categorisation tags used across Vale.Rocks."
 	og_description: "All site content categorised with tags."
+	image: "/assets/og/tags/index.webp"
+	alt_text: "A tag-shaped label reading 'Tags'."
 	stylesheet: "pages/tags.css"
 	canonical: "/tags"
 

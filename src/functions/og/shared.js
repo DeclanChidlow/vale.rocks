@@ -201,11 +201,11 @@ function cachedText(key, factory) {
 	return staticTextCache.get(key);
 }
 
-export function labelLayer(accent, primary, secondary = "", separator = " - ") {
+export function labelLayer(accent, primary, secondary = "", separator = "\u2002") {
 	const key = `label|${accent}|${primary}|${secondary}|${separator}`;
 	return cachedText(key, () => {
 		const primaryMarkup = `<span foreground="${accent}" font_desc="Work Sans Bold 25">${escapePango(primary)}</span>`;
-		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
+		const secondaryMarkup = secondary ? `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25" style="italic">${escapePango(separator)}${escapePango(secondary)}</span>` : "";
 		return renderText(primaryMarkup + secondaryMarkup, "Work Sans 20", 1000);
 	});
 }
@@ -264,6 +264,12 @@ async function renderBrand() {
 
 export function brandLayer() {
 	return cachedText("brand", renderBrand);
+}
+
+export async function brandAlignedTop(image) {
+	const brand = await brandLayer();
+	const [brandMeta, imageMeta] = await Promise.all([sharp(brand).metadata(), sharp(image).metadata()]);
+	return BRAND_TOP + brandMeta.height - imageMeta.height;
 }
 
 export async function compose(layers, accent) {
