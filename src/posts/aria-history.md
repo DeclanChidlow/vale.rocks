@@ -108,9 +108,11 @@ This slow progression and acceptance of how ARIA should be used, as demonstrated
 
 In late 2014, HTML5 _finally_ made it out the door.
 
-In December 2017, WAI-ARIA 1.1 became an official W3C Recommendation with [a substantial number of additions](https://www.w3.org/WAI/ARIA/wiki/ARIA_1.1_Changes).
+In December 2017, WAI-ARIA 1.1 became an official W3C Recommendation with [a substantial number of additions](https://www.w3.org/WAI/ARIA/wiki/ARIA_1.1_Changes). Most notably among them, a collection of new states and properties, including `aria-current`, `aria-details`, and `aria-modal`, as well as new roles, including `figure`, `searchbox`, and `switch`.
 
-In June 2023, WAI-ARIA 1.2 became an official W3C Recommendation. The [changes were minimal](https://www.w3.org/TR/wai-aria-1.2/#changelog) and primarily a clarification of existing advice with some small tweaks where necessary.
+In June 2023, WAI-ARIA 1.2 became an official W3C Recommendation. The [changes were smaller in scope](https://www.w3.org/TR/wai-aria-1.2/#changelog) and primarily a clarification of existing advice with some small tweaks where necessary. Some roles were added, most of which were directly related to ensuring parity with semantic HTML roles, such as `blockquote`, `caption`, `code`, and others.
+
+Unlike HTML and CSS, the ARIA specification is quite willing to make breaking changes -- especially where it promotes best practices. For example, ARIA 1.2 prohibited the use of `aria-label` and `aria-labelledby` on various roles to prevent situations where they were known to be abused or to cause screen reader problems.
 
 During the mid 2020s ARIA took on another purpose never intended nor expected. As Artificial Intelligence (AI) agents became popular and Large Language Models (LLMs) have become more capable, browser-use situations -- where an AI agent directly interacts or is integrated with a browser -- have become fashionable. When doing so, an agent harness typically connects to the browser's accessibility tree due to it presenting material in meaningful, machine-readable terms. The accessibility tree is built primarily from HTML semantics and ARIA and is preferable to the plain markup for being an abstraction of the interface's meaning rather than simply its visual appearance or underlying implementation. An agent does not need to see three nested layers of `<div>`s -- that just burns tokens.
 
