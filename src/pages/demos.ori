@@ -1,9 +1,10 @@
-(paginated_demos) => main_template.ori({
+(paginated_demos) => ({
 	title: "Demos"
 	description: "A collection of front-end experiments and demonstrations I've created, spanning art, experiments in interfaces and user interactions, animations, CSS-only showcases, and non-JavaScript trickery."
 	og_description: "Front-end experiments and code demos."
 	stylesheet: "pages/demos.css"
 	canonical: `/demos${ paginated_demos.pageNumber > 1 ? '/' + paginated_demos.pageNumber : '' }`
+	image: "/assets/og/sections/demos.png"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore>Demos</h1>

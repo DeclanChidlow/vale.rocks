@@ -4,7 +4,7 @@
 	og_description: "My favourite albums."
 	stylesheet: "pages/library.css"
 	canonical: "/library/music"
-	image: "/assets/og/library/music.webp"
+	image: "/assets/og/library/music.png"
 
 	_body: `
 		<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Library</span>

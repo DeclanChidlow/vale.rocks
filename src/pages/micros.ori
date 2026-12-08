@@ -1,10 +1,10 @@
-(paginated_micros) => main_template.ori({
+(paginated_micros) => ({
 	title: "Micros"
 	description: "Short-form posts often published micros and syndicated to this site. You can expect social media style notes, and occasionally poetry, lyrics, and short commentaries."
 	og_description: "Short-form and often ephemeral content."
 	stylesheet: "pages/micros.css"
 	canonical: `/micros${ paginated_micros.pageNumber > 1 ? '/' + paginated_micros.pageNumber : '' }`
-	template_image: "micro"
+	image: "/assets/og/sections/micros.png"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore>Micros</h1>

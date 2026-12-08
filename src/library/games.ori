@@ -4,7 +4,7 @@
 	og_description: "Video games I've played."
 	stylesheet: "pages/library.css"
 	canonical: "/library/games"
-	image: "/assets/og/library/games.webp"
+	image: "/assets/og/library/games.png"
 
 	_body: `
 		<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Library</span>

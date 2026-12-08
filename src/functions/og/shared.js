@@ -5,7 +5,7 @@ import { COLOURS } from "./palette.js";
 export { ACCENTS, COLOURS } from "./palette.js";
 
 export const WIDTH = 1200;
-const HEIGHT = 630;
+export const HEIGHT = 630;
 export const MARGIN = 85;
 export const CONTENT_WIDTH = WIDTH - MARGIN * 2;
 export const LABEL_TOP = 56;
@@ -93,7 +93,7 @@ let commaLayerCache;
 
 async function commaLayer() {
 	if (!commaLayerCache) {
-		const image = await sharp({
+		const { data, info } = await sharp({
 			text: {
 				text: `<span foreground="${COLOURS.dot}">,</span>`,
 				font: "Work Sans 60",
@@ -103,9 +103,8 @@ async function commaLayer() {
 		})
 			.trim()
 			.png()
-			.toBuffer();
-		const { width, height } = await sharp(image).metadata();
-		commaLayerCache = { image, width, height };
+			.toBuffer({ resolveWithObject: true });
+		commaLayerCache = { image: data, width: info.width, height: info.height };
 	}
 	return commaLayerCache;
 }
@@ -156,7 +155,7 @@ export async function renderText(markup, font, width, options = {}) {
 	const { align = "left" } = options;
 	const hasWeight = /\b(?:Bold|Semi-?Bold|Medium|Light|Book|Black|Heavy|Thin|[1-9]00)\b/i.test(font);
 	const text = hasWeight ? markup : `<span weight="${BASE_WEIGHT}">${markup}</span>`;
-	return sharp({
+	const { data, info } = await sharp({
 		text: {
 			text,
 			font,
@@ -168,16 +167,15 @@ export async function renderText(markup, font, width, options = {}) {
 		},
 	})
 		.png()
-		.toBuffer();
+		.toBuffer({ resolveWithObject: true });
+	return { image: data, width: info.width, height: info.height };
 }
 
 export async function renderRightText(markup, font, width, options = {}) {
-	const image = await renderText(markup, font, width, {
+	return renderText(markup, font, width, {
 		...options,
 		align: "right",
 	});
-	const { width: imageWidth } = await sharp(image).metadata();
-	return { image, width: imageWidth };
 }
 
 export async function fitText(text, options) {
@@ -186,12 +184,21 @@ export async function fitText(text, options) {
 	let last;
 	for (const size of sizes) {
 		const font = `${family} ${weight ? `${weight} ` : ""}${size}`;
-		const image = await renderText(`<span foreground="${colour}">${escapePango(text)}</span>`, font, width, { align });
-		const { height } = await sharp(image).metadata();
-		last = { image, height, size };
-		if (height <= maxHeight) break;
+		const rendered = await renderText(`<span foreground="${colour}">${escapePango(text)}</span>`, font, width, { align });
+		last = { ...rendered, size };
+		if (rendered.height <= maxHeight) break;
 	}
 	return last;
+}
+
+export function fitHeading(text, options = {}) {
+	const { sizes = TITLE_SIZES, width = CONTENT_WIDTH, maxHeight = TITLE_MAX_HEIGHT } = options;
+	return fitText(text, { colour: COLOURS.brightWhite, sizes, width, maxHeight });
+}
+
+export function fitDescription(text, options = {}) {
+	const { sizes = [30, 27, 24], width = CONTENT_WIDTH, maxHeight = 70 } = options;
+	return fitText(text, { colour: COLOURS.muted, weight: "", sizes, width, maxHeight });
 }
 
 function cachedText(key, factory) {
@@ -210,13 +217,21 @@ export function labelLayer(accent, primary, secondary = "", separator = "\u2002"
 	});
 }
 
+export function countLayer(count, unit) {
+	const key = `count|${count}|${unit}`;
+	return cachedText(key, () => {
+		const countMarkup = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${count}</span>`;
+		const unitMarkup = `<span foreground="${COLOURS.muted}">${escapePango(unit.toUpperCase())}</span>`;
+		return renderRightText(`${countMarkup} ${unitMarkup}`, "Work Sans 25", 400);
+	});
+}
+
 const BRAND_BLUR = 5.0;
 const BRAND_BLUR_PADDING = Math.ceil(BRAND_BLUR * 3);
 const BRAND_MARKUP = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 37">VALE.ROCKS</span>`;
 const BRAND_NAME_MARKUP = `<span foreground="${COLOURS.brightWhite}" font_desc="Work Sans Bold 37">VALE</span>`;
 
-async function horizontalBlur(image) {
-	const { width, height } = await sharp(image).metadata();
+async function horizontalBlur(image, width, height) {
 	const padding = BRAND_BLUR_PADDING;
 	const svg = `
 		<svg width="${width + padding * 2}" height="${height + padding * 2}">
@@ -233,8 +248,8 @@ async function horizontalBlur(image) {
 
 async function renderBrand() {
 	const [brand, name] = await Promise.all([renderText(BRAND_MARKUP, "Work Sans 37", 500), renderText(BRAND_NAME_MARKUP, "Work Sans 37", 500)]);
-	const { width, height } = await sharp(brand).metadata();
-	const blurredBrand = await horizontalBlur(brand);
+	const { width, height } = brand;
+	const blurredBrand = await horizontalBlur(brand.image, width, height);
 	const padding = BRAND_BLUR_PADDING;
 	const canvas = await sharp({
 		create: {
@@ -246,12 +261,12 @@ async function renderBrand() {
 	})
 		.composite([
 			{ input: blurredBrand, left: 0, top: 0 },
-			{ input: name, left: padding, top: padding },
+			{ input: name.image, left: padding, top: padding },
 		])
 		.png()
 		.toBuffer();
 
-	return sharp(canvas)
+	const { data, info } = await sharp(canvas)
 		.extract({
 			left: padding,
 			top: padding,
@@ -259,28 +274,54 @@ async function renderBrand() {
 			height,
 		})
 		.png()
-		.toBuffer();
+		.toBuffer({ resolveWithObject: true });
+	return { image: data, width: info.width, height: info.height };
 }
 
 export function brandLayer() {
 	return cachedText("brand", renderBrand);
 }
 
-export async function brandAlignedTop(image) {
+export async function brandAlignedTop(layer) {
 	const brand = await brandLayer();
-	const [brandMeta, imageMeta] = await Promise.all([sharp(brand).metadata(), sharp(image).metadata()]);
-	return BRAND_TOP + brandMeta.height - imageMeta.height;
+	return BRAND_TOP + brand.height - layer.height;
 }
 
-export async function compose(layers, accent) {
+export function stackLayers(items) {
+	const height = items.reduce((total, { layer, gap = 0 }) => total + gap + layer.height, 0);
+	let top = contentTop(height);
+
+	return items.map(({ layer, gap = 0 }) => {
+		top += gap;
+		const spec = { input: layer.image, top, left: MARGIN };
+		top += layer.height;
+		return spec;
+	});
+}
+
+export async function composeCard({ accent, label, content = [], accessory, background: imageBackground, format = "png" }) {
+	const [brand, accessoryLayer] = await Promise.all([brandLayer(), accessory]);
+	const layers = [{ input: label.image, top: LABEL_TOP, left: MARGIN }, ...content, { input: brand.image, top: BRAND_TOP, left: MARGIN }];
+
+	if (accessoryLayer) {
+		layers.push({
+			input: accessoryLayer.image,
+			top: await brandAlignedTop(accessoryLayer),
+			left: WIDTH - MARGIN - accessoryLayer.width,
+		});
+	}
+
+	return compose(layers, accent, imageBackground, { format });
+}
+
+export async function compose(layers, accent, imageBackground, { format = "png" } = {}) {
 	for (const [index, layer] of layers.entries()) {
 		if (!layer?.input) {
 			throw new TypeError(`Open Graph layer ${index} has no input.`);
 		}
 	}
-	const output = await sharp(await background(accent))
-		.composite(layers)
-		.webp({ quality: 82, effort: 4 })
-		.toBuffer();
+	const image = sharp(imageBackground ?? (await background(accent))).composite(layers);
+	const output =
+		format === "webp" ? await image.webp({ quality: 90, effort: 6, smartSubsample: true }).toBuffer() : await image.png({ palette: true, quality: 100, effort: 7, compressionLevel: 9 }).toBuffer();
 	return new Uint8Array(output);
 }

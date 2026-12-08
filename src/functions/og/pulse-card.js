@@ -1,5 +1,5 @@
 import sharp from "sharp";
-import { ACCENTS, BRAND_TOP, COLOURS, LABEL_TOP, MARGIN, WIDTH, brandLayer, compose, contentTop, labelLayer } from "./shared.js";
+import { ACCENTS, COLOURS, WIDTH, composeCard, contentTop, labelLayer } from "./shared.js";
 
 const ACCENT = ACCENTS.red;
 const YEAR_WIDTH = 1000;
@@ -13,24 +13,22 @@ function yearMarkup(svgYear) {
 }
 
 async function yearLayer(svgYear) {
-	return sharp(Buffer.from(yearMarkup(svgYear)))
+	const { data, info } = await sharp(Buffer.from(yearMarkup(svgYear)))
 		.png()
-		.toBuffer();
+		.toBuffer({ resolveWithObject: true });
+	return { image: data, width: info.width, height: info.height };
 }
 
 export default async function pulseCard(pulse) {
 	const svgYear = await pulse.svg_year;
-	const [label, year, brand] = await Promise.all([labelLayer(ACCENT.accent, "PULSE"), yearLayer(String(svgYear)), brandLayer()]);
-	const { width, height } = await sharp(year).metadata();
-	const left = Math.round((WIDTH - width) / 2);
-	const top = contentTop(height);
+	const [label, year] = await Promise.all([labelLayer(ACCENT.accent, "PULSE"), yearLayer(String(svgYear))]);
+	const content = [
+		{
+			input: year.image,
+			top: contentTop(year.height),
+			left: Math.round((WIDTH - year.width) / 2),
+		},
+	];
 
-	return compose(
-		[
-			{ input: label, top: LABEL_TOP, left: MARGIN },
-			{ input: year, top, left },
-			{ input: brand, top: BRAND_TOP, left: MARGIN },
-		],
-		ACCENT,
-	);
+	return composeCard({ accent: ACCENT, label, content });
 }

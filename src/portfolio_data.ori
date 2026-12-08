@@ -2,6 +2,7 @@ functions/validate-schema.js(portfolio-schema.yaml/)(portfolio)
 → (_) => Tree.map(_, (portfolio, fileName) => {
 	...portfolio
 	file_name: Origami.basename(fileName)
+	og_image: functions/og/portfolio-image.js(Origami.basename(fileName))
 })
 → (_) => Tree.mapExtension(_, ".md->.html", {
 	value: (portfolio) => functions/parse-markdown.js(portfolio)

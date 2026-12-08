@@ -1,0 +1,5 @@
+(paginated, template, wrap) => Tree.mapExtension(
+	Tree.filter(paginated, (page) => page.pageNumber > 1),
+	"→.html",
+	{ value: (page) => wrap(template(page)) }
+)

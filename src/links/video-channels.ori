@@ -4,7 +4,7 @@
 	og_description: "Links to my favourite channels."
 	stylesheet: "pages/links.css"
 	canonical: "/links/video-channels"
-	image: "/assets/og/links/video-channels.webp"
+	image: "/assets/og/links/video-channels.png"
 
 _body:
 `<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Links</span>

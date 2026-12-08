@@ -304,11 +304,13 @@ I value having embeds on websites. Not only do they make content _significantly_
 Where there isn't something easily extracted or designated as an `og:image`, a page receives an image generated through a pipeline I constructed. My site's palette is extracted and converted from the colour variables in my CSS, and then images for every page that needs them are composed using [Sharp](https://sharp.pixelplumbing.com). Each content type has a different template that is populated with metadata I meticulously maintain across my site. Sharp uses Pango to handle all the text. Many people use a headless browser screenshot system to generate `og:images`, but my site has an obscene amount of content, so it is important to me that this generation process is quick and scalable while being easy to maintain -- all things that a complex browser screenshot system wouldn't be.
 
 <figure class="shorter">
-<img src="/assets/og/posts/the-implementation-of-this-site.webp" alt="A card with a black-to-magenta background gradient with dots and commas spaced evenly over it. At the top left is the type of content ('Post - Meta'). In the middle is the post title and og:description. At the bottom left is the 'Vale.Rocks' logo, and on the right are the publication and last modification dates.">
+<img src="/assets/og/posts/the-implementation-of-this-site.png" alt="A card with a black-to-magenta background gradient with dots and commas spaced evenly over it. At the top left is the type of content ('Post', 'Meta'). In the middle is the post title and og:description. At the bottom left is the 'Vale.Rocks' logo, and on the right are the publication and last modification dates.">
 <figcaption>The `og:image` for this article.</figcaption>
 </figure>
 
-Though I have a general distaste for WEBP, all images I format for the purpose of embedding are of the file type due to it having the [best combination of compatibility](https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/) and file size.
+These generated images are in the PNG format indexed to 256-colour due to heavily using smooth gradients, solid colours, and text, which look extremely poor when compressed in other formats. Embed images are ideally kept small, so this compression is a must. Should a post go viral on a distributed platform, that can easily lead to hundreds of thousands of server instances and user clients fetching the embed image, so minimising this size is crucial.
+
+Though I have a general distaste for WebP, it is often what I'll reach for if using a photograph as an `og:image`. The compression issues are less of a problem with complex images, and the file type hits the best balance of [compatibility](https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/) and file size.
 
 ## Information Architecture
 

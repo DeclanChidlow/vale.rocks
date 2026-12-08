@@ -1,9 +1,10 @@
-(portfolio_data, testimonials_data) => main_template.ori({
+(portfolio_data, testimonials_data) => ({
 	title: "Portfolio"
 	description: "My portfolio of works, including design and development endeavours, presented for your perusal."
+	og_description: "A collection of my design and development work."
 	stylesheet: "pages/portfolio.css"
 	canonical: "/portfolio"
-	template_image: "portfolio"
+	image: "/assets/og/sections/portfolio.png"
 	tools: [ "Excel", "Git", "Word", "npm", "Bootstrap", "PWA", "PHPStorm", "PHP", "Vite", "Lightroom", "GitHub", "BASH", "Less", "Vercel", "VS Code", "Postman", "Zed", "Ollama", "Photoshop", "Build Awesome", "Stripe", "Canva", "SVG", "Cloudflare", "XML", "cPanel", "OpenAI API", "DNS", "JavaScript", "TypeScript", "HTML", "GitLab", "Audacity", "Lighthouse", "Figma", "SCSS", "Windows", "Hetzner Cloud", "SQL", "Yarn", "Docker", "AWS", "Node.js", "Caddy", "Polypane", "Blender", "Prettier", "Gemini", "Linux", "WordPress", "Core Web Vitals", "Ghost", "Illustrator", "REST API", "React", "Jekyll", "Bun", "Claude", "Deno", "Astro", "WebStorm", "Bruno", "Digital Ocean","InDesign", "Penpot", "Tailwind CSS", "PowerPoint", "CSS", "DataGrip", "XSLT" ]
 	randoms: Origami.randomsFrom(Origami.shell('git rev-parse --short HEAD'))
 

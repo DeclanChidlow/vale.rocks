@@ -3,6 +3,7 @@ functions/validate-schema.js(pulse-schema.yaml/)(pulse)
 	...pulse
 	type: "pulse"
 	file_name: Origami.basename(fileName)
+	pub_time: `${ Origami.basename(fileName) }-12-31`
 })
 → (_) => Tree.mapExtension(_, ".md->.html", {
 	value: (pulse) => functions/parse-markdown.js(pulse)

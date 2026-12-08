@@ -2,7 +2,7 @@
 	title: `Tag: ${ tag }`
 	description: `Articles, micro posts, videos, and other content on Vale.Rocks tagged with ${ tag }. Everything relating to ${ info.description }`
 	og_description: `Content tagged with ${ tag }.`
-	image: `/assets/og/tags/${ slug }.webp`
+	image: `/assets/og/tags/${ slug }.png`
 	stylesheet: "pages/firehose.css"
 	canonical: `/tags/${ slug }`
 
