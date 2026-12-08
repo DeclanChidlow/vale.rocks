@@ -105,6 +105,7 @@ function accent(variable) {
 export const ACCENTS = {
 	magenta: accent("magenta"),
 	red: accent("red"),
+	green: accent("green"),
 	blue: accent("blue"),
 	cyan: accent("cyan"),
 	amber: accent("orange"),

@@ -28,7 +28,7 @@ main header {
 	}
 }
 
-article .readable p:first-child {
+article .readable > p:first-child {
 	&::first-letter {
 		float: left;
 		margin-block-start: 0.5rem;

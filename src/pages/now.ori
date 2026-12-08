@@ -1,9 +1,10 @@
-(paginated_nows, current_now) => main_template.ori({
+(paginated_nows, current_now) => ({
     title: paginated_nows ? `Now Archive` : "Now"
     description: "An actively updated page outlining what Declan Chidlow is currently up to at any given time. Covering more generally what Vale is doing, and also at this specific time. Also shows song currently being listened to via ListenBrainz and current status via imood."
     og_description: "What I'm up to at present."
     stylesheet: "pages/now.css"
     canonical: paginated_nows ? `/now/${paginated_nows.pageNumber}` : `/now`
+    image: "/assets/og/sections/now.png"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore data-pagefind-filter="Content Type:Now">Now</h1>

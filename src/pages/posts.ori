@@ -1,10 +1,10 @@
-(posts_data) => main_template.ori({
+(posts_data) => ({
 	title: "Posts"
 	description: "My long-form, structured writing including essays, tutorials, reviews, and more on various topics presented for your reading pleasure. These topics include development, design, and digital culture. Fully sortable and filterable."
 	og_description: "My long-form, structured writing."
 	stylesheet: "pages/posts.css"
 	canonical: "/posts"
-	template_image: "post"
+	image: "/assets/og/sections/posts.png"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore>Posts</h1>

@@ -31,15 +31,59 @@
 		games: ./library/games.ori(library_data.games)
 	}
 	(grouped_by_tag) = Tree.groupBy(firehose_data.ori, (item) => item.tags)
+	(elsewhere_data) = Tree.reverse(Tree.sort((https://vale.rocks/external/elsewhere.json), (item) => item.pub_time))
+	(current_now) = functions/current-now.js(now_data.ori)
+
+	(paginated) = {
+		micros = Tree.paginate(micro_data.ori, 30)
+		photography = Tree.paginate(photography_data.ori, 50)
+		videos = Tree.paginate(video_data.ori, 30)
+		elsewhere = Tree.paginate(elsewhere_data, 50)
+		now = Tree.paginate(now_data.ori, 50)
+		firehose = Tree.paginate(firehose_data.ori, 30)
+		demos = process.env.CODEPEN_API_KEY ? Tree.paginate(demo_data.ori, 30) : undefined
+	}
+
+	(section_pages) = {
+		posts = pages/posts.ori(post_data.ori)
+		portfolio = pages/portfolio.ori(portfolio_data.ori, testimonials_data.yaml)
+		micros = pages/micros.ori(Tree.first(paginated.micros))
+		photography = pages/photography.ori(Tree.first(paginated.photography))
+		videos = pages/videos.ori(Tree.first(paginated.videos))
+		elsewhere = pages/elsewhere.ori(Tree.first(paginated.elsewhere))
+		now = pages/now.ori(null, current_now)
+		firehose = pages/firehose.ori(Tree.first(paginated.firehose))
+		demos = process.env.CODEPEN_API_KEY ? pages/demos.ori(Tree.first(paginated.demos)) : undefined
+	}
+
+	(section_cards) = functions/og/sections.js({
+		posts: { page: section_pages.posts, count: Tree.size(post_data.ori) }
+		micros: { page: section_pages.micros, count: Tree.size(micro_data.ori) }
+		photography: { page: section_pages.photography, count: Tree.size(photography_data.ori) }
+		videos: { page: section_pages.videos, count: Tree.size(video_data.ori) }
+		firehose: { page: section_pages.firehose, count: Tree.size(firehose_data.ori) }
+		now: { page: section_pages.now }
+		elsewhere: { page: section_pages.elsewhere, count: Tree.size(elsewhere_data) }
+		portfolio: { page: section_pages.portfolio, count: Tree.size(portfolio_data.ori) }
+		demos: { page: section_pages.demos, count: process.env.CODEPEN_API_KEY ? Tree.size(demo_data.ori) : undefined }
+	})
 	assets/ = Tree.deepMerge(./assets, {
 		og/ = {
-			posts/ = Tree.mapExtension(post_data.ori, ".html→.webp", {
+			posts/ = Tree.mapExtension(post_data.ori, ".html→.png", {
 				value: (post) => functions/og/card.js(post)
 			})
-			// Micros with an extracted image use it directly, so only generate cards for the rest.
-			micros/ = Tree.mapExtension(Tree.filter(micro_data.ori, (micro) => !micro.image), ".html→.webp", {
-				value: (micro) => functions/og/micro-card.js(micro)
+			portfolio/ = Tree.mapExtension(portfolio_data.ori, ".html→.webp", {
+				value: (post) => functions/og/portfolio-card.js(post)
 			})
+			micros/ = {
+				...Tree.mapExtension(Tree.filter(micro_data.ori, (micro) => !micro.image && !micro.image_source), ".html→.png", {
+					value: (micro) => functions/og/micro-card.js(micro)
+				})
+				...Tree.map(Tree.filter(micro_data.ori, (micro) => micro.image_source), {
+					key: (micro, fileName) => `${ Origami.basename(fileName) }.webp`
+					value: (micro) => functions/og/convert-image.js(micro)
+				})
+			}
 			...(functions/og/collections.js({
 				links: {
 					meta: links_meta
@@ -50,11 +94,12 @@
 					data: library_data
 				}
 			}))
-			pulse/ = Tree.mapExtension(pulse_data.ori, ".html→.webp", {
+			sections/ = section_cards
+			pulse/ = Tree.mapExtension(pulse_data.ori, ".html→.png", {
 				value: (pulse) => functions/og/pulse-card.js(pulse)
 			})
 			tags/ = {
-				index.webp = functions/og/tag-card.js({
+				index.png = functions/og/tag-card.js({
 					name: "Tags"
 					description: "All site content categorised with tags."
 					count: Tree.size(grouped_by_tag)
@@ -64,7 +109,7 @@
 					shape: false
 				})
 				...Tree.map(grouped_by_tag, {
-					key: (items, tag) => `${ Origami.slug(tag) }.webp`
+					key: (items, tag) => `${ Origami.slug(tag) }.png`
 					value: (items, tag) => functions/og/tag-card.js({
 						name: tag
 						info: functions/tag-info.js(tag_data.yaml, Origami.slug(tag))
@@ -87,70 +132,62 @@
 
 	(combined_post_feed) = Tree.reverse(Tree.sort({ ...post_data.ori, ...pulse_data.ori }, (item) => item.pub_time)) 
 	posts/ = {
-		index.html = pages/posts.ori(post_data.ori)
+		index.html = main_template.ori(section_pages.posts)
 		...Tree.map(post_data.ori, post_template.ori)
 		feed.json = Origami.json(post_syndication.ori(Tree.take(combined_post_feed, 10)))
 		feed.xml = Origami.rss(post_syndication.ori(Tree.take(combined_post_feed, 10)))
 	}
 
 	portfolio/ = {
-		index.html = pages/portfolio.ori(portfolio_data.ori, testimonials_data.yaml)
+		index.html = main_template.ori(section_pages.portfolio)
 		...Tree.map(portfolio_data.ori, portfolio_template.ori)
 	}
 
-	(paginated_micros) = Tree.paginate(micro_data.ori, 30)
 	micros/ = {
-		index.html = pages/micros.ori(Tree.first(paginated_micros))
-		...functions/paginated-pages.js(paginated_micros, pages/micros.ori)
+		index.html = main_template.ori(section_pages.micros)
+		...paginated-pages.ori(paginated.micros, pages/micros.ori, main_template.ori)
 		...Tree.map(micro_data.ori, micro_template.ori)
 		feed.json = Origami.json(micro_syndication.ori(Tree.take(micro_data.ori, 30)))
 		feed.xml = Origami.rss(micro_syndication.ori(Tree.take(micro_data.ori, 30)))
 	}
 
-	(paginated_photography) = Tree.paginate(photography_data.ori, 50)
 	photography/ = {
-		index.html = pages/photography.ori(Tree.first(paginated_photography))
-		...functions/paginated-pages.js(paginated_photography, pages/photography.ori)
+		index.html = main_template.ori(section_pages.photography)
+		...paginated-pages.ori(paginated.photography, pages/photography.ori, main_template.ori)
 		...Tree.map(photography_data.ori, photography_template.ori)
 		feed.json = Origami.json(photography_syndication.ori(Tree.take(photography_data.ori, 50)))
 		feed.xml = Origami.rss(photography_syndication.ori(Tree.take(photography_data.ori, 50)))
 	}
 
-	(paginated_videos) = Tree.paginate(video_data.ori, 30)
 	videos/ = {
-		index.html = pages/videos.ori(Tree.first(paginated_videos))
-		...functions/paginated-pages.js(paginated_videos, pages/videos.ori)
+		index.html = main_template.ori(section_pages.videos)
+		...paginated-pages.ori(paginated.videos, pages/videos.ori, main_template.ori)
 		...Tree.map(video_data.ori, video_template.ori)
 		feed.json = Origami.json(video_syndication.ori(Tree.take(video_data.ori, 30)))
 		feed.xml = Origami.rss(video_syndication.ori(Tree.take(video_data.ori, 30)))
 	}
 
 	...(process.env.CODEPEN_API_KEY ? {
-		(paginated_demos) = Tree.paginate(demo_data.ori, 30)
 		demos/ = {
-			index.html = pages/demos.ori(Tree.first(paginated_demos))
-			...functions/paginated-pages.js(paginated_demos, pages/demos.ori)
+			index.html = main_template.ori(section_pages.demos)
+			...paginated-pages.ori(paginated.demos, pages/demos.ori, main_template.ori)
 			...Tree.map(demo_data.ori, demo_template.ori)
 			feed.json = Origami.json(demo_syndication.ori(Tree.take(demo_data.ori, 30)))
 			feed.xml = Origami.rss(demo_syndication.ori(Tree.take(demo_data.ori, 30)))
 		}
 	} : {})
 
-	(elsewhere_data) = Tree.reverse(Tree.sort((https://vale.rocks/external/elsewhere.json), (item) => item.pub_time))
-	(paginated_elsewhere) = Tree.paginate(elsewhere_data , 50)
 	elsewhere/ = {
-		index.html = pages/elsewhere.ori(Tree.first(paginated_elsewhere))
-		...functions/paginated-pages.js(paginated_elsewhere, pages/elsewhere.ori)
+		index.html = main_template.ori(section_pages.elsewhere)
+		...paginated-pages.ori(paginated.elsewhere, pages/elsewhere.ori, main_template.ori)
 		feed.json = Origami.json(elsewhere_syndication.ori(Tree.take(elsewhere_data, 100)))
 		feed.xml = Origami.rss(elsewhere_syndication.ori(Tree.take(elsewhere_data, 100)))
 	}
 
-	(paginated_now) = Tree.paginate(now_data.ori, 50)
-	(current_now) = functions/current-now.js(now_data.ori)
 	now/ = {
-		index.html = pages/now.ori(null, current_now)
-		...Tree.mapExtension(paginated_now, "→.html", {
-			value: (page) => pages/now.ori(page, current_now)
+		index.html = main_template.ori(section_pages.now)
+		...Tree.mapExtension(paginated.now, "→.html", {
+			value: (page) => main_template.ori(pages/now.ori(page, current_now))
 		})
 	}
 
@@ -175,10 +212,9 @@
 		games.html: main_template.ori(library_meta.games)
 	})
 
-	(paginated_firehose) = Tree.paginate(firehose_data.ori, 30)
 	firehose/ = {
-		index.html = pages/firehose.ori(Tree.first(paginated_firehose))
-		...functions/paginated-pages.js(paginated_firehose, pages/firehose.ori)
+		index.html = main_template.ori(section_pages.firehose)
+		...paginated-pages.ori(paginated.firehose, pages/firehose.ori, main_template.ori)
 	}
 
 	tags/ = {

@@ -4,7 +4,7 @@
 	og_description: "Books I've read."
 	stylesheet: "pages/library.css"
 	canonical: "/library/books"
-	image: "/assets/og/library/books.webp"
+	image: "/assets/og/library/books.png"
 
 	_body: `
 		<span class="section" data-pagefind-ignore data-pagefind-filter="Content Type">Library</span>

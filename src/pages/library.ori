@@ -3,7 +3,7 @@
 	description: "Every bit of media I've logged in recent history presented for your perusal and my reference/recommendation. Includes books, films, series, music, and games."
 	og_description: "A full collection of media I've consumed."
 	canonical: "/library"
-	image: "/assets/og/library/index.webp"
+	image: "/assets/og/library/index.png"
 
 	_body: `
 		<h1 class="section" data-pagefind-ignore>Library</h1>
