@@ -142,6 +142,9 @@
     - start: 2022-04-11
       finish: 2022-12-24
       status: Read
+- title: "Timmy Failure: Sanitised For Your Protection"
+  release_year: 2015
+  authors: Stephan Pastis
 - title: Old Wounds
   release_year: 2015
   authors: Valve
@@ -184,6 +187,15 @@
   release_year: 2014
   authors: Holly Black
   notes: My enjoyment of this series was very much impacted by one of the characters sharing my name.
+- title: "Timmy Failure: We Meet Again"
+  release_year: 2014
+  authors: Stephan Pastis
+- title: "Timmy Failure: Now Look What You've Done"
+  release_year: 2014
+  authors: Stephan Pastis
+- title: "Timmy Failure: Mistakes Were Made"
+  release_year: 2013
+  authors: Stephan Pastis
 - title: Practical Typography
   release_year: 2013
   authors: Matthew Butterick
