@@ -1,9 +1,10 @@
-// Based on Puddle.js
+// Originally based on Puddle.js
 // https://batmannair.com/puddle.js/
 
 const CONFIG = {
 	DEFAULT_UPDATE_INTERVAL: 100,
-	MIN_NODE_SIZE: 10,
+	MIN_NODE_SIZE: 20,
+	MAX_NODE_COUNT: 1800,
 	MAX_RIPPLE_STRENGTH: 100.0,
 	FORCE_DAMPENING_RATIO: 0.85,
 	FORCE_CUTOFF: 2,
@@ -11,157 +12,163 @@ const CONFIG = {
 	MOUSE_DELAY: 500,
 };
 
-const ASCII_THRESHOLDS = CONFIG.ASCII_SHADES.map((_, index) => (index * 100.0) / (CONFIG.ASCII_SHADES.length - 1));
+const SHADE_STEP = 100 / (CONFIG.ASCII_SHADES.length - 1);
 
-class AsciiNode {
-	constructor(xx, yy, data) {
-		this.xx = xx;
-		this.yy = yy;
-		this.data = data;
-		this.currentForce = 0;
-		this.nextForce = 0;
-		this.isAddedToUpdate = false;
-		this.element = this.#createNodeElement();
+function getShade(force) {
+	const clampedForce = Math.max(0, Math.min(100, force));
+	return CONFIG.ASCII_SHADES[Math.ceil(clampedForce / SHADE_STEP)];
+}
+
+class AsciiRenderer {
+	constructor(container, numRows, numCols, nodeSize) {
+		this.numRows = numRows;
+		this.numCols = numCols;
+		this.chars = Array.from({ length: numRows }, () => new Array(numCols).fill(" "));
+		this.isDirty = false;
+
+		container.style.setProperty("--puddle-node-size", `${nodeSize}px`);
+		container.textContent = this.chars.map((row) => row.join("")).join("\n");
+		this.textNode = container.firstChild;
 	}
 
-	#createNodeElement() {
-		const element = document.createElement("span");
-		element.dataset.xx = this.xx;
-		element.dataset.yy = this.yy;
-		this.#drawNode(0, element);
-		return element;
+	set(xx, yy, shade) {
+		if (this.chars[yy][xx] === shade) return;
+
+		this.chars[yy][xx] = shade;
+		this.isDirty = true;
 	}
 
-	startRipple(rippleStrength = this.data.maxRippleStrength) {
-		this.currentForce = rippleStrength;
-		this.#drawNode(rippleStrength, this.element);
-		this.#updateNeighbors();
-	}
+	flush() {
+		if (!this.isDirty) return;
 
-	#updateNeighbors() {
-		this.data.addToUpdateQueue(this.xx - 1, this.yy - 1);
-		this.data.addToUpdateQueue(this.xx, this.yy - 1);
-		this.data.addToUpdateQueue(this.xx + 1, this.yy - 1);
-		this.data.addToUpdateQueue(this.xx - 1, this.yy);
-		this.data.addToUpdateQueue(this.xx + 1, this.yy);
-		this.data.addToUpdateQueue(this.xx - 1, this.yy + 1);
-		this.data.addToUpdateQueue(this.xx, this.yy + 1);
-		this.data.addToUpdateQueue(this.xx + 1, this.yy + 1);
-	}
-
-	updateNode() {
-		const { forceDampeningRatio } = this.data;
-		const neighborSum = this.#getNeighborForces();
-
-		this.nextForce = (neighborSum / 2 - this.nextForce) * forceDampeningRatio;
-		this.data.addToDrawQueue(this.xx, this.yy);
-	}
-
-	#getNeighborForces() {
-		return this.#getNodeForce(this.xx, this.yy - 1) + this.#getNodeForce(this.xx, this.yy + 1) + this.#getNodeForce(this.xx + 1, this.yy) + this.#getNodeForce(this.xx - 1, this.yy);
-	}
-
-	#getNodeForce(xx, yy) {
-		const node = this.data.getNode(xx, yy);
-		return node?.currentForce || 0;
-	}
-
-	#drawNode(forceMagnitude, element) {
-		const clampedForce = Math.max(0, Math.min(100, forceMagnitude));
-		const index = ASCII_THRESHOLDS.findIndex((threshold) => threshold >= clampedForce);
-		element.textContent = CONFIG.ASCII_SHADES[index];
-	}
-
-	computeForceAndDrawNode() {
-		if (Math.abs(this.nextForce) < this.data.forceCutOff) {
-			this.nextForce = 0;
-		}
-
-		this.#drawNode(this.nextForce, this.element);
-		[this.currentForce, this.nextForce] = [this.nextForce, this.currentForce];
-		this.#updateNeighbors();
+		this.textNode.nodeValue = this.chars.map((row) => row.join("")).join("\n");
+		this.isDirty = false;
 	}
 }
 
 class PuddleData {
-	constructor(numRows, numCols) {
-		this.nodeList = new Array(numRows * numCols);
-		this.updateQueue = new Set();
-		this.drawQueue = new Set();
+	constructor(numRows, numCols, renderer) {
 		this.numRows = numRows;
 		this.numCols = numCols;
-		this.isUpdateDone = true;
+		this.renderer = renderer;
+		this.stride = numCols + 2;
+
+		const paddedRows = numRows + 2;
+		const size = paddedRows * this.stride;
+
+		this.current = new Float64Array(size);
+		this.next = new Float64Array(size);
+		this.queued = new Uint8Array(size);
+		this.updateQueue = new Int32Array(size);
+		this.updateLen = 0;
+		this.drawQueue = new Int32Array(size);
+		this.mouseThrottleMap = new Float64Array(size);
+
 		this.maxRippleStrength = CONFIG.MAX_RIPPLE_STRENGTH;
 		this.forceDampeningRatio = CONFIG.FORCE_DAMPENING_RATIO;
 		this.forceCutOff = CONFIG.FORCE_CUTOFF;
-		this.mouseThrottleMap = new Map();
-	}
 
-	refresh(numRows, numCols) {
-		this.nodeList = new Array(numRows * numCols);
-		this.updateQueue.clear();
-		this.drawQueue.clear();
-		this.numRows = numRows;
-		this.numCols = numCols;
-		this.isUpdateDone = true;
-		this.mouseThrottleMap.clear();
-	}
+		this.borderIndices = [];
 
-	isValidCoordinate(xx, yy) {
-		return xx >= 0 && xx < this.numCols && yy >= 0 && yy < this.numRows;
+		for (let yy = 0; yy < paddedRows; yy++) {
+			for (let xx = 0; xx < this.stride; xx++) {
+				if (xx === 0 || xx === this.stride - 1 || yy === 0 || yy === paddedRows - 1) {
+					const index = yy * this.stride + xx;
+					this.queued[index] = 1;
+					this.borderIndices.push(index);
+				}
+			}
+		}
 	}
 
 	getIndex(xx, yy) {
-		return yy * this.numCols + xx;
+		return (yy + 1) * this.stride + (xx + 1);
 	}
 
-	appendNode(node, index) {
-		this.nodeList[index] = node;
+	#enqueue(index) {
+		if (this.queued[index]) return;
+
+		this.queued[index] = 1;
+		this.updateQueue[this.updateLen++] = index;
 	}
 
-	getNode(xx, yy) {
-		return this.isValidCoordinate(xx, yy) ? this.nodeList[this.getIndex(xx, yy)] : null;
+	#enqueueNeighbors(index) {
+		const stride = this.stride;
+
+		this.#enqueue(index - stride - 1);
+		this.#enqueue(index - stride);
+		this.#enqueue(index - stride + 1);
+		this.#enqueue(index - 1);
+		this.#enqueue(index + 1);
+		this.#enqueue(index + stride - 1);
+		this.#enqueue(index + stride);
+		this.#enqueue(index + stride + 1);
 	}
 
-	addToUpdateQueue(xx, yy) {
-		if (!this.isValidCoordinate(xx, yy)) return;
-
+	startRipple(xx, yy, strength = this.maxRippleStrength) {
 		const index = this.getIndex(xx, yy);
-		const node = this.nodeList[index];
-
-		if (!node.isAddedToUpdate) {
-			this.updateQueue.add(index);
-			node.isAddedToUpdate = true;
-		}
-	}
-
-	addToDrawQueue(xx, yy) {
-		this.drawQueue.add(this.getIndex(xx, yy));
-	}
-
-	drawElements() {
-		for (const index of this.drawQueue) {
-			this.nodeList[index].computeForceAndDrawNode();
-		}
-		this.drawQueue.clear();
+		this.current[index] = strength;
+		this.renderer.set(xx, yy, getShade(strength));
+		this.renderer.flush();
+		this.#enqueueNeighbors(index);
 	}
 
 	updateElements() {
-		if (!this.isUpdateDone) {
-			console.warn("Previous update not completed, skipping update");
-			return;
+		const end = this.updateLen;
+		if (!end) return;
+
+		const { current, next, queued, updateQueue, drawQueue, forceDampeningRatio, forceCutOff, stride } = this;
+		let drawLen = 0;
+
+		for (let i = 0; i < end; i++) {
+			const index = updateQueue[i];
+			queued[index] = 0;
+
+			const neighborSum = current[index - stride] + current[index + stride] + current[index + 1] + current[index - 1];
+			let force = (neighborSum / 2 - next[index]) * forceDampeningRatio;
+			if (Math.abs(force) < forceCutOff) force = 0;
+
+			next[index] = force;
+			drawQueue[drawLen++] = index;
+		}
+		this.updateLen = 0;
+
+		const renderer = this.renderer;
+
+		for (let i = 0; i < drawLen; i++) {
+			const index = drawQueue[i];
+			const force = next[index];
+			const yy = ((index / stride) | 0) - 1;
+			const xx = index - (yy + 1) * stride - 1;
+
+			renderer.set(xx, yy, getShade(force));
+
+			next[index] = current[index];
+			current[index] = force;
+
+			this.#enqueueNeighbors(index);
 		}
 
-		this.isUpdateDone = false;
+		renderer.flush();
+	}
 
-		for (const index of this.updateQueue) {
-			this.nodeList[index].isAddedToUpdate = false;
-			this.nodeList[index].updateNode();
+	hasActiveForces() {
+		const { current, next } = this;
+
+		for (let i = 0; i < current.length; i++) {
+			if (current[i] !== 0 || next[i] !== 0) return true;
 		}
-		this.updateQueue.clear();
 
-		this.drawElements();
-		this.isUpdateDone = true;
+		return false;
+	}
+
+	resetQueue() {
+		this.updateLen = 0;
+		this.queued.fill(0);
+
+		for (const index of this.borderIndices) {
+			this.queued[index] = 1;
+		}
 	}
 }
 
@@ -174,16 +181,13 @@ class Puddle {
 
 		this.updateInterval = updateInterval;
 		this.nodeSize = CONFIG.MIN_NODE_SIZE;
+		this._rafId = 0;
+		this.lastUpdate = 0;
 
 		this.resizeHandler = this.#resizeHandler.bind(this);
+		this.updateLoop = this.#updateLoop.bind(this);
 		window.addEventListener("resize", this.resizeHandler);
 
-		this.#initialize();
-	}
-
-	#initialize() {
-		this.#setupDimensions();
-		this.data = new PuddleData(this.numRows, this.numCols);
 		this.#setupDelegatedListeners();
 		this.setupGrid();
 	}
@@ -191,18 +195,18 @@ class Puddle {
 	#setupDimensions() {
 		const { clientWidth, clientHeight } = this.parentNode;
 		const lesserDimension = Math.min(clientHeight, clientWidth);
-		this.nodeSize = Math.max(CONFIG.MIN_NODE_SIZE, (lesserDimension * 3) / 100);
 
-		if (clientHeight) {
-			this.numRows = Math.floor(clientHeight / this.nodeSize);
-			this.numCols = Math.floor(clientWidth / this.nodeSize);
-		}
+		// Keep cells large enough that the monospace glyphs do not crowd each other.
+		const baseNodeSize = Math.max(CONFIG.MIN_NODE_SIZE, (lesserDimension * 3) / 100);
+		const areaNodeSize = Math.sqrt((clientWidth * clientHeight) / CONFIG.MAX_NODE_COUNT);
+		this.nodeSize = Math.max(baseNodeSize, areaNodeSize);
+		this.numRows = Math.max(1, Math.floor(clientHeight / this.nodeSize));
+		this.numCols = Math.max(1, Math.floor(clientWidth / this.nodeSize));
 	}
 
 	#resizeHandler() {
 		clearTimeout(this._resizeTimeout);
 		this._resizeTimeout = setTimeout(() => {
-			this.#setupDimensions();
 			this.setupGrid();
 		}, 150);
 	}
@@ -211,60 +215,84 @@ class Puddle {
 		if (this._listenersSetup) return;
 		this._listenersSetup = true;
 
-		this.parentNode.addEventListener("click", (e) => {
-			const span = e.target.closest("span");
-			if (!span) return;
-			const xx = Number(span.dataset.xx);
-			const yy = Number(span.dataset.yy);
-			const node = this.data.getNode(xx, yy);
-			if (node) node.startRipple();
+		const locate = (event) => {
+			const xx = Math.floor(event.offsetX / this.nodeSize);
+			const yy = Math.floor(event.offsetY / this.nodeSize);
+
+			if (xx < 0 || xx >= this.numCols || yy < 0 || yy >= this.numRows) return null;
+			return [xx, yy];
+		};
+
+		this.parentNode.addEventListener("click", (event) => {
+			const point = locate(event);
+			if (point) this.#startRipple(point[0], point[1]);
 		});
 
-		this.parentNode.addEventListener("mousemove", (e) => {
-			const span = e.target.closest("span");
-			if (!span) return;
-			const xx = Number(span.dataset.xx);
-			const yy = Number(span.dataset.yy);
-			const key = `${xx},${yy}`;
+		this.parentNode.addEventListener("pointermove", (event) => {
+			if (event.pointerType !== "mouse") return;
+
+			const point = locate(event);
+			if (!point) return;
+
+			const [xx, yy] = point;
+			const index = this.data.getIndex(xx, yy);
 			const now = Date.now();
-			const lastTime = this.data.mouseThrottleMap.get(key) || 0;
-			if (now - lastTime < CONFIG.MOUSE_DELAY) return;
-			this.data.mouseThrottleMap.set(key, now);
-			const node = this.data.getNode(xx, yy);
-			if (node) node.startRipple();
+
+			if (now - this.data.mouseThrottleMap[index] < CONFIG.MOUSE_DELAY) return;
+			this.data.mouseThrottleMap[index] = now;
+
+			this.#startRipple(xx, yy);
 		});
 	}
 
-	setupGrid() {
-		clearInterval(this.updateLoop);
-		this.data.refresh(this.numRows, this.numCols);
+	#startRipple(xx, yy) {
+		this.data.startRipple(xx, yy);
+		this.#startUpdateLoop();
+	}
 
-		const fragment = document.createDocumentFragment();
-		this.parentNode.innerHTML = "";
+	#startUpdateLoop() {
+		if (this._rafId) return;
 
-		this.parentNode.style.cssText = `
-      grid-template-columns: repeat(${this.numCols}, ${this.nodeSize}px);
-      grid-template-rows: repeat(${this.numRows}, ${this.nodeSize}px);
-    `;
+		this.lastUpdate = performance.now();
+		this._rafId = requestAnimationFrame(this.updateLoop);
+	}
 
-		const totalNodes = this.numRows * this.numCols;
-		for (let i = 0; i < totalNodes; i++) {
-			const yy = Math.floor(i / this.numCols);
-			const xx = i % this.numCols;
+	#stopUpdateLoop() {
+		if (!this._rafId) return;
 
-			const node = new AsciiNode(xx, yy, this.data);
-			this.data.appendNode(node, i);
-			fragment.appendChild(node.element);
+		cancelAnimationFrame(this._rafId);
+		this._rafId = 0;
+	}
+
+	#updateLoop(now) {
+		this._rafId = 0;
+
+		if (now - this.lastUpdate >= this.updateInterval) {
+			this.lastUpdate = now;
+			this.data.updateElements();
+
+			// Active waves are always left to run to completion, even off-screen.
+			if (!this.data.hasActiveForces()) {
+				this.data.resetQueue();
+				return;
+			}
 		}
 
-		this.parentNode.appendChild(fragment);
-		this.updateLoop = setInterval(() => this.data.updateElements(), this.updateInterval);
+		this._rafId = requestAnimationFrame(this.updateLoop);
+	}
+
+	setupGrid() {
+		this.#stopUpdateLoop();
+		this.#setupDimensions();
+
+		const renderer = new AsciiRenderer(this.parentNode, this.numRows, this.numCols, this.nodeSize);
+		this.data = new PuddleData(this.numRows, this.numCols, renderer);
 	}
 }
 
 if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
 	try {
-		const puddle = new Puddle("#puddle-container");
+		new Puddle("#puddle-container");
 	} catch (error) {
 		console.error("Failed to initialize puddle:", error);
 	}

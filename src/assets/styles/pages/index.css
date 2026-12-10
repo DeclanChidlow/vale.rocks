@@ -5,20 +5,19 @@ main {
 
 #puddle-container {
 	position: absolute;
-	display: grid;
 	inset: 0;
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
 	color: var(--bright_grey);
-	user-select: none;
 	font-family: "Fira Code", monospace;
-
-	&::after {
-		content: "";
-		position: absolute;
-		inset: 0;
-		inset-block-start: 0;
-		background: linear-gradient(transparent, light-dark(var(--bright_white), var(--black)));
-		pointer-events: none;
-	}
+	font-variant-ligatures: none;
+	line-height: var(--puddle-node-size, 1rem);
+	letter-spacing: calc(var(--puddle-node-size, 1rem) - 1ch);
+	user-select: none;
+	mask-image: linear-gradient(to bottom, black, transparent);
 }
 
 .hero {
