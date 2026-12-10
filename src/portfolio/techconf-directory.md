@@ -12,7 +12,7 @@ Frustrated by the difficulty of discovering conferences and finding information 
 After [failing to find existing listing sites matching my needs](/micros/20260115-0520), I set about creating my own. I created the first version of the site over the course of a manic 12-hour development sprint after gauging community interest.
 
 <figure class="right">
-<img src="https://techconf.directory/assets/og-image.webp" alt="The title 'TechConf.Directory' and the tagline 'Find your next tech conference' on a speckled card with gradients.">
+<img src="https://techconf.directory/assets/og/index.webp" alt="The title 'TechConf.Directory' and the tagline 'Find your next tech conference' on a card.">
 <figcaption>The website's embed image.</figcaption>
 </figure>
 

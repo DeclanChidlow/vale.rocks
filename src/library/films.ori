@@ -44,7 +44,7 @@
 			<ol class="films">
 				${ Tree.map(films, (film) => `
 					<li id="${ Origami.slug(`${film.title}-${film.release_year}`) }">
-						<h2>${ film.title } <span data-pagefind-ignore>(${ film.release_year })</span></h2>
+						<h2>${ film.title }<span data-pagefind-ignore>(${ film.release_year })</span></h2>
 						${ film.rating ? `<p class="star-rating" data-rating="${ film.rating }" data-pagefind-ignore>${ functions/num-to-stars.js(film.rating) }</p>` : '' }
 						${ film.notes ? `
 							<details>
