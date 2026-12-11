@@ -10,7 +10,7 @@ repository: tangled.org/vale.rocks/Android-WebView-Browser
 Android has system WebViews that differ in subtle ways from typical browsers. I developed [Android WebView Browser](https://tangled.org/vale.rocks/Android-WebView-Browser), which supplies a WebView with some browser chrome and exposed settings, so you can load and test pages or sites in a convenient way.
 
 <figure class="right">
-<img src="https://mirror-fsn.tangled.network/xrpc/sh.tangled.git.temp.getBlob?path=app-mockup.avif&ref=main&repo=did%3Aplc%3Awspnuwwd62pptqfokl6c6yua" alt="Two Google Pixels showing the app. One shows a web page with a small amount of browser chrome at the top, while the other shows a settings menu listing browser options and is obscured behind it.">
+    <img src="https://mirror-fsn.tangled.network/xrpc/sh.tangled.git.temp.getBlob?path=app-mockup.avif&ref=main&repo=did%3Aplc%3Awspnuwwd62pptqfokl6c6yua" alt="Two Google Pixel phones showing the app. One shows a web page with a small amount of browser chrome at the top, while the other shows a settings menu listing browser options and is obscured behind it.">
 </figure>
 
 For the same reasons that it is important to test sites across popular browsers, it can be important to test them in Android's System WebView -- especially if you're expecting your page to be embedded in one. However, shy of developing an app to embed a page in a WebView, it is difficult to quickly and effectively experiment with them and test compatibility.

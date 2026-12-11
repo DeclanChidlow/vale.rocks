@@ -12,8 +12,8 @@ Frustrated by the difficulty of discovering conferences and finding information 
 After [failing to find existing listing sites matching my needs](/micros/20260115-0520), I set about creating my own. I created the first version of the site over the course of a manic 12-hour development sprint after gauging community interest.
 
 <figure class="right">
-<img src="https://techconf.directory/assets/og/index.webp" alt="The title 'TechConf.Directory' and the tagline 'Find your next tech conference' on a card.">
-<figcaption>The website's embed image.</figcaption>
+    <img src="https://techconf.directory/assets/og/index.webp" alt="The title 'TechConf.Directory' and the tagline 'Find your next tech conference' on a card.">
+    <figcaption>The website's embed image.</figcaption>
 </figure>
 
 Living at time of initial development in what has been dubbed the most isolated city in the world, Perth, Western Australia, local opportunities for conferences without significant travel are limited. I designed TechConf.Directory to address the difficulty of not only finding conferences but also the challenges of planning trips to attend multiple conferences consecutively.

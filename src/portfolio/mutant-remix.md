@@ -17,8 +17,8 @@ One of my favourite features that captures the playful feeling are the buttons [
 The [releases page](https://mutant.stoat.chat/releases) is implemented dynamically with some client-side **JavaScript** that hooks into **GitHub's API** to ensure that the data is always up-to-date and that contributors needn't manually publish updates.
 
 <figure>
-<img src="/assets/portfolio/mutant-remix/branding.svg" width="2000" alt="A collection of embeds showing smiley blobby faces. They're dark-themed, with bright colour blocks and simple vector designs.">
-<figcaption>Some Mutant Remix brand assets and embeds.</figcaption>
+    <img src="/assets/portfolio/mutant-remix/branding.svg" alt="A collection of embeds showing smiley blobby faces. They're dark-themed, with bright colour blocks and simple vector designs.">
+    <figcaption>Some Mutant Remix brand assets and embeds.</figcaption>
 </figure>
 
 Along with the site, I also updated some of the branding by cleaning things up and creating embed images for the related GitHub repositories.
