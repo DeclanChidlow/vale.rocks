@@ -1,10 +1,10 @@
 class FigureGlowLightbox {
 	constructor() {
 		this.figures = document.querySelectorAll("figure:has(img, svg)");
-		this.figures.forEach((figure, index) => this.setupFigure(figure, index));
+		this.figures.forEach((figure) => this.setupFigure(figure));
 	}
 
-	setupFigure(figure, index) {
+	setupFigure(figure) {
 		if (figure.querySelector("img")) {
 			this.addBlurEffect(figure);
 		}
@@ -13,7 +13,8 @@ class FigureGlowLightbox {
 		document.body.appendChild(dialog);
 
 		const button = document.createElement("button");
-		button.innerHTML = `<svg viewBox="0 -960 960 960"><title>Open figure lightbox</title><path d="M144-144v-192h72v120h120v72H144Zm480 0v-72h120v-120h72v192H624ZM144-624v-192h192v72H216v120h-72Zm600 0v-120H624v-72h192v192h-72Z"/></svg>`;
+		button.innerHTML = `<svg viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="M144-144v-192h72v120h120v72H144Zm480 0v-72h120v-120h72v192H624ZM144-624v-192h192v72H216v120h-72Zm600 0v-120H624v-72h192v192h-72Z"/></svg>`;
+		button.setAttribute("aria-label", "Open figure lightbox");
 		button.className = "open";
 		figure.appendChild(button);
 
@@ -42,6 +43,12 @@ class FigureGlowLightbox {
 		const mediaToClone = figure.querySelector("picture") || figure.querySelector("img") || figure.querySelector("svg");
 		const content = mediaToClone.cloneNode(true);
 
+		// Removing title/desc IDs prevents duplicating IDs by having them in both the lightbox and in the main page flow.
+		content.setAttribute("aria-hidden", "true");
+		content.removeAttribute("aria-labelledby");
+		content.removeAttribute("aria-describedby");
+		content.querySelectorAll("title, desc").forEach((element) => element.removeAttribute("id"));
+
 		const contentMedia = content.querySelector("img") || content;
 		contentMedia.classList.add(...figure.classList);
 
@@ -54,24 +61,36 @@ class FigureGlowLightbox {
 			dialog.appendChild(caption);
 		}
 
-		let altText = null;
-		if (content.tagName === "SVG") {
-			altText = content.querySelector("desc")?.textContent;
-		} else if (content.tagName === "PICTURE") {
-			altText = content.querySelector("img")?.getAttribute("alt");
-		} else {
-			altText = content.getAttribute("alt");
-		}
+		const tagName = content.tagName.toLowerCase();
 
-		if (altText) {
+		const addAltText = (label, text) => {
+			if (!text) return;
+
 			const altElement = document.createElement("p");
 			altElement.className = "alt-text";
-			altElement.textContent = `Alt Text: ${altText}`;
+			altElement.textContent = `${label}: ${text}`;
 			dialog.appendChild(altElement);
+		};
+
+		if (tagName === "svg") {
+			const title = content.querySelector("title")?.textContent.trim();
+			const description = content.querySelector("desc")?.textContent.trim();
+
+			if (title && description) {
+				addAltText("Concise Alt Text", title);
+				addAltText("Detailed Alt Text", description);
+			} else {
+				addAltText("Alt Text", title || description);
+			}
+		} else if (tagName === "picture") {
+			addAltText("Alt Text", content.querySelector("img")?.getAttribute("alt"));
+		} else {
+			addAltText("Alt Text", content.getAttribute("alt"));
 		}
 
 		const button = document.createElement("button");
-		button.innerHTML = `<svg viewBox="0 -960 960 960"><title>Close lightbox</title><path d="m291-240-51-51 189-189-189-189 51-51 189 189 189-189 51 51-189 189 189 189-51 51-189-189-189 189Z"/></svg>`;
+		button.innerHTML = `<svg viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="m291-240-51-51 189-189-189-189 51-51 189 189 189-189 51 51-189 189 189 189-51 51-189-189-189 189Z"/></svg>`;
+		button.setAttribute("aria-label", "Close lightbox");
 		button.className = "close";
 		dialog.append(button);
 
