@@ -2,9 +2,9 @@
 	title: photography.description
 	description: photography.alt_text
 	pub_time: photography.pub_time
-	image: photography.unsplash_link ? `${ photography.image }?w=1200&q=75&fm=webp&fit=smart-crop` : photography.image
+	image: photography.og_image
 	alt_text: photography.alt_text
-	image_width: photography.unsplash_link ? 1200 : undefined
+	image_width: photography.og_image_width
 	stylesheet: "pages/photography-individual.css"
 	canonical: `/photography/${ photography.file_name }`
 

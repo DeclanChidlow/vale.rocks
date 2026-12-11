@@ -3,6 +3,7 @@ functions/validate-schema.js(photography-schema.yaml/)(photography)
 	...photo
 	type: "photo"
 	file_name: Origami.basename(fileName)
+	...functions/og/photography-image.js(photo.image, photo.unsplash_link, fileName)
 	...((photo.game || photo.tags) ? {
 		tags: [...(photo.tags ?? []), ...(photo.game ? ["gaming"] : [])]
 	} : {})
