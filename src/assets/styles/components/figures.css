@@ -21,7 +21,8 @@ video {
 figure {
 	inline-size: 100%;
 
-	img {
+	img,
+	svg {
 		margin-inline: auto;
 	}
 
@@ -181,7 +182,7 @@ figcaption {
 		color: inherit;
 	}
 
-	&:has(figcaption) .alt-text {
+	&:has(figcaption) .alt-text:first-of-type {
 		padding-block-start: 1rem;
 		border-block-start: 2px solid var(--bright_grey);
 	}

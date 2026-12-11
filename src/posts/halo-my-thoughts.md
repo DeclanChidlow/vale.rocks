@@ -24,8 +24,8 @@ The original graphics from 2001 are a product of their time, and the limited com
 Much like the uncanny same, same but different-ness often experienced when visiting foreign countries, Combat Evolved feels just different enough to spark a sense of unease. Small things, like the ringworld being visible extending into the sky and stars being present even during the day, go a long way to define a unique atmosphere. The game's palette contrasts without being jarring and is saturated with cool, unnatural colours, everything tinged with purples and blues and yellows. It has a truly ethereal feel that reminds me of some early entries into the [The Internet Raytracing Competition](https://www.irtc.org).
 
 <figure class="right">
-<img src="/assets/posts/halo-my-thoughts/combat-evolved.avif" alt="The Master Chief pointing to the skies in a vivid and colourful landscape. The background shows a battle between the marines and the conventant, and the titualar Halo ring.">
-<figcaption>A Halo: Combat Evolved promotional image. <cite>Credit: Bungie, <a href="https://halo.bungie.org/wallpaper.html?image=draikinhalo.jpg">via HBO/Drakin</a></cite></figcaption>
+    <img src="/assets/posts/halo-my-thoughts/combat-evolved.avif" alt="The Master Chief pointing to the skies in a vivid and colourful landscape. The background shows a battle between the marines and the conventant, and the titualar Halo ring.">
+    <figcaption>A Halo: Combat Evolved promotional image. <cite>Credit: Bungie, <a href="https://halo.bungie.org/wallpaper.html?image=draikinhalo.jpg">via HBO/Drakin</a></cite></figcaption>
 </figure>
 
 The Anniversary graphics throw so much of this out by pulling in graphics from other Halo games, particularly Reach, without due care. It loses the atmosphere, instead chasing the same feeling of a hundred and one different games. The slight flaws of Combat Evolved's original graphics defined its style; they didn't need fixing or buffing out. The original design of elites in Combat Evolved is perhaps the best in the series. Extremely sleek and slender in a way representative of their swift and agile movement and plated with iridescent armour representing their exalted comportment. Yet, the Anniversary graphics replace their models for Reach's chunky and bulky presentation.
@@ -100,8 +100,8 @@ The dialogue isn't particularly rough, but it is a marked downgrade. The voice a
 While I've already expressed my gripes with Unreal Engine 5's smeary fuzziness, in the level 343 Guilty Spark it is exacerbated due to darkness. As the game takes on a more horror atmosphere, grainy obscurity remarkably _adds_ to the game, rather than detracts from it. It is helped by the level's graphical design. Steeped in a deep, dark purple fog, the orange glow of flames as contrast wonderfully. It deviates significantly from Combat Evolved's presentation, but it works.
 
 <figure class="shorter">
-<img src="/assets/posts/halo-my-thoughts/campaign-evolved.avif" alt="A crashed Pelican ship alight with orange flames which are reflected by the wet, marshy ground and illuminate the trees in the dark purple haze of a swamp.">
-<figcaption>The beginning of 343 Guilty Spark in Campaign Evolved.</figcaption>
+    <img src="/assets/posts/halo-my-thoughts/campaign-evolved.avif" alt="A crashed Pelican ship alight with orange flames which are reflected by the wet, marshy ground and illuminate the trees in the dark purple haze of a swamp.">
+    <figcaption>The beginning of 343 Guilty Spark in Campaign Evolved.</figcaption>
 </figure>
 
 I do not care for Cortana's design. She has a longer, more stern face which is at odds with her previous design throughout the games, and her resting scowl takes away from times she does show more severe emotions. In Combat Evolved, her colour would change dynamically, swinging into flaring red when angry. In Campaign Evolved, she is blue, switching to gold in one situation. This is something that Bungie dropped and didn't include in future games, so I can understand it being dropped for consistency with later entries, but it would have been lovely to see.
@@ -132,8 +132,8 @@ Where I felt the need to complain about CE Anniversary's graphics, I feel the ne
 Of particular beauty are the cutscenes. Crafted by Blur Studio, the cutscenes are marvellous. They're detailed and crisp, looking more sharp and real than reality itself, but not overwhelmingly so. Part of my decision to play with Anniversary graphics was just to ensure I didn't miss them.
 
 <figure class="right">
-<img src="https://halo.wiki.gallery/images/2/2c/H2A_-_Regret.png" alt="The High Prophet of Regret, an alien with wrinkled and textured brownish skin, large black eyes, and a small mouth. He is wearing an elaborate gold and black helmet with curved horns on the sides.">
-<figcaption>The High Prophet of Regret sitting on his throne in a Halo 2: Anniversary cutscene.</figcaption>
+    <img src="https://halo.wiki.gallery/images/2/2c/H2A_-_Regret.png" alt="The High Prophet of Regret, an alien with wrinkled and textured brownish skin, large black eyes, and a small mouth. He is wearing an elaborate gold and black helmet with curved horns on the sides.">
+    <figcaption>The High Prophet of Regret sitting on his throne in a Halo 2: Anniversary cutscene.</figcaption>
 </figure>
 
 That said, the original graphics don't slouch either. While there are some slight regressions thanks to a pivot in lighting tech mid-development, models are much more detailed, meaning the game takes on a less stylised, more 'realistic' approach.
@@ -172,8 +172,8 @@ So many people speak so highly of Halo 3 that I feel I'm doing an injustice with
 ODST follows the Orbital Drop Shock Troopers, a subset of the UNSC marines that drop in from the sky in specialised pods to aid in battle. This is the first game in which you don't play as Master Chief at all. Instead, you take the reins of the Rookie, an ODST. This leads to the game being a captivating departure from the previous games in the series. You don't get the armour or strength of a Spartan, and this shows in the gameplay.
 
 <figure class="right">
-<img src="https://halo.wiki.gallery/images/1/16/H3ODST_CoverArt_Logoless.png" alt="An orbital drop shock trooper in armor stands in the rain with a weapon, with dilapidated buildings and a ship in the somber background. The entire image is monotone blue.">
-<figcaption>Halo 3: ODST's promotional art with text and overlays removed.</figcaption>
+    <img src="https://halo.wiki.gallery/images/1/16/H3ODST_CoverArt_Logoless.png" alt="An orbital drop shock trooper in armor stands in the rain with a weapon, with dilapidated buildings and a ship in the somber background. The entire image is monotone blue.">
+    <figcaption>Halo 3: ODST's promotional art with text and overlays removed.</figcaption>
 </figure>
 
 This game is notably different from the rest of the series, and it's best experienced on a harder difficulty. ODST plays best when a slip-up ends you in the most dire of situations. I had the most fun when, on recommendation of a friend, I played on a harder difficulty on a dark, raging evening. You need to feel scared and take care because you aren't playing as the Master Chief. You're the marines that you've witnessed fall around you during the last 3 campaigns. You must take much more care as you play, although it would have been nice for the difference to perhaps be a tad more pronounced.
@@ -214,8 +214,8 @@ What really cemented my love for Reach was the epilogue. As you fight the losing
 Halo 4 is pretty good. It's not the best, but it'd be a misjustice not to say it's a worthy addition to the series. This is the first game to be developed exclusively by new series holder, 343 Industries (now Halo Studios), a subsidiary of Microsoft constructed exclusively for creating Halo games.
 
 <figure class="right">
-<img src="https://halo.wiki.gallery/images/thumb/9/9c/H4-E3-Campaign-7.jpg/1600px-H4-E3-Campaign-7.jpg" alt="First-person perspective of a player holding a futuristic assault rifle in a lush jungle environment, firing at a Promethean enemy that's disintegrating upon being hit, with a heads-up display showing health, ammunition, and radar.">
-<figcaption>Screenshot from Halo 4's campaign.</figcaption>
+    <img src="https://halo.wiki.gallery/images/thumb/9/9c/H4-E3-Campaign-7.jpg/1600px-H4-E3-Campaign-7.jpg" alt="First-person perspective of a player holding a futuristic assault rifle in a lush jungle environment, firing at a Promethean enemy that's disintegrating upon being hit, with a heads-up display showing health, ammunition, and radar.">
+    <figcaption>Screenshot from Halo 4's campaign.</figcaption>
 </figure>
 
 Prior to getting into Halo, my modern AAA gaming experience was very much limited. I was a bit young for shooters when the 360 was in its prime and mostly used the console for Kinect games and a bit of Minecraft. I was shocked to see just how well Halo 4 holds up graphically. It's hard to comprehend that within one console generation we went from Halo 3 to Halo 4. It's not perfect by modern-day standards, but it's still impressive and holds its own.
@@ -269,8 +269,8 @@ It is set during the events of Combat Evolved and exploits this to the fullest e
 Halo Infinite is a true return to formula. I believe that this is what Bungie wanted to make when they created Combat Evolved. Comabt Evolved was intended to take place in an open-world, but it simply wasn't feasible on the hardware of the original Xbox.
 
 <figure class="right">
-<img src="https://halo.wiki.gallery/images/0/00/HInf_Coverart_Large_No_Logo.jpg" alt="The Master Chief clad in his Mjolnir Infinite armor standing on a ringworld.">
-<figcaption>The Master Chief in his Halo Infinite armour.</figcaption>
+    <img src="https://halo.wiki.gallery/images/0/00/HInf_Coverart_Large_No_Logo.jpg" alt="The Master Chief clad in his Mjolnir Infinite armor standing on a ringworld.">
+    <figcaption>The Master Chief in his Halo Infinite armour.</figcaption>
 </figure>
 
 The game plays exceptionally. The grappleshot is a wicked gameplay addition that allows Master Chief to swing and traverse the new open-world map. Speaking of the new open-world structure, its implementation is marvellous. It permits free movement without jeopardising the flow of the game or story.

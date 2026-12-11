@@ -23,62 +23,62 @@ However, there remains hope for this era and ethos of the web, and the AT Protoc
 The 'Authenticated Transfer Protocol', or AT Proto for short, is a very simple system at its core. A user signs up on a Personal Data Server (PDS) on which they're given a data repository. This data repository can hold data in the form of records, which are housed within collections. Each user can be identified via a Decentralised Identifier (DID). The records that are held can take the form of JSON or blobs, for content such as images or video.
 
 <figure>
-<svg viewBox="0 0 800 500" role="img">
-    <desc>A diagram showing records nested in collections nested in a data repository nested in a Personal Data Server.</desc> 
-    <defs>
-        <rect id="pds" width="760" height="460" fill="light-dark(var(--white), var(--grey))" stroke="var(--bright_blue)" stroke-width="2" />
-        <rect id="repo" width="340" height="390" fill="oklch(from var(--blue) l c h / calc(alpha - 0.9))" stroke="var(--blue)" stroke-width="2" />
-        <rect id="collection" width="310" height="145" fill="oklch(from var(--green) l c h / calc(alpha - 0.85))" stroke="var(--green)"
-            stroke-width="2" />
-        <rect id="record" width="290" height="30" fill="light-dark(var(--bright_white), var(--dark_grey))" stroke="var(--yellow)" stroke-width="2" />
-    </defs>
-    <!-- Outer Container -->
-    <use href="#pds" x="20" y="20" />
-    <!-- User 1 Repository -->
-    <use href="#repo" x="40" y="70" />
-    <use href="#collection" x="55" y="135" />
-    <use href="#record" x="65" y="195" />
-    <use href="#record" x="65" y="235" />
-    <use href="#collection" x="55" y="295" />
-    <use href="#record" x="65" y="355" />
-    <use href="#record" x="65" y="395" />
-    <!-- User 2 Repository -->
-    <use href="#repo" x="420" y="70" />
-    <use href="#collection" x="435" y="135" />
-    <use href="#record" x="445" y="195" />
-    <use href="#record" x="445" y="235" />
-    <use href="#collection" x="435" y="295" />
-    <use href="#record" x="445" y="355" />
-    <use href="#record" x="445" y="395" />
-    <!-- Titles Group -->
-    <g font-weight="600">
-        <text x="40" y="50">Personal Data Server</text>
-        <text x="55" y="100">Data Repository</text>
-        <text x="65" y="160">Collection</text>
-        <text x="65" y="320">Collection</text>
-        <text x="435" y="100">Data Repository</text>
-        <text x="445" y="160">Collection</text>
-        <text x="445" y="320">Collection</text>
-    </g>
-    <!-- Subtitles & Records Group -->
-    <g font-family="monospace" font-size="0.8rem">
-        <text x="55" y="120">@vale.rocks (did:plc:7qg...)</text>
-        <text x="65" y="180">app.bsky.feed.post</text>
-        <text x="75" y="215">Record: &quot;The AT Protocol Harkens...&quot;</text>
-        <text x="75" y="255">Record: &quot;Atmosphere apps are...&quot;</text>
-        <text x="65" y="340">site.standard.document</text>
-        <text x="75" y="375">Record:&apos;Web Platform Wishlist&apos;</text>
-        <text x="75" y="415">Record:&apos;Overview of Digital...&apos;</text>
-        <text x="435" y="120">@jaydip.me (did:plc:dl6...)</text>
-        <text x="445" y="180">app.bsky.feed.post</text>
-        <text x="455" y="215">Record: &quot;wanna see forums but...&quot;</text>
-        <text x="455" y="255">Record: &quot;no adobe tools were used&quot;</text>
-        <text x="445" y="340">app.bsky.graph.follow</text>
-        <text x="455" y="375">Record: Follow @vale.rocks</text>
-        <text x="455" y="415">Record: Follow @goose.art</text>
-    </g>
-</svg>
-<figcaption>A simple diagram of how records, collections, data repositories, and Personal Data Servers fit together.</figcaption>
+    <svg role="img" viewBox="0 0 800 500" aria-labelledby="atproto-ethos-diagram-title">
+        <title id="atproto-ethos-diagram-title">A diagram showing records nested in collections nested in a data repository nested in a Personal Data Server.</title>
+        <defs>
+            <rect id="pds" width="760" height="460" fill="light-dark(var(--white), var(--grey))" stroke="var(--bright_blue)" stroke-width="2" />
+            <rect id="repo" width="340" height="390" fill="oklch(from var(--blue) l c h / calc(alpha - 0.9))" stroke="var(--blue)" stroke-width="2" />
+            <rect id="collection" width="310" height="145" fill="oklch(from var(--green) l c h / calc(alpha - 0.85))" stroke="var(--green)"
+                stroke-width="2" />
+            <rect id="record" width="290" height="30" fill="light-dark(var(--bright_white), var(--dark_grey))" stroke="var(--yellow)" stroke-width="2" />
+        </defs>
+        <!-- Outer Container -->
+        <use href="#pds" x="20" y="20" />
+        <!-- User 1 Repository -->
+        <use href="#repo" x="40" y="70" />
+        <use href="#collection" x="55" y="135" />
+        <use href="#record" x="65" y="195" />
+        <use href="#record" x="65" y="235" />
+        <use href="#collection" x="55" y="295" />
+        <use href="#record" x="65" y="355" />
+        <use href="#record" x="65" y="395" />
+        <!-- User 2 Repository -->
+        <use href="#repo" x="420" y="70" />
+        <use href="#collection" x="435" y="135" />
+        <use href="#record" x="445" y="195" />
+        <use href="#record" x="445" y="235" />
+        <use href="#collection" x="435" y="295" />
+        <use href="#record" x="445" y="355" />
+        <use href="#record" x="445" y="395" />
+        <!-- Titles Group -->
+        <g font-weight="600">
+            <text x="40" y="50">Personal Data Server</text>
+            <text x="55" y="100">Data Repository</text>
+            <text x="65" y="160">Collection</text>
+            <text x="65" y="320">Collection</text>
+            <text x="435" y="100">Data Repository</text>
+            <text x="445" y="160">Collection</text>
+            <text x="445" y="320">Collection</text>
+        </g>
+        <!-- Subtitles & Records Group -->
+        <g font-family="monospace" font-size="0.8rem">
+            <text x="55" y="120">@vale.rocks (did:plc:7qg...)</text>
+            <text x="65" y="180">app.bsky.feed.post</text>
+            <text x="75" y="215">Record: &quot;The AT Protocol Harkens...&quot;</text>
+            <text x="75" y="255">Record: &quot;Atmosphere apps are...&quot;</text>
+            <text x="65" y="340">site.standard.document</text>
+            <text x="75" y="375">Record:&apos;Web Platform Wishlist&apos;</text>
+            <text x="75" y="415">Record:&apos;Overview of Digital...&apos;</text>
+            <text x="435" y="120">@jaydip.me (did:plc:dl6...)</text>
+            <text x="445" y="180">app.bsky.feed.post</text>
+            <text x="455" y="215">Record: &quot;wanna see forums but...&quot;</text>
+            <text x="455" y="255">Record: &quot;no adobe tools were used&quot;</text>
+            <text x="445" y="340">app.bsky.graph.follow</text>
+            <text x="455" y="375">Record: Follow @vale.rocks</text>
+            <text x="455" y="415">Record: Follow @goose.art</text>
+        </g>
+    </svg>
+    <figcaption>A simple diagram of how records, collections, data repositories, and Personal Data Servers fit together.</figcaption>
 </figure>
 
 JSON records conform to lexicons, which are schemas that keep data consistently structured and formatted. In addition to the unique DID each user has, they also have a handle, which is defined via a <abbr title="Domain Name System">DNS</abbr> record. My handle is `@vale.rocks`. I've deliberately kept this explanation simple (though not inaccurate) for the sake of brevity, so you should read Dan Abramov's [Open Social](https://overreacted.io/open-social/) if you're interested in further detail.

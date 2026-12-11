@@ -141,8 +141,8 @@ body {
 Internet Explorer version 5.5 introduced the ability to customise the appearance of scrollbars.
 
 <figure class="right">
-<img src="/assets/posts/css-relics/ie-11-scrollbars.avif" alt="An Internet Explorer 11 windows with dark coloured scrollbars and red arrows.">
-<figcaption>The above scrollbar styles applied in Internet Explorer 11.</figcaption>
+    <img src="/assets/posts/css-relics/ie-11-scrollbars.avif" alt="An Internet Explorer 11 windows with dark coloured scrollbars and red arrows.">
+    <figcaption>The above scrollbar styles applied in Internet Explorer 11.</figcaption>
 </figure>
 
 For the arrow buttons and thumb, `face-color` set background, `highlight-color` set the inner left highlight, `3dlight-color` set the outer right highlight, `darkshadow-color` set the inner right shadow, `shadow-color` set the inner right shadow, and `arrow-color` set the arrow icons themselves. `track-color` obviously set the scrollbar track. There were even [full applications for generating the styles](https://www.yaldex.com/PadFiles/ColoredScrollBarsPad.htm).

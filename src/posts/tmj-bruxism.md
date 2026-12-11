@@ -17,8 +17,8 @@ I suffer from sleep bruxism. That is, while sleeping, I excessively clench my ja
 While attempting to cite and reference medical journals and papers where relevant and possible, documentation of these conditions seems poor, and a lot of it seems to be associated with the organisations creating dental appliances. It falls between arthrology and dentistry. Unfortunately, the study of the masticatory system -- gnathology -- is a rather niche field. Orofacial is a wider field, but there seems to be more coverage on treatment rather than advancement of the field. One of the major impacts of bruxism is the impact on the temporomandibular joints (TMJ), which connect the jaw to the skull -- the mandible to the temporal.
 
 <figure class="shorter">
-<img src="/assets/posts/tmj-bruxism/skull-diagram.jxl" alt="A lateral view of a human skull showing a red highlight representing the temporomandibular joint. It is located where the jaw connects to the skull, directly next to the ear canal.">
-<figcaption>A skull with the temporomandibular joint emphasised. Credit: Modified from J Heitzmann, in E Zuckerkandl, Novara-Expedition: Anthropologischer Theil, Vol I, Taf V (1875).</figcaption>
+    <img src="/assets/posts/tmj-bruxism/skull-diagram.jxl" alt="A lateral view of a human skull showing a red highlight representing the temporomandibular joint. It is located where the jaw connects to the skull, directly next to the ear canal.">
+    <figcaption>A skull with the temporomandibular joint emphasised. Credit: Modified from J Heitzmann, in E Zuckerkandl, Novara-Expedition: Anthropologischer Theil, Vol I, Taf V (1875).</figcaption>
 </figure>
 
 I practise good dental hygiene: I brush twice a day with an electric toothbrush, I floss, and I receive regular dental checkups. None of this does me any good for clenching and grinding my teeth through the night. It is infuriating _knowing_ that I'm doing the damage but being unable to control my body in my sleep. I have long had a hypermobile jaw and the temporomandibular joint problems that are associated with such a condition, which doesn't help things.[^1]

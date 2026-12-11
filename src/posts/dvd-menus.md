@@ -34,8 +34,8 @@ Menus often feature looping clips and audio that don't quite seamlessly repeat o
 Some publishers had a degree of consistency across their DVD catalogue. One DVD menu feature ingrained deep into the back of my mind is [Disney's FastPlay](https://disney.go.com/disneyvideos/fastplay/home.html). Designed to make their DVDs more accessible, especially to children potentially unable to manage the remote, it automatically starts playing the disc's content without need for viewer interaction. In function, this really means that it often plays trailers before the feature presentation, leading many viewers to avoid it.
 
 <figure class="shorter">
-<img src="/assets/posts/dvd-menus/disney-fastplay.avif" alt="A DVD and the logo 'Disney's FastPlay' on a blue background. At the bottom are two buttons, one reading 'FastPlay' and the other reading 'Main Menu'.">
-<figcaption>Disney's FastPlay screen which would appear upon loading a disc.</figcaption>
+    <img src="/assets/posts/dvd-menus/disney-fastplay.avif" alt="A DVD and the logo 'Disney's FastPlay' on a blue background. At the bottom are two buttons, one reading 'FastPlay' and the other reading 'Main Menu'.">
+    <figcaption>Disney's FastPlay screen which would appear upon loading a disc.</figcaption>
 </figure>
 
 FastPlay supporting DVDs [open with](https://www.youtube.com/watch?v=wjGtXYiOgu4) Tinkerbell flying onto the screen while a voiceover states:
@@ -53,8 +53,8 @@ Scooby-Doo 2: Monsters Unleashed had a very fun menu. The main screen showed Sco
 The first, _Behind-the-Mystery Mystery: The Mystery of the Missing Pants_, could be started in a special feature and then required you to navigate through the DVD's menu to find an icon of pants to continue along the story. The next, much more complete game was _The Scooby-Doo Monsters Unleashed Challenge_, which had you as the player driving around in the Mystery Machine to various locations from the film, navigating through the locations, and collecting clues that would help unravel the mystery.
 
 <figure class="left">
-<img src="/assets/posts/dvd-menus/scooby-doo-2-game.avif" alt="A creepy old manor with green walls. A red, grid carpet stretches the floor, and beams of light illuminate specific squares.">
-<figcaption>A part of the Monsters Unleashed Challenge where you must pick the correct path across the floor to navigate forward. Stepping on a trapped tile shows a failure clip from the film.</figcaption>
+    <img src="/assets/posts/dvd-menus/scooby-doo-2-game.avif" alt="A creepy old manor with green walls. A red, grid carpet stretches the floor, and beams of light illuminate specific squares.">
+    <figcaption>A part of the Monsters Unleashed Challenge where you must pick the correct path across the floor to navigate forward. Stepping on a trapped tile shows a failure clip from the film.</figcaption>
 </figure>
 
 Due to the limitations of DVDs, the entire game is relatively simple in terms of mechanics; however, it is obvious a lot of effort was put into it to make it feel comprehensive, and it really plays to the strengths of the medium with lots of little clips and sections. One section has the player figuring out the path over a trapped floor, and another involves attacking skeletons in a warehouse while not hitting Scooby, just like Whack-A-Mole.
@@ -64,15 +64,15 @@ Scooby-Doo 2 also came with a teaser trailer for another movie with a fantastic 
 Shrek 2's original menu is memorable primarily for the main Brady Bunch-esque screen. It features the film's main characters all quibbling at each other (and particularly with Donkey). The disc is also packed with content, with the ability to view a lot of art, read about the cast and details about the film, listen to music, explore an interactive map, and play multiple games (_Far Far Away Idol_, _Find Puss In Boots_, and _Save Fiona!_), among other things. It is extremely full of things to look through and poke at.
 
 <figure class="shorter">
-<img src="/assets/posts/dvd-menus/shrek-2.avif" alt="A bright green background with windows containing various characters for the film representing each menu item. Donkey is in the middle, and most of the characters look displeased with him.">
-<figcaption>Shrek 2 DVD main menu.</figcaption>
+    <img src="/assets/posts/dvd-menus/shrek-2.avif" alt="A bright green background with windows containing various characters for the film representing each menu item. Donkey is in the middle, and most of the characters look displeased with him.">
+    <figcaption>Shrek 2 DVD main menu.</figcaption>
 </figure>
 
 The Rocky Horror Picture Show DVD opens with the iconic lips welcoming you to the DVD. After which you're presented with the main menu, where a disembodied pair of legs wearing heels and fishnets walks in, kicking around one of the menu items, which begins flipped the wrong way around. The extra features are numerous and play into Rocky Horror's cult status. Some menu options are accompanied by a large switch which animates when flicked. Throughout much of the menu the lips continue speaking while songs from the film play in the background. The 16:9-only portion of the screen is occupied by red curtains, which slide in and out again when 'Play Movie' is selected.
 
 <figure class="shorter">
-<img src="/assets/posts/dvd-menus/rocky-horror.avif" alt="Red lips to the top left with some legs underneath it. To the right are four menu items: 'Play', 'Chapter Selection', 'Language Selection', and 'Special Features'. Red curtains are on each side of the screen.">
-<figcaption>Rocky Horror Picture Show DVD main menu.</figcaption>
+    <img src="/assets/posts/dvd-menus/rocky-horror.avif" alt="Red lips to the top left with some legs underneath it. To the right are four menu items: 'Play', 'Chapter Selection', 'Language Selection', and 'Special Features'. Red curtains are on each side of the screen.">
+    <figcaption>Rocky Horror Picture Show DVD main menu.</figcaption>
 </figure>
 
 When inserted, Wayne's World's DVD menu first shows static before simulating switching through multiple channels and then landing on a channel guide, with plenty of spoof material like fake adverts. In addition to various options like scene selection and subtitle configuration appearing like upcoming television shows across different channels, there are also listings for tonnes of other shows and films which can be scrolled through like a real cable set top box. It is a brilliantly fun interface.
@@ -82,8 +82,8 @@ Chitty Chitty Bang Bang has a 3D render of the titular fuel-burning oracle flyin
 DVD releases of Doctor Who following the 2005 revival also had extremely fun interfaces. Many of the DVD releases of both Classic Who and New Who had [many hidden secrets and additions included](https://doctorwhoworlduk.com/eastereggs). Different releases vary, but many of the earlier ones were set in the Tardis, with menu items presented on and around the console. Some showed the time vortex and time stream, while they began to simplify a bit during the Peter Capaldi era before slipping into more generic menus, as became common throughout the mid-2010s.
 
 <figure class="shorter">
-<img src="/assets/posts/dvd-menus/doctor-who-series-7.avif" alt="Left-aligned menu listing special features, with the Tardis in the background, overtaken by vines, while the time stream undulates unstably to the right.">
-<figcaption>Doctor Who Series 7 special features menu (disc 1).</figcaption>
+    <img src="/assets/posts/dvd-menus/doctor-who-series-7.avif" alt="Left-aligned menu listing special features, with the Tardis in the background, overtaken by vines, while the time stream undulates unstably to the right.">
+    <figcaption>Doctor Who Series 7 special features menu (disc 1).</figcaption>
 </figure>
 
 ---

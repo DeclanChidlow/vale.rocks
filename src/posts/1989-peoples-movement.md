@@ -66,8 +66,8 @@ Sometimes variations of the above will be written mirrored, or spliced with othe
 One of the most iconic pieces of imagery to come out of the protests is 'Tank Man'. An unidentified man, seemingly holding shopping bags, stands defiant in front of a row of tanks, blocking the path of a row of oncoming tanks on June 5th -- the day _after_ the massacre. There are many photos of the event taken by many photographers, but closely cropped versions like Charlie Cole's are some of the most widely circulated:
 
 <figure class="shorter">
-<img src="/assets/posts/1989-peoples-movement/tank-man-charlie-cole.avif" alt="A man in a white shirt and black pants holding a bag in each hand stands directly in the path of four visible Type 59 tanks.">
-<figcaption>Charlie Cole's photograph of Tank Man.</figcaption>
+    <img src="/assets/posts/1989-peoples-movement/tank-man-charlie-cole.avif" alt="A man in a white shirt and black pants holding a bag in each hand stands directly in the path of four visible Type 59 tanks.">
+    <figcaption>Charlie Cole's photograph of Tank Man.</figcaption>
 </figure>
 
 In a [2009 interview with the New York Times](https://archive.nytimes.com/lens.blogs.nytimes.com/2009/06/03/behind-the-scenes-tank-man-of-tiananmen/) Charlie stated:
@@ -79,8 +79,8 @@ In a [2009 interview with the New York Times](https://archive.nytimes.com/lens.b
 However, I feel that Sin Wai-keung's wider shot paints a fuller picture:
 
 <figure>
-<img src="/assets/posts/1989-peoples-movement/tank-man-sin-wai-keung.avif" alt="Tank man stands in front of a long line of tanks, seen stretching far back along Chang'an Avenue. Some 50+ tanks are in frame. The burnt-out shell of a bus and a destroyed car can be seen on the road.">
-<figcaption>Sin Wai-keung's photograph of Tank Man. Often misattributed to other photographers.</figcaption>
+    <img src="/assets/posts/1989-peoples-movement/tank-man-sin-wai-keung.avif" alt="Tank man stands in front of a long line of tanks, seen stretching far back along Chang'an Avenue. Some 50+ tanks are in frame. The burnt-out shell of a bus and a destroyed car can be seen on the road.">
+    <figcaption>Sin Wai-keung's photograph of Tank Man. Often misattributed to other photographers.</figcaption>
 </figure>
 
 There is a lot of misinformation about Tank Man, no doubt a result of censorship and due to how widely images have been shared independent of context. Within China, the images of Tank Man, much likely any knowledge of the protests or massacre more widely, are aggressively censored to the point of being largely unknown.

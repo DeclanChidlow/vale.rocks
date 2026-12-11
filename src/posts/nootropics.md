@@ -36,25 +36,23 @@ Thus, despite the arguable negatives, I'm content with consuming my caffeine via
 That caffeine anxiety tends to put an end to my effective productivity prematurely as I become scatterbrained and frustrated. This usually occurs 7 hours post initial caffeine consumption. However, after a break of a few hours for recreation, I can return to my expected usual. _The candle that burns twice as bright burns half as long._
 
 <figure>
-<svg viewBox="0 0 529 279" role="img">
-    <desc>A graph showing control productivity on a slow descent, and caffeine productivity being higher at first, then dipping below the control before eventually regaining parity.</desc>
-    <g stroke="light-dark(var(--bright_grey), var(--white))">
-        <path d="M25 255h504" />
-        <path d="M25 191h504M25 128h504M25 64h504M25 0h504" />
-    	<path d="M25 234h504M25 213h504M25 170h504M25 149h504M25 106h504M25 85h504M25 43h504M25 21h504" />
-    </g>
-    <g fill="none">
-        <path stroke="var(--cyan)" stroke-dasharray="8 1" d="M51 103c135-1 336 53 504 80" transform="translate(-26 -4)" />
-        <path stroke="var(--red)" d="M51 103C428-41 387 223 435 223c44-1 20-43 74-48l46 8"	transform="translate(-26 -4)" />
-    </g>
-    <g fill="light-dark(var(--black), var(--bright_white))" font-size="0.75rem" font-weight="bold">
-    	<text x="-168" y="10" transform="rotate(-90)">Productivity</text>
-    	<text x="261" y="279">Time</text>
-    </g>
-
-</svg>
-
-<figcaption>Crude comparison of productivity with and without caffeine over a period of a typical day. Dashed cyan represents without, and solid red represents with.</figcaption>
+    <svg role="img" viewBox="0 0 529 279" aria-labelledby="nootropics-productivity-title">
+        <title id="nootropics-productivity-title">A graph showing control productivity on a slow descent, and caffeine productivity being higher at first, then dipping below the control before eventually regaining parity.</title>
+        <g stroke="light-dark(var(--bright_grey), var(--white))">
+            <path d="M25 255h504" />
+            <path d="M25 191h504M25 128h504M25 64h504M25 0h504" />
+            <path d="M25 234h504M25 213h504M25 170h504M25 149h504M25 106h504M25 85h504M25 43h504M25 21h504" />
+        </g>
+        <g fill="none">
+            <path stroke="var(--cyan)" stroke-dasharray="8 1" d="M51 103c135-1 336 53 504 80" transform="translate(-26 -4)" />
+            <path stroke="var(--red)" d="M51 103C428-41 387 223 435 223c44-1 20-43 74-48l46 8"	transform="translate(-26 -4)" />
+        </g>
+        <g fill="light-dark(var(--black), var(--bright_white))" font-size="0.75rem" font-weight="bold">
+            <text x="-168" y="10" transform="rotate(-90)">Productivity</text>
+            <text x="261" y="279">Time</text>
+        </g>
+    </svg>
+    <figcaption>Crude comparison of productivity with and without caffeine over a period of a typical day. Dashed cyan represents without, and solid red represents with.</figcaption>
 </figure>
 
 Unfortunately, caffeine is a diuretic, which means that it sends me to the bathroom with more frequency than is optimal. I must opt not to consume caffeine if I'm aware I won't have access to a bathroom. It also ensures that I am careful to consume more liquid than usual on days I consume caffeine to avoid dehydration.

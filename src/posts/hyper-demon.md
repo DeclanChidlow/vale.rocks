@@ -31,8 +31,8 @@ Open eyes. Closed eyes. Painted on the inside of your eyelids, which are too hea
 You've found yourself playing [<span class="hyper-demon-title">Hyper Demon</span>](https://hyprd.mn).
 
 <figure class="pixelated">
-<img src="/assets/posts/hyper-demon/media-kit-screenshot-1.avif" alt="My small white-shelled Flipper Zero with orange buttons on the front sitting upon a table.">
-<figcaption>An extremely tame in-game screenshot.</figcaption>
+    <img src="/assets/posts/hyper-demon/media-kit-screenshot-1.avif" alt="My small white-shelled Flipper Zero with orange buttons on the front sitting upon a table.">
+    <figcaption>An extremely tame in-game screenshot.</figcaption>
 </figure>
 
 I did see the word 'training' in the stunning main menu when I first loaded up the game, but I breezed past it to get to the meat of the experience. 'What is happening? Couldn't tell you. I can say that my brain is melting and that my eyes hurt because I haven't blinked' is the sort of thing you, too, might find yourself replying when someone asks what the hell is happening on your screen while playing <span class="hyper-demon-title">Hyper Demon</span>. I would absolutely believe you if you told me I was killing God or was fighting my way out of hell. Heck, I'd take solace in your words if I truly was on a bad trip.

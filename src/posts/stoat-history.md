@@ -11,8 +11,8 @@ standardsite_rkey: 3mu4s6b3ynk2a
 In 2019 three students in their mid-teens -- Paul Makles (Insert), [Rene Vinter (Nizune)](https://renevinter.xyz), and [Martin Löffler (FatalErrorCoded)](https://fatalerrorcoded.eu) -- established Riot (stylised RIOT), an online chat platform targeting gaming communities. Funded by donations on Patreon, Riot operated at a small scale and ultimately ceased development in mid-2019.
 
 <figure class="shorter long">
-<img src="/assets/posts/stoat-history/riot-landing-page.avif" alt="A purple landing page with multiple sections showcasing Riot's capabilities. It touts being open-source, has the tagline 'Let's riot together', and one section shows off gaming communities.">
-<figcaption>Riot landing page.</figcaption>
+    <img src="/assets/posts/stoat-history/riot-landing-page.avif" alt="A purple landing page with multiple sections showcasing Riot's capabilities. It touts being open-source, has the tagline 'Let's riot together', and one section shows off gaming communities.">
+    <figcaption>Riot landing page.</figcaption>
 </figure>
 
 Throughout 2020, the team worked on a new project: Revolt. Starting afresh with the lessons learned from Riot, rather than building upon it. Riot had been developed in ECMAScript, while Rust was chosen for Revolt's back-end as a result of Makles wishing to use the opportunity to learn the language. The name 'Revolt' was originally just the name of the API server in development for the project, but it ended up sticking and becoming the name of the project as a whole. Work on Revolt began in late 2019 and continued through 2020.
@@ -28,8 +28,8 @@ The back-end was established with a collection of services:
 A web client called Revite (now referred to as 'For Legacy Web') was created, which was also installable on mobile devices as a <abbr title="Progressive Web App">PWA</abbr> and on desktop operating systems via an [Electron wrapper](https://www.electronjs.org). In January of 2021 the project went live in a closed beta state and in August officially launched in an open beta.
 
 <figure class="left">
-<img src="/assets/posts/stoat-history/revolt-pre-servers.avif" alt="A rather barren chat interface showing a 'Testers' group selected from a list of conversations. A member list is shown to the right with a large chat pane in the centre and a message bar down the bottom. The top right corner shows the current user, and underneath it are tabs for 'Home', 'Friends', 'Saved Messages', and 'Developer'.">
-<figcaption>A screenshot of Revite from April 2021, prior to the addition of servers.</figcaption>
+    <img src="/assets/posts/stoat-history/revolt-pre-servers.avif" alt="A rather barren chat interface showing a 'Testers' group selected from a list of conversations. A member list is shown to the right with a large chat pane in the centre and a message bar down the bottom. The top right corner shows the current user, and underneath it are tabs for 'Home', 'Friends', 'Saved Messages', and 'Developer'.">
+    <figcaption>A screenshot of Revite from April 2021, prior to the addition of servers.</figcaption>
 </figure>
 
 Initially being without servers at all, only group chats and direct messages, servers were eventually added, and in mid-June 2021, Makles created the first proper server on the platform: Revolt Testers. This server replaced the 'Testers' group chat (pictured) and was later rebranded to the 'Revolt Lounge'.
@@ -37,8 +37,8 @@ Initially being without servers at all, only group chats and direct messages, se
 Revolt's first 'influx' -- the name given to mass inpourings of new users -- occurred in September of 2021 when the platform found itself [on the front page of Hacker News](https://news.ycombinator.com/item?id=28434012), reaching 642 upvotes. Nobody from the team posted or was aware of this post until a great deal of users began to show up. Message acknowledgements had to be disabled to prevent the platform from going offline. As result of Hacker News' reach, Revolt saw secondary exposure from additional sources such as [Lobste.rs](https://lobste.rs/s/9tlgop/revolt_new_foss_self_hostable_discord) and [Gigazine](https://gigazine.net/gsc_news/en/20210919-revolt/). [It's FOSS](https://itsfoss.com/revolt/) published a particularly popular article which appeared on Google News.
 
 <figure class="right">
-<img src="/assets/posts/stoat-history/revite-2021.avif" alt="A more populated interface, showing many more conversations, in-chat messages from bots, and a newly introduced server list to the far left of the page.">
-<figcaption>A screenshot of Revite taken by Insert in June 2021.</figcaption>
+    <img src="/assets/posts/stoat-history/revite-2021.avif" alt="A more populated interface, showing many more conversations, in-chat messages from bots, and a newly introduced server list to the far left of the page.">
+    <figcaption>A screenshot of Revite taken by Insert in June 2021.</figcaption>
 </figure>
 
 In very late 2021, the Discover service launched, providing an easy first-party way for people to explore Revolt. Via Discover, users can join servers, invite bots to servers they moderate, and apply themes to Revite.
@@ -66,8 +66,8 @@ In October of 2024, Revolt reached another major milestone: half-a-million regis
 In early 2025 the Revolt landing page was overhauled alongside tweaks to the wordmark and brand palette. The native Android app also launched into a long-awaited early access state on the Google Play Store, replacing the <abbr title="Trust Web Activity">TWA</abbr> version that was previously available. It also ended up on the [front page of Hacker News again](https://news.ycombinator.com/item?id=43277918).
 
 <figure class="shorter">
-<img src="/assets/posts/stoat-history/revolt-landing-page-early-2025.avif" alt="A gradient-heavy landing page with a dark blue background. Large text reads 'Find your community', followed by 'Revolt is the chat app that's truly built with you in mind.'. A download button is prominent, with a skewed screenshot of Revite's interface visible behind it.">
-<figcaption>The Revolt website in early 2025.</figcaption>
+    <img src="/assets/posts/stoat-history/revolt-landing-page-early-2025.avif" alt="A gradient-heavy landing page with a dark blue background. Large text reads 'Find your community', followed by 'Revolt is the chat app that's truly built with you in mind.'. A download button is prominent, with a skewed screenshot of Revite's interface visible behind it.">
+    <figcaption>The Revolt website in early 2025.</figcaption>
 </figure>
 
 As a result of a cease and desist notice regarding the name 'Revolt', the platform changed its name to 'Stoat' after the species of mustelid. Stoat did not publicly divulge the sender of the cease and desist on the grounds of wishing to avoid harming negotiations. Temporary brand resources for the new name were hastily created, and the rebrand [took place at the beginning of October, 2025](https://web.archive.org/web/20260210034916/https://stoat.chat/updates/long-live-stoat). Alongside changes to the brand, the new Stoat For Web client was officially launched and made the default client, replacing Revite. The new LiveKit-based voice system also launched; however, it wasn't initially usable due to issues running it in a production deployment.
@@ -81,8 +81,8 @@ The biggest events of the following months were the introduction of push notific
 In mid-August of 2026, [Discord was ordered by Brazil to suspend video streaming within the country](https://agenciabrasil.ebc.com.br/en/geral/noticia/2026-08/brazil-orders-discord-suspend-live-streams-country) following abuse of the service. As with previous restrictions of Discord's service availability, this triggered an influx. A mass number of Brazilian users joined the platform, making use of the recently launched video-streaming functionality. An extra production node within the United States of America had been established to improve performance of the service outside of Europe on August 9th, but the unexpected influx saw it removed on the 22nd due to the great associated costs.
 
 <figure class="shorter">
-<img src="/assets/posts/stoat-history/stoat-for-web-august-2026.avif" alt="A Material 3-styled client with a purple tint. Left to right is a server list, a list of channels in the current server 'AutoMod', a chat pane showing a rules channel, and then a list of users. Buttons to create a server, open Discover, open settings, go home, pin messages, and search messages can all be seen.">
-<figcaption>A screenshot of Stoat For Web in August 2026.</figcaption>
+    <img src="/assets/posts/stoat-history/stoat-for-web-august-2026.avif" alt="A Material 3-styled client with a purple tint. Left to right is a server list, a list of channels in the current server 'AutoMod', a chat pane showing a rules channel, and then a list of users. Buttons to create a server, open Discover, open settings, go home, pin messages, and search messages can all be seen.">
+    <figcaption>A screenshot of Stoat For Web in August 2026.</figcaption>
 </figure>
 
 It was during late August that Stoat reached another milestone: one-and-a-half million users. It was also during August that the official Stoat server on platform, which had previously been called the 'Revolt Lounge', [switched to allowing topical discussion only](/micros/20260821-1025) rather than allowing all discussion. This was done to avoid centralisation of users in one server and to promote users dispersing across the platform. This brings us to Stoat as it stands as of this article's publication.

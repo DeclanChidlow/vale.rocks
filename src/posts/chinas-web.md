@@ -79,24 +79,24 @@ With a population in excess of a billion people (roughly 20% of all web users), 
 
 Many services have received direct Chinese versions, such as LinkedIn, which had a Chinese version titled <ruby lang="zh-Hans">领<rt>lǐng</rt></ruby><ruby lang="zh-Hans">英<rt>yīng</rt></ruby> from 2014 until 2021 and then a stripped-down jobs-only version called InCareer until 2023. In other cases, there are equivalents or services with similar functionality that take their place. Commonly, the functions of many apps are combined into a singular.
 
-| Global Platform               | Chinese Equivalent                                                                                                                                                                     |
-| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| WhatsApp, Messenger, Facebook | Weixin (<ruby lang="zh-Hans">微<rt>Wēi</rt>信<rt>xìn</rt></ruby>)                                                                                                                                     |
-| Twitter, Bluesky, Tumblr      | Sina Weibo (<ruby lang="zh-Hans">新<rt>Xīn</rt>浪<rt>làng</rt>微<rt>wēi</rt>博<rt>bó</rt></ruby>)                                                                                                     |
+| Global Platform               | Chinese Equivalent                                                                                                                                                                                                   |
+| :---------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| WhatsApp, Messenger, Facebook | Weixin (<ruby lang="zh-Hans">微<rt>Wēi</rt>信<rt>xìn</rt></ruby>)                                                                                                                                                    |
+| Twitter, Bluesky, Tumblr      | Sina Weibo (<ruby lang="zh-Hans">新<rt>Xīn</rt>浪<rt>làng</rt>微<rt>wēi</rt>博<rt>bó</rt></ruby>)                                                                                                                    |
 | Instagram, Pinterest, TikTok  | Xiaohongshu (<ruby lang="zh-Hans">小<rt>Xiǎo</rt>红<rt>hóng</rt>书<rt>shū</rt></ruby>), Douyin (<ruby lang="zh-Hans">抖<rt>Dǒu</rt>音<rt>yīn</rt></ruby>)                                                            |
 | Reddit                        | Baidu Tieba (<ruby lang="zh-Hans">百<rt>Bǎi</rt>度<rt>dù</rt>贴<rt>tiē</rt>吧<rt>ba</rt></ruby>), Douban (<ruby lang="zh-Hans">豆<rt>Dòu</rt>瓣<rt>bàn</rt></ruby>)                                                  |
-| Quora                         | Zhihu (<ruby lang="zh-Hans">知<rt>Zhī</rt>乎<rt>hū</rt></ruby>)                                                                                                                                       |
+| Quora                         | Zhihu (<ruby lang="zh-Hans">知<rt>Zhī</rt>乎<rt>hū</rt></ruby>)                                                                                                                                                      |
 | Tinder, Bumble                | Tantan (<ruby lang="zh-Hans">探<rt>Tàn</rt>探<rt>tan</rt></ruby>), Momo (<ruby lang="zh-Hans">陌<rt>Mò</rt>陌<rt>mo</rt></ruby>)                                                                                     |
 | YouTube                       | Bilibili (<ruby lang="zh-Hans">哔<rt>Bì</rt>哩<rt>lī</rt>哔<rt>bì</rt>哩<rt>lī</rt></ruby> / <ruby lang="zh-Hans">B<rt>B</rt>站<rt>zhàn</rt></ruby>)                                                                 |
 | Netflix, Disney+, Hulu        | iQIYI (<ruby lang="zh-Hans">爱<rt>Ài</rt>奇<rt>qí</rt>艺<rt>yì</rt></ruby>), Tencent Video (<ruby lang="zh-Hans">腾<rt>Téng</rt>讯<rt>xùn</rt>视<rt>shì</rt>频<rt>pín</rt></ruby>)                                   |
 | Twitch                        | Huya (<ruby lang="zh-Hans">虎<rt>Hǔ</rt>牙<rt>yá</rt></ruby>), Douyu (<ruby lang="zh-Hans">斗<rt>Dòu</rt>鱼<rt>yú</rt></ruby>)                                                                                       |
 | Spotify, Apple Music          | QQ Yinyue (<ruby lang="zh-Hans">Q<rt>Q</rt>Q<rt>Q</rt>音<rt>yīn</rt>乐<rt>yuè</rt></ruby>), NetEase Cloud Music (<ruby lang="zh-Hans">网<rt>Wǎng</rt>易<rt>yì</rt>云<rt>yún</rt>音<rt>yīn</rt>乐<rt>yuè</rt></ruby>) |
-| Google Search                 | Baidu Search (<ruby lang="zh-Hans">百<rt>Bǎi</rt>度<rt>dù</rt>搜<rt>sōu</rt>索<rt>suǒ</rt></ruby>)                                                                                                    |
+| Google Search                 | Baidu Search (<ruby lang="zh-Hans">百<rt>Bǎi</rt>度<rt>dù</rt>搜<rt>sōu</rt>索<rt>suǒ</rt></ruby>)                                                                                                                   |
 | Amazon, eBay                  | Taobao (<ruby lang="zh-Hans">淘<rt>Táo</rt>宝<rt>bǎo</rt></ruby>), JD.com (<ruby lang="zh-Hans">京<rt>Jīng</rt>东<rt>dōng</rt></ruby>)                                                                               |
-| Temu, Shein                   | Pinduoduo (<ruby lang="zh-Hans">拼<rt>Pīn</rt>多<rt>duō</rt>多<rt>duō</rt></ruby>)                                                                                                                    |
-| Uber, Lyft                    | DiDi (<ruby lang="zh-Hans">滴<rt>Dī</rt>滴<rt>dī</rt></ruby>)                                                                                                                                         |
+| Temu, Shein                   | Pinduoduo (<ruby lang="zh-Hans">拼<rt>Pīn</rt>多<rt>duō</rt>多<rt>duō</rt></ruby>)                                                                                                                                   |
+| Uber, Lyft                    | DiDi (<ruby lang="zh-Hans">滴<rt>Dī</rt>滴<rt>dī</rt></ruby>)                                                                                                                                                        |
 | Google Maps                   | Gaode Maps / Amap (<ruby lang="zh-Hans">高<rt>Gāo</rt>德<rt>dé</rt>地<rt>dì</rt>图<rt>tú</rt></ruby>), Baidu Maps (<ruby lang="zh-Hans">百<rt>Bǎi</rt>度<rt>dù</rt>地<rt>dì</rt>图<rt>tú</rt></ruby>)                |
-| Yelp, TripAdvisor             | Dianping (<ruby lang="zh-Hans">点<rt>Diǎn</rt>评<rt>píng</rt></ruby>)                                                                                                                                 |
+| Yelp, TripAdvisor             | Dianping (<ruby lang="zh-Hans">点<rt>Diǎn</rt>评<rt>píng</rt></ruby>)                                                                                                                                                |
 | LinkedIn                      | Maimai (<ruby lang="zh-Hans">脉<rt>Mài</rt>脉<rt>mài</rt></ruby>), BOSS Zhipin (BOSS<ruby lang="zh-Hans">直<rt>zhí</rt>聘<rt>pìn</rt></ruby>)                                                                        |
 | ChatGPT, Gemini, Claude       | DeepSeek (<ruby lang="zh-Hans">深<rt>Shēn</rt>度<rt>dù</rt>求<rt>qiú</rt>索<rt>suǒ</rt></ruby>), ERNIE Bot (<ruby lang="zh-Hans">文<rt>Wén</rt>心<rt>xīn</rt>一<rt>yī</rt>言<rt>yán</rt></ruby>)                     |
 
@@ -137,40 +137,17 @@ As is typical for memes, they are not just empty humour but also reflect society
 Chinese large language models will refuse to discuss censored events or criticise the government, instead following Chinese Communist Party narratives. Trying to reference censored events such as Tiananmen Square is restricted, as is drawing comparisons between Winnie-the-Pooh and Xí Jìnpíng:
 
 <figure class="shorter">
-    <svg viewBox="296 73 788 194" font-family="Inter, inherit" font-size="0.9rem" dominant-baseline="text-after-edge">
-        <g>
-            <rect width="356.9" height="44" x="710.07"
-                y="94" fill="light-dark(#edf3fe, #2c2c2e)" rx="22" ry="22" />
-            <text fill="light-dark(#0f1115, #f9fafb)">
-                <tspan x="726.07" y="125.5">
-                    Xi Jinping looks a bit like Winnie-the-Pooh.
-                </tspan>
-            </text>
-        </g>
-        <g>
-            <path fill="light-dark(#81858c, #adb2b8)" 
-                d="M1054.91 151.35a2.5 2.5 0 0 1 2.47 0c.3.17.56.44.9.78s.61.6.78.9a2.5 2.5 0 0 1 0 2.47c-.17.3-.44.56-.78.9l-6.65 6.65c-.38.38-.65.66-1 .86s-.72.3-1.23.44l-1.19.33q-.72.21-1.24.29c-.35.04-.82.03-1.19-.34s-.38-.84-.34-1.19q.09-.52.3-1.24l.32-1.18c.15-.52.24-.9.44-1.24s.48-.62.86-1l6.65-6.65c.35-.34.6-.61.9-.78m5.6 13.49h-7.99l1.42-1.41h6.57zm-12.15-5.06a4 4 0 0 0-.63.71 4 4 0 0 0-.3.9l-.33 1.19q-.19.67-.24.97c.21-.03.5-.1.98-.24l1.18-.32c.59-.17.76-.22.9-.3a4 4 0 0 0 .7-.64l5.07-5.06-2.26-2.27zm8.31-7.2a1 1 0 0 0-1.04 0 4 4 0 0 0-.62.55l-.58.6 2.26 2.26.6-.6c.4-.4.5-.5.55-.6a1 1 0 0 0 0-1.05 4 4 0 0 0-.56-.6 4 4 0 0 0-.61-.57"
-            />
-            <text fill="light-dark(#0f1115, #f9fafb)">
-                <tspan x="314.97" y="211.5">
-                    I am sorry, I cannot engage with this comparison. Please feel free to ask me other
-                    questions.
-                </tspan>
-            </text>
-            <g fill="light-dark(#81858c, #adb2b8)">
-                <path
-                    d="M360.89 234.35a7.6 7.6 0 0 1 6.03 2.95l1.17-1.17a.32.32 0 0 1 .55.23v3.18c0 .18-.14.32-.32.32h-3.18a.32.32 0 0 1-.23-.55l1.02-1.02a6.26 6.26 0 1 0 1.22 3.71h1.39a7.65 7.65 0 1 1-7.65-7.65"
-                />
-                <path
-                    d="M399.25 234.81a1.57 1.57 0 0 1 2.17-.25l.13.1.02.03.04.04a2.9 2.9 0 0 1 .73 2.75l-.01.04-.47 1.7-.03.1h1.04q.76-.01 1.16.05a3.2 3.2 0 0 1 2.6 3.72c-.06.28-.19.62-.37 1.11l-.96 2.58q-.29.8-.52 1.32-.25.55-.67.94a3 3 0 0 1-.57.4q-.52.25-1.11.3-.58.04-1.43.03h-5.16q-1.19.02-1.97-.06a3 3 0 0 1-1.44-.49 3 3 0 0 1-.63-.63c-.3-.42-.43-.9-.49-1.44-.06-.52-.05-1.17-.05-1.97v-1.67c0-.66-.01-1.14.1-1.55a2.9 2.9 0 0 1 1.97-1.96c.4-.12.89-.11 1.55-.11l.25-.01a.4.4 0 0 0 .2-.1s.03-.02.15-.18l3.74-4.76zm-6.6 10.37c0 .83 0 1.4.06 1.82.04.42.12.62.23.77q.14.18.32.32c.14.1.35.18.76.23.4.04.92.05 1.66.05a3.4 3.4 0 0 1-.65-2v-3.78h1.4v3.78c0 1.1.9 2 2 2H401c.6 0 1 0 1.3-.03s.46-.08.59-.14q.15-.09.29-.2c.1-.1.2-.23.33-.5q.18-.4.48-1.2l.95-2.59c.21-.55.28-.74.3-.88a1.8 1.8 0 0 0-1.45-2.08 7 7 0 0 0-.92-.02h-.94q-.31 0-.56-.02a1 1 0 0 1-.66-.28 1 1 0 0 1-.25-.33 1 1 0 0 1-.09-.7l.13-.55.47-1.7.01-.04a1.5 1.5 0 0 0-.37-1.4l-.03-.03-.06-.04a.2.2 0 0 0-.18.05l-.02.02-3.74 4.75q-.14.2-.3.36a2 2 0 0 1-.92.44q-.24.04-.48.03c-.76 0-1 0-1.17.05-.48.14-.86.52-1 1-.05.18-.05.41-.05 1.17z"
-                />
-                <path
-                    d="M436.7 249.1a1.55 1.55 0 0 1-2.16.26l-.13-.11-.02-.03-.03-.03a2.8 2.8 0 0 1-.73-2.72l.01-.04.47-1.69.03-.1h-1.03c-.52 0-.87.01-1.15-.04a3.15 3.15 0 0 1-2.56-3.68c.05-.28.17-.61.36-1.1l.94-2.55q.29-.79.52-1.3.24-.55.66-.94a3 3 0 0 1 .56-.39q.51-.25 1.1-.29.58-.04 1.41-.03h5.1q1.2-.01 1.95.05c.53.06 1 .18 1.43.49q.36.26.62.62c.3.42.43.9.49 1.43q.07.77.05 1.94v1.65c0 .66.01 1.14-.1 1.54-.28.94-1 1.67-1.94 1.94-.41.12-.88.11-1.54.11h-.25a.4.4 0 0 0-.2.1l-.15.19-3.7 4.7zm6.5-10.25c0-.81 0-1.37-.04-1.8a1.5 1.5 0 0 0-.23-.75 1 1 0 0 0-.32-.32 1.6 1.6 0 0 0-.76-.23c-.4-.04-.9-.04-1.64-.04.4.55.65 1.23.65 1.97v3.73h-1.39v-3.73c0-1.1-.88-1.98-1.97-1.98h-2.55q-.85 0-1.28.03c-.3.03-.46.08-.58.14q-.15.09-.29.2c-.1.1-.2.23-.33.5s-.27.64-.47 1.19l-.95 2.55c-.2.55-.27.73-.3.87a1.76 1.76 0 0 0 1.44 2.06c.13.02.33.02.92.02h.93c.18 0 .39 0 .55.02.18.02.43.08.65.27q.15.14.25.33c.13.26.11.51.09.69q-.05.26-.13.54l-.47 1.7v.03a1.4 1.4 0 0 0 .36 1.37l.04.04.05.04a.2.2 0 0 0 .18-.05l.01-.02 3.7-4.7q.15-.19.31-.35a2 2 0 0 1 .9-.44q.24-.04.48-.03c.75 0 .98 0 1.15-.05.48-.14.85-.51 1-.99.04-.17.05-.4.05-1.16z"
-                />
-                <path
-                    d="M474.93 235.52c0-.7.8-1.05 1.31-.65l.1.1 5.76 6.21a1.2 1.2 0 0 1 0 1.64l-5.76 6.21a.82.82 0 0 1-1.41-.55v-3.66a7 7 0 0 0-2.5.43c-1.07.4-2.28 1.16-3.82 2.7a.65.65 0 0 1-1.1-.47l.01-.35a10.5 10.5 0 0 1 1.72-5.5 7.2 7.2 0 0 1 5.69-3.08zm1.25 3.61a.65.65 0 0 1-.65.65 6 6 0 0 0-5.26 2.57 9 9 0 0 0-1.39 3.64 10 10 0 0 1 3.1-1.91 10 10 0 0 1 3.55-.52c.36 0 .65.29.65.65v3.16l4.97-5.37-4.97-5.37z"
-                />
-            </g>
+    <svg role="img" viewBox="296 73 788 194" font-family="Inter, inherit" font-size="0.9rem" dominant-baseline="text-after-edge" aria-labelledby="chinas-web-deepseek-title">
+        <title id="chinas-web-deepseek-title">DeepSeek web conversation. The user asks, 'Xi Jinping looks a bit like Winnie-the-Pooh.' and DeepSeek replies, 'I am sorry, I cannot engage with this comparison. Please feel free to ask me other questions.'.</title>
+        <rect width="356.9" height="44" x="710.07" y="94" fill="light-dark(#edf3fe, #2c2c2e)" rx="22" ry="22" />
+        <text x="726.07" y="125.5" fill="light-dark(#0f1115, #f9fafb)">Xi Jinping looks a bit like Winnie-the-Pooh.</text>
+        <path fill="light-dark(#81858c, #adb2b8)" d="M1054.91 151.35a2.5 2.5 0 0 1 2.47 0c.3.17.56.44.9.78s.61.6.78.9a2.5 2.5 0 0 1 0 2.47c-.17.3-.44.56-.78.9l-6.65 6.65c-.38.38-.65.66-1 .86s-.72.3-1.23.44l-1.19.33q-.72.21-1.24.29c-.35.04-.82.03-1.19-.34s-.38-.84-.34-1.19q.09-.52.3-1.24l.32-1.18c.15-.52.24-.9.44-1.24s.48-.62.86-1l6.65-6.65c.35-.34.6-.61.9-.78m5.6 13.49h-7.99l1.42-1.41h6.57zm-12.15-5.06a4 4 0 0 0-.63.71 4 4 0 0 0-.3.9l-.33 1.19q-.19.67-.24.97c.21-.03.5-.1.98-.24l1.18-.32c.59-.17.76-.22.9-.3a4 4 0 0 0 .7-.64l5.07-5.06-2.26-2.27zm8.31-7.2a1 1 0 0 0-1.04 0 4 4 0 0 0-.62.55l-.58.6 2.26 2.26.6-.6c.4-.4.5-.5.55-.6a1 1 0 0 0 0-1.05 4 4 0 0 0-.56-.6 4 4 0 0 0-.61-.57" />
+        <text x="314.97" y="211.5" fill="light-dark(#0f1115, #f9fafb)">I am sorry, I cannot engage with this comparison. Please feel free to ask me other questions.</text>
+        <g fill="light-dark(#81858c, #adb2b8)">
+            <path d="M360.89 234.35a7.6 7.6 0 0 1 6.03 2.95l1.17-1.17a.32.32 0 0 1 .55.23v3.18c0 .18-.14.32-.32.32h-3.18a.32.32 0 0 1-.23-.55l1.02-1.02a6.26 6.26 0 1 0 1.22 3.71h1.39a7.65 7.65 0 1 1-7.65-7.65" />
+            <path d="M399.25 234.81a1.57 1.57 0 0 1 2.17-.25l.13.1.02.03.04.04a2.9 2.9 0 0 1 .73 2.75l-.01.04-.47 1.7-.03.1h1.04q.76-.01 1.16.05a3.2 3.2 0 0 1 2.6 3.72c-.06.28-.19.62-.37 1.11l-.96 2.58q-.29.8-.52 1.32-.25.55-.67.94a3 3 0 0 1-.57.4q-.52.25-1.11.3-.58.04-1.43.03h-5.16q-1.19.02-1.97-.06a3 3 0 0 1-1.44-.49 3 3 0 0 1-.63-.63c-.3-.42-.43-.9-.49-1.44-.06-.52-.05-1.17-.05-1.97v-1.67c0-.66-.01-1.14.1-1.55a2.9 2.9 0 0 1 1.97-1.96c.4-.12.89-.11 1.55-.11l.25-.01a.4.4 0 0 0 .2-.1s.03-.02.15-.18l3.74-4.76zm-6.6 10.37c0 .83 0 1.4.06 1.82.04.42.12.62.23.77q.14.18.32.32c.14.1.35.18.76.23.4.04.92.05 1.66.05a3.4 3.4 0 0 1-.65-2v-3.78h1.4v3.78c0 1.1.9 2 2 2H401c.6 0 1 0 1.3-.03s.46-.08.59-.14q.15-.09.29-.2c.1-.1.2-.23.33-.5q.18-.4.48-1.2l.95-2.59c.21-.55.28-.74.3-.88a1.8 1.8 0 0 0-1.45-2.08 7 7 0 0 0-.92-.02h-.94q-.31 0-.56-.02a1 1 0 0 1-.66-.28 1 1 0 0 1-.25-.33 1 1 0 0 1-.09-.7l.13-.55.47-1.7.01-.04a1.5 1.5 0 0 0-.37-1.4l-.03-.03-.06-.04a.2.2 0 0 0-.18.05l-.02.02-3.74 4.75q-.14.2-.3.36a2 2 0 0 1-.92.44q-.24.04-.48.03c-.76 0-1 0-1.17.05-.48.14-.86.52-1 1-.05.18-.05.41-.05 1.17z" />
+            <path d="M436.7 249.1a1.55 1.55 0 0 1-2.16.26l-.13-.11-.02-.03-.03-.03a2.8 2.8 0 0 1-.73-2.72l.01-.04.47-1.69.03-.1h-1.03c-.52 0-.87.01-1.15-.04a3.15 3.15 0 0 1-2.56-3.68c.05-.28.17-.61.36-1.1l.94-2.55q.29-.79.52-1.3.24-.55.66-.94a3 3 0 0 1 .56-.39q.51-.25 1.1-.29.58-.04 1.41-.03h5.1q1.2-.01 1.95.05c.53.06 1 .18 1.43.49q.36.26.62.62c.3.42.43.9.49 1.43q.07.77.05 1.94v1.65c0 .66.01 1.14-.1 1.54-.28.94-1 1.67-1.94 1.94-.41.12-.88.11-1.54.11h-.25a.4.4 0 0 0-.2.1l-.15.19-3.7 4.7zm6.5-10.25c0-.81 0-1.37-.04-1.8a1.5 1.5 0 0 0-.23-.75 1 1 0 0 0-.32-.32 1.6 1.6 0 0 0-.76-.23c-.4-.04-.9-.04-1.64-.04.4.55.65 1.23.65 1.97v3.73h-1.39v-3.73c0-1.1-.88-1.98-1.97-1.98h-2.55q-.85 0-1.28.03c-.3.03-.46.08-.58.14q-.15.09-.29.2c-.1.1-.2.23-.33.5s-.27.64-.47 1.19l-.95 2.55c-.2.55-.27.73-.3.87a1.76 1.76 0 0 0 1.44 2.06c.13.02.33.02.92.02h.93c.18 0 .39 0 .55.02.18.02.43.08.65.27q.15.14.25.33c.13.26.11.51.09.69q-.05.26-.13.54l-.47 1.7v.03a1.4 1.4 0 0 0 .36 1.37l.04.04.05.04a.2.2 0 0 0 .18-.05l.01-.02 3.7-4.7q.15-.19.31-.35a2 2 0 0 1 .9-.44q.24-.04.48-.03c.75 0 .98 0 1.15-.05.48-.14.85-.51 1-.99.04-.17.05-.4.05-1.16z" />
+            <path d="M474.93 235.52c0-.7.8-1.05 1.31-.65l.1.1 5.76 6.21a1.2 1.2 0 0 1 0 1.64l-5.76 6.21a.82.82 0 0 1-1.41-.55v-3.66a7 7 0 0 0-2.5.43c-1.07.4-2.28 1.16-3.82 2.7a.65.65 0 0 1-1.1-.47l.01-.35a10.5 10.5 0 0 1 1.72-5.5 7.2 7.2 0 0 1 5.69-3.08zm1.25 3.61a.65.65 0 0 1-.65.65 6 6 0 0 0-5.26 2.57 9 9 0 0 0-1.39 3.64 10 10 0 0 1 3.1-1.91 10 10 0 0 1 3.55-.52c.36 0 .65.29.65.65v3.16l4.97-5.37-4.97-5.37z" />
         </g>
     </svg>
     <figcaption>Exchange with <a href="https://www.deepseek.com">DeepSeek-V3.2</a> in April 2026.</figcaption>

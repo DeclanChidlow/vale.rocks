@@ -86,8 +86,8 @@ ${ assets/posts/halo-stats/mcc-campaign.js(assets/posts/halo-stats/mcc-h4-campai
 Unlike MCC, I'm not quite as poorly matched in Halo Infinite on account of it being a newer game that is much more accessible and has a far greater active player population. It is also an extremely solid online game with the best gameplay of the series -- or at least it has grown into being one following its lacklustre 2021 launch.
 
 <figure class="right shorter">
-<img src="/assets/posts/halo-stats/infinite-spartan.avif" alt="An almost insectoid-looking Spartan holding a pistol. The helmet exposes a brain-like plate with a colourful holographic accent which is also seen on shoulder plates. The rest of the armour plating is dark and worn with accents of green.">
-<figcaption>My multiplayer Spartan holding an Mk50 Sidekick. Applied is the Rakshasa armour core with the Abundant Growth coating, Mimir helmet, Unity visor, Tactor Augmentor shoulder pads, and Trapmaster's Map armour effect.</figcaption>
+	<img src="/assets/posts/halo-stats/infinite-spartan.avif" alt="An almost insectoid-looking Spartan holding a pistol. The helmet exposes a brain-like plate with a colourful holographic accent which is also seen on shoulder plates. The rest of the armour plating is dark and worn with accents of green.">
+	<figcaption>My multiplayer Spartan holding an Mk50 Sidekick. Applied is the Rakshasa armour core with the Abundant Growth coating, Mimir helmet, Unity visor, Tactor Augmentor shoulder pads, and Trapmaster's Map armour effect.</figcaption>
 </figure>
 
 It should be noted that the majority of my play time in Halo Infinite is primarily with network ping in excess of 300ms and with a controller with stick drift (I have [tried to fix it](/micros/20260808-0411) to no avail). I usually connect to the Sydney servers, which are some 3300KM away from my Xbox. On a handful of occasions I've been absolutely destroyed by Australian Halo YouTuber [Mint Blitz](https://www.youtube.com/@mintblitz).

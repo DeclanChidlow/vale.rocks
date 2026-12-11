@@ -30,8 +30,8 @@ Mozilla implemented their WebVR into desktop Firefox as part of a big push into 
 [JanusVR](https://janusvr.com), later [revived by the community as JanusXR](https://vesta.janusxr.org/news), is a web browser of sorts. Rather than a browser chrome around webpage content, JanusVR presents web pages spatially, as panes in a 3D world. Websites have 3D spaces associated with them, where users in avatar form can meet and interact with the webpage. Different websites can be travelled between at will via doorway-like portals. Development of the project started in mid-2013.
 
 <figure class="right">
-<img src="/assets/posts/extended-reality-browsers/janusvr.avif" alt="A modern room with a large browser window displaying Vale.Rocks' landing page. In the lower left corner of the screen is a chat interface, and to the right are buttons to edit the environment and modify settings.">
-<figcaption>JanusXR, as viewed in a non-VR desktop browser.</figcaption>
+    <img src="/assets/posts/extended-reality-browsers/janusvr.avif" alt="A modern room with a large browser window displaying Vale.Rocks' landing page. In the lower left corner of the screen is a chat interface, and to the right are buttons to edit the environment and modify settings.">
+    <figcaption>JanusXR, as viewed in a non-VR desktop browser.</figcaption>
 </figure>
 
 By incorporating the bespoke JanusVR Markup Language (JML) into a website, how this 3D space is presented can be managed. The user interface can be customised, interactive experiences like games can be implemented into the space, and the entire space can be transformed into different rooms with different appearances. Users in the space can place objects and change their appearance as needed. JanusVR is also embeddable, allowing it to be accessed through websites. Janus VR Incorporated [dissolved at the conclusion of 2019](https://www.reddit.com/r/janusVR/comments/e7ga32/a_letter_to_the_janus_vr_community/).
@@ -89,8 +89,8 @@ The [Oculus Go](/posts/oculus-go) was Oculus' first standalone virtual reality h
 The Go has an inbuilt browser. It is the Chromium-based Oculus Browser. It has support for tabs, private mode, bookmarks, and allows downloads. It has a limited selection of settings, such as to change the default search engine. The width of the browser window can be configured, the page can be zoomed, and it is possible to switch between desktop and mobile versions of sites. The browser only received minor updates, bumping the Chromium version and tweaking performance.
 
 <figure class="left">
-<img src="/assets/posts/extended-reality-browsers/oculus-go.avif" alt="A tri-pane interface. The left pane shows tabs, the middle pane shows the browser viewport with buttons above it, and the right pane shows an empty bookmarks panel. Below is the operating system interface, and in the background is a pool.">
-<figcaption>DuckDuckGo in the Oculus Go's in-built browser.</figcaption>
+    <img src="/assets/posts/extended-reality-browsers/oculus-go.avif" alt="A tri-pane interface. The left pane shows tabs, the middle pane shows the browser viewport with buttons above it, and the right pane shows an empty bookmarks panel. Below is the operating system interface, and in the background is a pool.">
+    <figcaption>DuckDuckGo in the Oculus Go's in-built browser.</figcaption>
 </figure>
 
 Being so similar, the Oculus Go maintained backwards compatibility with the bulk of Gear VR applications. As such, in mid-2018 [Samsung Internet released for the Go](https://www.meta.com/en-gb/experiences/samsung-internet/849609821813454/), being a port of the Gear VR version and having the same functionality.
@@ -144,8 +144,8 @@ Most updates following the 2020 overhaul were minor from a visual perspective, m
 In June 2025 support for using the Avatar Selfie Camera was added, and the following month the main menu user interface was tweaked. In May 2026 the ability to anchor browser windows to walls on the Quest 3 and later was introduced. It receives very active development with constant performance improvements, bug fixes, and bumps to the underlying Chromium version.
 
 <figure class="shorter">
-<img src="/assets/posts/extended-reality-browsers/quest-3-oculus-browser.avif" alt="A minimalist browser window floating in the air. At the top is the browser chrome with tabs, navigation controls, and other expected browser buttons. In the background are grassy mountains with waterfalls.">
-<figcaption>Vale.Rocks viewed in Browser version 146.2 on the Quest 3.</figcaption>
+    <img src="/assets/posts/extended-reality-browsers/quest-3-oculus-browser.avif" alt="A minimalist browser window floating in the air. At the top is the browser chrome with tabs, navigation controls, and other expected browser buttons. In the background are grassy mountains with waterfalls.">
+    <figcaption>Vale.Rocks viewed in Browser version 146.2 on the Quest 3.</figcaption>
 </figure>
 
 Originally Firefox Reality was available for Quest headsets, but when it was discontinued, Wolvic became available to download. It functions the same as on other headsets, and, on the Quest Pro, supports OpenXR eye tracking as of version 1.7.1.

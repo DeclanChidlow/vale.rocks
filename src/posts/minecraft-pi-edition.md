@@ -11,10 +11,8 @@ standardsite_rkey: 3muimsq7pyp2s
 _Minecraft: Pi Edition_ is a modified port of the game Minecraft to the Raspberry Pi, a hobbyist single-board computer. It is a bit of an oddity, because it differs greatly from other editions of Minecraft, is completely free, saw only fleeting support from Minecraft's developer Mojang, and is obscure, despite being a port of the best-selling game of all time.
 
 <figure class="shorter pixelated">
-<img src="/assets/posts/minecraft-pi-edition/mc-pi-edition-small-house.avif" alt="A small Minecraft house made of wood. It has a planter out the front with a cyan rose in it. To the right is a patch of wheat. I'm holding an iron sword.">
-<figcaption>
-A small house built in Pi Edition. Note the cyan rose, which was exclusive to old versions of Pocket Edition, as the colour red caused bad image ghosting on the Xperia Play.
-</figcaption>
+    <img src="/assets/posts/minecraft-pi-edition/mc-pi-edition-small-house.avif" alt="A small Minecraft house made of wood. It has a planter out the front with a cyan rose in it. To the right is a patch of wheat. I'm holding an iron sword.">
+    <figcaption>A small house built in Pi Edition. Note the cyan rose, which was exclusive to old versions of Pocket Edition, as the colour red caused bad image ghosting on the Xperia Play.</figcaption>
 </figure>
 
 ## History
@@ -74,8 +72,8 @@ People have done all sorts of things using the API. Many of these efforts can be
 Minecraft: Pi Edition stores textures as PNG files within the `data/images/` directory. In Raspberry Pi OS, this directory is located within `/opt/minecraft-pi/`, making the full path `/opt/minecraft-pi/data/images/`. Many textures are stored in spritesheets.
 
 <figure class="right pixelated">
-<img src="/assets/posts/minecraft-pi-edition/mc-pi-edition-main-menu.avif" alt="A simple menu with a tiled dirt texture background. There are two buttons: 'Start Game' and 'Join Game'. In the bottom left is the RakNet logo, while in the bottom right is text that reads '©Mojang AB'. Front and centre is the logo 'Minecraft: Pi Edition' with the version number.">
-<figcaption>Pi Edition's main menu.</figcaption>
+    <img src="/assets/posts/minecraft-pi-edition/mc-pi-edition-main-menu.avif" alt="A simple menu with a tiled dirt texture background. There are two buttons: 'Start Game' and 'Join Game'. In the bottom left is the RakNet logo, while in the bottom right is text that reads '©Mojang AB'. Front and centre is the logo 'Minecraft: Pi Edition' with the version number.">
+    <figcaption>Pi Edition's main menu.</figcaption>
 </figure>
 
 There are many textures which are carried across from Pocket Edition but which are unused. The relevant textures to modify are:

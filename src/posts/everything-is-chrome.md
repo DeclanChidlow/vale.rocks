@@ -16,8 +16,8 @@ The chances are you've heard of Google Chrome. It's currently the biggest browse
 In 1990, [WorldWideWeb (later known as Nexus)](https://www.w3.org/People/Berners-Lee/WorldWideWeb.html) was released by Tim Berners-Lee for the NeXTSTEP operating system exclusively. This was the first web browser and the sole way to see the web. In 1992, the first stable version of the Line Mode Browser was released, with support for the more widely used X Window System. Following that came many more browsers, such as Erwise and ViolaWWW, and later Cello and Lynx, but there was one that really stood out. Releasing in 1993, the [National Center for Supercomputing Applications' Mosaic](https://ncsa.illinois.edu/research/project-highlights/ncsa-mosaic/) came with big changes and huge influence.
 
 <figure class="right pixelated">
-<img src="/assets/posts/everything-is-chrome/mosaic.png" alt="A simple browser with minimal grey chrome. There are buttons for navigation, going home, history, and for searching. Under some text is an inline picture of a house next to a tree.">
-<figcaption>Mosaic version 1.0.3 on System 7.1.</figcaption>
+    <img src="/assets/posts/everything-is-chrome/mosaic.png" alt="A simple browser with minimal grey chrome. There are buttons for navigation, going home, history, and for searching. Under some text is an inline picture of a house next to a tree.">
+    <figcaption>Mosaic version 1.0.3 on System 7.1.</figcaption>
 </figure>
 
 Mosaic was a marked shift. It was the first browser to display images in line with the rest of the content and was notably easier to set up. As with all things in this early stage of the web, it didn't stay stagnant for long. Towards the end of 1994, Mosaic began losing its dominance to a new player: Netscape.
@@ -95,8 +95,8 @@ There is no choice in the browser market. It's all just Blink, and Blink is Goog
 This simply isn't acceptable. The web, at its core, is open. That is what was defined when it was created, and that is how it must stay. Almost everyone on this planet relies on the web in some way or another, and the idea that a single entity can control the entire thing is preposterous.
 
 <figure class="right">
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Google_Chrome_96_Windows_11.png" alt="The interface of Google Chrome displaying the browser's minimalistic design with tabs, address bar, and navigation buttons. The browser is open to the Wikipedia homepage.">
-<figcaption>Screenshot of Google Chrome version 96.</figcaption>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Google_Chrome_96_Windows_11.png" alt="The interface of Google Chrome displaying the browser's minimalistic design with tabs, address bar, and navigation buttons. The browser is open to the Wikipedia homepage.">
+    <figcaption>Screenshot of Google Chrome version 96.</figcaption>
 </figure>
 
 If you've been reading attentively, you may remember the comic I mentioned that was released alongside Chrome. Well, in 2022, [a parody released](https://contrachrome.com) with a few changes. It outlines a few of the things that Google is doing within Chrome that have far-reaching implications. Beyond all the spying, the comic touches on something of particular interest: the advent of Manifest v3 and its implications.

@@ -142,11 +142,82 @@ In February 2009, [there was an experiment](https://web.archive.org/web/20110618
 
 ## Themes
 
+Users with karma exceeding 250 can change the colour of Hacker News' top bar from the default of <span style="background: #ff6600; color: var(--black);">#ff6600</span> to another hex code of their choosing. Alpha values are not supported, and attempting to input an invalid value resets the colour back to the default. This feature was [added in early 2008](https://web.archive.org/web/20110618105517/http://ycombinator.com/newsnews.html#:~:text=Change%20Color) as a thanks to people who contribute. A list of top bar colours recently chosen by users is made public at <https://news.ycombinator.com/topcolors>.
+
 Following the death of significant individuals, the Hacker News navigation bar gains a thin black top border to commemorate them. The black bar was [first used in June 2009](https://news.ycombinator.com/item?id=644954) upon the passing of Rajeev Motwani. There isn't a consistent or built-in method to see who the black bar is for, however it can usually be surmised by viewing the front page.
 
-On Christmas day, Hacker News takes a festive colour scheme. The usually orange navigation bar becomes a deep red, and the usually grey numbers indicating a post's ranking alternate between red and green.
+On Christmas day, Hacker News takes a festive colour scheme. There is typically a highly ranked post wishing everyone a merry Christmas. User's custom top bar colours take precedence over the Christmas red. The change is done with a [manual code change](https://news.ycombinator.com/item?id=46380662), rather than a conditional date statement.
 
-Users with karma exceeding 250 can change the colour of Hacker News' top bar from the default of <span style="background: #ff6600; color: var(--black);">#ff6600</span> to another hex code of their choosing. Alpha values are not supported, and attempting to input an invalid value resets the colour back to the default. This feature was [added in early 2008](https://web.archive.org/web/20110618105517/http://ycombinator.com/newsnews.html#:~:text=Change%20Color) as a thanks to people who contribute. A list of top bar colours recently chosen by users is made public at <https://news.ycombinator.com/topcolors>.
+<figure class="shorter">
+    <svg role="img" viewBox="8 1 805.5 407.3" aria-labelledby="hacker-news-interface-title">
+        <title id="hacker-news-interface-title">Hacker News' interface. The usually orange navigation bar is a deep red, and the usually grey numbers indicating a post's ranking alternate between red and green.</title>
+        <defs>
+            <mask id="a" maskUnits="userSpaceOnUse"><path fill="#fff" d="M23 11h19.5v19.5H23z"/></mask>
+            <mask id="t" maskUnits="userSpaceOnUse"><path fill="#fff" d="M56.8 42.5h728v342h-728z"/></mask>
+            <style>text{font-family:Verdana,Geneva,sans-serif;font-size:13.33px;color:black;dominant-baseline:text-after-edge}.d,.m{fill:#828282}.m{font-size:9.33px}.d{font-size:10.67px}.r{fill:#be2828}.g{fill:#005a00}</style>
+            <path id="e" fill="#999" d="M2 27 16-2l14 29z"/>
+        </defs>
+        <path fill="#f6f6ef" d="M8 1h805.5v407.3H8z"/>
+        <path fill="#cc1010" d="M12.7 8.6h796v23.6h-796z"/>
+        <g transform="translate(-8.2 -.4)">
+            <path fill="none" stroke="#fff" stroke-width=".8" d="M23 11h19.5v19.5H23z" mask="url(#a)"/>
+            <path fill="#fff" d="m30.2 15.3 2.3 4.9 2.4-5h2L33.4 22v4.3h-1.7V22l-3.6-6.7z"/>
+            <text x="47.5" y="29" font-weight="700">Hacker News</text>
+            <text x="150.5" y="29">new | past | comments | ask | show | jobs | submit</text>
+            <text x="809.6" y="29" text-anchor="end">OuterVale | logout</text>
+            <text x="29.5" y="59" class="r">1.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 48)"/>
+            <text x="56.8" y="60.3">Phoenix: A modern X server written from scratch in Zig</text>
+            <text x="435.5" y="59.5" class="d" transform="translate(-4)">(dec05eba.com)</text>
+            <text x="56.8" y="73.4" class="m">386 points by snvzz 10 hours ago | hide | 180 comments</text>
+            <text x="29.5" y="94.9" class="g">2.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 84)"/>
+            <text x="56.8" y="96.2">Tell HN: Merry Christmas</text>
+            <text x="56.8" y="109.3" class="m">1096 points by basilikum 9 hours ago | hide | 275 comments</text>
+            <text x="29.5" y="130.8" class="r">3.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 119.8)"/>
+            <text x="56.8" y="132">Who Watches the Waymos? I do [video]</text>
+            <text x="332.5" y="131.3" class="d" transform="translate(-4)">(youtube.com)</text>
+            <text x="56.8" y="145.2" class="m">142 points by notgloating 8 hours ago | hide | 47 comments</text>
+            <text x="29.5" y="166.7" class="g">4.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 155.7)"/>
+            <text x="56.8" y="167.9">Ruby 4.0.0</text>
+            <text x="136.9" y="167.2" class="d" transform="translate(-4)">(ruby-lang.org)</text>
+            <text x="56.8" y="181.1" class="m">199 points by FBISurveillance 4 hours ago | hide | 36	comments</text>
+            <text x="29.5" y="202.6" class="r">5.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 191.6)"/>
+            <text x="56.8" y="203.8">Asterisk AI Voice Agent</text>
+            <text x="219.8" y="203" class="d" transform="translate(-4)">(github.com/hkjarral)</text>
+            <text x="56.8" y="216.9" class="m">100 points by akrulino 9 hours ago | hide | 41 comments</text>
+            <text x="29.5" y="238.4" class="g">6.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 227.4)"/>
+            <text x="56.8" y="239.7">Fabrice Bellard: Biography (2009) [pdf]</text>
+            <text x="329.4" y="238.9" class="d" transform="translate(-4)">(ipaidia.gr)</text>
+            <text x="56.8" y="252.8" class="m">257 points by lioeters 14 hours ago | hide | 72 comments</text>
+            <text x="29.5" y="274.3" class="r">7.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 263.3)"/>
+            <text x="56.8" y="275.6">Show HN: Minimalist editor that lives in browser, stores everything in the URL</text>
+            <text x="586.6" y="274.8" class="d" transform="translate(-4)">(github.com/antonmedv)</text>
+            <text x="56.8" y="288.7" class="m">307 points by medv 13 hours ago | hide | 105 comments</text>
+            <text x="29.5" y="310.2" class="g">8.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 299.2)"/>
+            <text x="56.8" y="311.4">CSRF protection without tokens or hidden form fields</text>
+            <text x="419.3" y="310.7" class="d" transform="translate(-4)">(miguelgrinberg.com)</text>
+            <text x="56.8" y="324.6" class="m">171 points by adevilinyc 11 hours ago | hide | 58 comments</text>
+            <text x="29.5" y="346.1" class="r">9.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 335.1)"/>
+            <text x="56.8" y="347.3">Show HN: Exploring Mathematics with Python</text>
+            <text x="370.9" y="346.6" class="d" transform="translate(-4)">(psu.ac.th)</text>
+            <text x="56.8" y="360.5" class="m">112 points by Andrew2565 10 hours ago | hide | 9 comments</text>
+            <text x="21" y="382" class="g">10.</text>
+            <use href="#e" transform="matrix(.3 0 0 .3 44.8 371)"/>
+            <text x="56.8" y="383.2">JEDEC developing reduced pin count HBM4 standard to enable higher capacity</text>
+            <text x="589.1" y="382.4" class="d" transform="translate(-4)">(blocksandfiles.com)</text>
+            <text x="56.8" y="396.4" class="m">28 points by rbanffy 4 hours ago | hide | discuss</text>
+        </g>
+    </svg>
+    <figcaption>Hacker News front page on Christmas Day, 2025.</figcaption>
+</figure>
 
 ## Search
 
