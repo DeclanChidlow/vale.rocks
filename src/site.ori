@@ -68,6 +68,20 @@
 		demos: { page: section_pages.demos, count: process.env.CODEPEN_API_KEY ? Tree.size(demo_data.ori) : undefined }
 	})
 	assets/ = Tree.deepMerge(./assets, {
+		photography/ = Tree.map(
+			Tree.filter(photography_data.ori, (photo) => photo.og_image_source),
+			{
+				key: (photo) => `${ photo.file_name }.webp`
+				value: (photo) => Origami.image.format(
+					Origami.image.resize(
+						Origami.files("./assets", photo.og_image_source),
+						{ width: 1200, withoutEnlargement: true }
+					),
+					"webp",
+					{ quality: 90, effort: 6, smartSubsample: true }
+				)
+			}
+		)
 		og/ = {
 			posts/ = Tree.mapExtension(post_data.ori, ".html→.png", {
 				value: (post) => functions/og/card.js(post)
