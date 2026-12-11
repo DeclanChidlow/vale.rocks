@@ -76,8 +76,8 @@ class ScrollProgressIndicator {
 
 		const closeBtn = this.create("button", {
 			classes: ["close"],
-			attrs: { popovertarget: "toc-menu" },
-			html: `<svg viewBox="0 -960 960 960"><path d="m291-240-51-51 189-189-189-189 51-51 189 189 189-189 51 51-189 189 189 189-51 51-189-189-189 189Z"/></svg>`,
+			attrs: { popovertarget: "toc-menu", "aria-label": "Close table of contents" },
+			html: `<svg viewBox="0 -960 960 960" aria-hidden="true" focusable="false"><path d="m291-240-51-51 189-189-189-189 51-51 189 189 189-189 51 51-189 189 189 189-51 51-189-189-189 189Z"/></svg>`,
 		});
 
 		this.els.mobileMenu.append(this.els.mobilePercent, this.els.headerList, closeBtn);
