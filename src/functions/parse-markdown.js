@@ -49,6 +49,54 @@ function escapeHtml(str) {
 	return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 }
 
+const SVG_RX = /^<svg\b[^>]*>[\s\S]*?<\/svg\s*>/i;
+const SVG_SPLIT_RX = /(<svg\b[^>]*>[\s\S]*?<\/svg\s*>)/gi;
+
+/**
+ * Wrap markedSmartypants so SVG contents are exempt from smart punctuation.
+ *
+ * @returns {import("marked").MarkedExtension}
+ */
+function svgSafeSmartypants() {
+	const ext = markedSmartypants();
+	const postprocess = ext.hooks.postprocess;
+	ext.hooks.postprocess = (html) =>
+		html
+			.split(SVG_SPLIT_RX)
+			.map((part, index) => (index % 2 ? part : postprocess(part)))
+			.join("");
+	return ext;
+}
+
+const svgTokenize = (src) => {
+	const match = SVG_RX.exec(src);
+	if (match) return { type: "svg", raw: match[0] };
+};
+
+/**
+ * Treat SVG elements as raw HTML so they aren't processed.
+ *
+ * @type {import("marked").MarkedExtension}
+ */
+const svg = {
+	extensions: [
+		{
+			name: "svg",
+			level: "block",
+			tokenizer(src) {
+				const token = svgTokenize(src);
+				if (token?.raw.includes("\n")) return token;
+			},
+			renderer: (token) => token.raw,
+		},
+		{
+			name: "svg",
+			level: "inline",
+			tokenizer: svgTokenize,
+		},
+	],
+};
+
 const ORDINAL_RX = /^\b(\d+)(st|nd|rd|th)\b/i;
 const ORDINAL_SEARCH_RX = /\b(\d+)(st|nd|rd|th)\b/i;
 
@@ -128,7 +176,7 @@ const processor = new Marked(
 		},
 		langPrefix: "language-",
 	}),
-	markedSmartypants(),
+	svgSafeSmartypants(),
 	{
 		gfm: true,
 	},
@@ -137,13 +185,14 @@ const processor = new Marked(
 	markedBaseUrl("https://vale.rocks"),
 	mathMarked(),
 	subSup,
+	svg,
 );
 
 const langCache = new Map();
 const QUICK_CHECK_RX = /[A-Z]{3}/;
 const TAG_SPLIT_RX = /(<[^>]+>)/;
-const EXCLUDED_OPEN_RX = /^<(code|script|style)[^>]*>/i;
-const EXCLUDED_CLOSE_RX = /^<\/(code|script|style)>/i;
+const EXCLUDED_OPEN_RX = /^<(code|script|style|svg)(?=[\s/>])[^>]*>/i;
+const EXCLUDED_CLOSE_RX = /^<\/(code|script|style|svg)\s*>/i;
 const ABBR_OPEN_RX = /^<abbr[^>]*>/i;
 const ABBR_CLOSE_RX = /^<\/abbr>/i;
 const ABBREV_RX = /(\\?)\b(?:\d+[A-Z]+[a-z]*|[A-Z]{3,}[a-z]*)\b/g;
@@ -155,7 +204,7 @@ const LOWERCASE_END_RX = /[a-z]*$/;
 
 /**
  * Wraps strings of three or more capital letters in <abbr>
- * Excludes Roman numerals, <code>, element attributes, and content already in <abbr>
+ * Excludes Roman numerals, <code>, <script>, <style>, <svg>, element attributes, and content already in <abbr>
  *
  * @param {string} html - The HTML to process
  * @returns {string} - HTML with abbreviations wrapped in <abbr>
@@ -174,7 +223,7 @@ function wrapAbbreviations(html) {
 			result.push(segment);
 
 			if (EXCLUDED_OPEN_RX.test(segment)) {
-				excludedWrapper++;
+				if (!segment.endsWith("/>")) excludedWrapper++;
 			} else if (EXCLUDED_CLOSE_RX.test(segment)) {
 				excludedWrapper--;
 			} else if (ABBR_OPEN_RX.test(segment)) {
