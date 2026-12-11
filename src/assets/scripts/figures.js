@@ -106,17 +106,13 @@ class FigureGlowLightbox {
 		const wrapper = document.createElement("div");
 		wrapper.className = "figure-content-wrapper";
 
-		const blur = document.createElement("div");
-		blur.className = "blur";
-
-		const updateBlurBackground = () => {
-			blur.style.backgroundImage = `url('${img.currentSrc || img.src}')`;
+		const updateGlow = () => {
+			wrapper.style.setProperty("--glow-image", `url('${img.currentSrc || img.src}')`);
 		};
 
-		updateBlurBackground();
-		img.addEventListener("load", updateBlurBackground);
+		updateGlow();
+		img.addEventListener("load", updateGlow);
 
-		wrapper.appendChild(blur);
 		elementToWrap.parentNode.insertBefore(wrapper, elementToWrap);
 		wrapper.appendChild(elementToWrap);
 	}
