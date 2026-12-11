@@ -18,7 +18,7 @@
 						<article class="sign-up">
 							<header>
 								<div>
-									<svg viewBox="0 -960 960 960"><title>Sign-Up</title><path d="M708-432v-84h-84v-72h84v-84h72v84h84v72h-84v84zm-324-48q-60 0-102-42t-42-102 42-102 102-42 102 42 42 102-42 102-102 42M96-192v-92q0-26 13-47t34-35q55-32 116-49t125-17 125 17 116 49q22 13 35 35t12 47v92z"/></svg>
+									<svg viewBox="0 -960 960 960" role="img" aria-label="Sign-Up"><title>Sign-Up</title><path d="M708-432v-84h-84v-72h84v-84h72v84h84v72h-84v84zm-324-48q-60 0-102-42t-42-102 42-102 102-42 102 42 42 102-42 102-102 42M96-192v-92q0-26 13-47t34-35q55-32 116-49t125-17 125 17 116 49q22 13 35 35t12 47v92z"/></svg>
 									<h2><time datetime="${ item.pub_time }" title="Date of sign-up.">${ functions/pretty-date.js(item.pub_time) } UTC</time></h2>
 								</div>
 							</header>
@@ -34,7 +34,7 @@
 						<article class="event">
 							<header>
 								<div>
-									<svg viewBox="0 -960 960 960"><title>Event</title><path d="M144-96v-672h144v-96h72v96h240v-96h72v96h144v672zm72-72h528v-360H216z"/></svg>
+									<svg viewBox="0 -960 960 960" role="img" aria-label="Event"><title>Event</title><path d="M144-96v-672h144v-96h72v96h240v-96h72v96h144v672zm72-72h528v-360H216z"/></svg>
 									<h2><time datetime="${ item.pub_time }" title="Event date.">${ functions/pretty-date.js(item.pub_time) }</time></h2>
 								</div>
 							</header>
