@@ -166,6 +166,10 @@ details {
 	* + hr {
 		margin-block: 2rem;
 	}
+	
+	* + figure:not(.left, .right) {
+		margin-block: 2rem;
+	}
 
 	> * + * {
 		margin-block-start: 1rem;
