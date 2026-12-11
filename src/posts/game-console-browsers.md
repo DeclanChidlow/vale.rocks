@@ -24,8 +24,8 @@ The CD-i's inclusion as a 'game console' here is debatable as it was designed fo
 With a modem and a CD-Online disc (known as Web-i in the United States) released in late 1995, users could access the web in a very rudimentary manner. The term 'internet-lite' is seen paired with the CD-i frequently, for not only was the internet and indeed the entire World Wide Web burgeoning, but the CD-i was a rather limited machine that wasn't well equipped for supporting the full-scale web.
 
 <figure class="left pixelated">
-<img src="/assets/posts/game-console-browsers/cdi-cd-online-menu.avif" alt="A golden, weathered scroll-like interface with blue buttons for 'gamezone', 'goldclub', 'services', 'e-mail', 'www', and 'news', among other interface buttons.">
-<figcaption>The main menu of CD-Online Disc 97-10.</figcaption>
+    <img src="/assets/posts/game-console-browsers/cdi-cd-online-menu.avif" alt="A golden, weathered scroll-like interface with blue buttons for 'gamezone', 'goldclub', 'services', 'e-mail', 'www', and 'news', among other interface buttons.">
+    <figcaption>The main menu of CD-Online Disc 97-10.</figcaption>
 </figure>
 
 The browser worked and had links to various web portals but was very limited, even given the primitive web of the time. The CD-i's limited RAM meant that it could store very little, and that simply using the browser would overwrite other values in memory, such as preferences and game saves. The idea was that the CD-i would be a cheaper, TV-based computing device, available at a price point lower than typical home computers that could make it the gateway to the internet for the less technologically literate.
@@ -43,8 +43,8 @@ Due to televisions having low-resolution screens compared to dedicated monitors,
 For its time, and given it is on an extremely limited console, it is remarkably fully featured. The browser has an inbuilt magnifier that can zoom to multiple levels, image support, history, bookmarks, an address book, the ability to download files temporarily, and full parental controls for filtering.[^1] That is in addition to all the configurable options and settings available in a menu accessed by pressing <kbd>Start</kbd>. There is a wide selection of themes with different cursors and sounds -- any of which wouldn't be out of place in [Kid Pix](https://en.wikipedia.org/wiki/Kid_Pix), with blips and bloops and springy sounds of all varieties.
 
 <figure class="pixelated">
-<img src="/assets/posts/game-console-browsers/saturn-netlink-city.avif" alt="A cityscape with districts labelled 'life & style', 'entertainment', 'sports', and 'science'. Assorted branding is strewn around the screen, with a browser address bar at the screen's top. A collection of graphical shortcuts exists under this bar, including 'What's New', 'Mail', and 'Help'.">
-<figcaption>The main Net Link page in version 2 of the browser. Each district of the city is a navigable hyperlink.</figcaption>
+    <img src="/assets/posts/game-console-browsers/saturn-netlink-city.avif" alt="A cityscape with districts labelled 'life & style', 'entertainment', 'sports', and 'science'. Assorted branding is strewn around the screen, with a browser address bar at the screen's top. A collection of graphical shortcuts exists under this bar, including 'What's New', 'Mail', and 'Help'.">
+    <figcaption>The main Net Link page in version 2 of the browser. Each district of the city is a navigable hyperlink.</figcaption>
 </figure>
 
 Each time PlanetWeb boots, a random splash screen is shown. Net Link was tied in to the Saturn's wider [online gaming capabilities](https://web.archive.org/web/19980202015853/http://www.sega.com/spotlight/features/netlink2/index2.html), allowing 'On-Line' battles. Beyond direct multiplayer, it also built a community around the console. For a while PlanetWeb hosted a game exchange mail-in forum allowing users to email in their Saturn game saves via the browser to share them with other people. PlanetWeb also launched [Planet WebMaster](https://web.archive.org/web/19990428125628/http://tools.planetweb.com/), a web development and hosting platform that people could use with their browser.
@@ -62,8 +62,8 @@ Apple Computer Inc released the infamous Pippin in collaboration with Bandai in 
 For the North American market the @WORLD Browser, based upon Spyglass Mosaic, was released in 1996, bundled with @WORLD branded consoles sold in the United States. @WORLD browser came with plug-ins providing support for QuickTime and Macromedia Shockwave. It had filtering control via SurfWatch ProServer and support for some of Apple's StyleWriter set of ink-jet printers. In mid-1997, a beta version titled @WORLD Online Suite Premium had an terrifically limited release. In early 1998, version 3 of the browser released, but details on what it changed are scarce, and by that time Bandai were announcing they were dropping support for the Pippin due to extremely poor sales.
 
 <figure class="right pixelated">
-<img src="/assets/posts/game-console-browsers/pippin-world-browser.avif" alt="A grey browser chrome with a beige-backgrounded page open talking about the web and the browser. At the top of the screen are various detailed buttons, including a settings button, forward and back navigation buttons, controller, bookmarks, home, and email buttons, and an address bar.">
-<figcaption>The local getting started page of @WORLD Browser.</figcaption>
+    <img src="/assets/posts/game-console-browsers/pippin-world-browser.avif" alt="A grey browser chrome with a beige-backgrounded page open talking about the web and the browser. At the top of the screen are various detailed buttons, including a settings button, forward and back navigation buttons, controller, bookmarks, home, and email buttons, and an address bar.">
+    <figcaption>The local getting started page of @WORLD Browser.</figcaption>
 </figure>
 
 In April 1997, SurfEZ! (also called the Katz Media browser) was released for the Katz Media Player 2000 -- an improved version of the Pippin distributed under licence in Canada and Europe. The console boasted mildly improved specs, and the browser supports HTML, plug-ins and Java, with capabilities for developers to customise the interface for specific solutions.
@@ -109,8 +109,8 @@ Also in Japan, Microsoft made an attempt to port the first generation of WebTV t
 In the United States of America, PlanetWeb returned with their PlanetWeb Browser under the name 'Web Browser'. It first released for the Dreamcast in September 1999. A small version 1.2 update released afterwards, and in 2000, Web Browser 2.0 released with better JavaScript support and support for Macromedia Flash. It also added support for uploading and downloading Dreamcast save games, downloading and playing MP3s, and included a full copy of the puzzle game [Sega Swirl](https://en.wikipedia.org/wiki/Sega_Swirl). Web Browser 2.62 released in 2001 as a successor to 2.0 and included demos of StarLancer, Speed Devils Online, Typing of the Dead, and 4x4 Evo. It was replaced later the same year by Internet Browser v3.0, which brought support for Macromedia Flash 4, again improved JavaScript support (JavaScript 1.2), and the ability to play Java 1.1.8 applet-based web games with [PlanetWeb's own Java Virtual Machine (JVM)](https://www.ign.com/articles/2000/06/07/sega-announces-java-enabled-game-machine).
 
 <figure class="left">
-<img src="/assets/posts/game-console-browsers/dreamcast-planetweb-3.avif" alt="A white webpage reading 'FrogFind! The Search Engine for Vintage Computers' with a picture of a green frog with a computer mouse. At the top of the page is the browser interface, which is striped shades of blue and shows the PlanetWeb logo beside the current page title. The cursor is blue and glossy.">
-<figcaption>Internet Browser v3.0 open to FrogFind!</figcaption>
+    <img src="/assets/posts/game-console-browsers/dreamcast-planetweb-3.avif" alt="A white webpage reading 'FrogFind! The Search Engine for Vintage Computers' with a picture of a green frog with a computer mouse. At the top of the page is the browser interface, which is striped shades of blue and shows the PlanetWeb logo beside the current page title. The cursor is blue and glossy.">
+    <figcaption>Internet Browser v3.0 open to FrogFind!</figcaption>
 </figure>
 
 The interface of PlanetWeb on the Dreamcast is very similar to the interface that was on the Saturn, albeit themed differently. It has the same menu, bookmarks system, address book, and zoom tool. Unfortunately the theming functionality wasn't carried over. PlanetWeb also hosted a [Dreamcast Fansite and web portal](https://web.archive.org/web/20100206165740/http://dreamcast.planetweb.com:80/).
@@ -124,8 +124,8 @@ In 2002, Dreamkey 3.0 released, removing restrictions surrounding internet servi
 Launching in March 1999, the WonderSwan was a handheld game console that released exclusively in Japan. A tiny 16-bit console with a mere 16KB of RAM. In 2000, the MobileWonderGate launched -- a collaboration between Bandai and the mobile network NTT DoCoMo.
 
 <figure class="shorter pixelated">
-<img src="/assets/posts/game-console-browsers/wonderswan-mobilewondergate.avif" width="400" alt="A simple, monochrome display with a basic browser interface. Along the top runs a list of browser actions, while the bottom shows the connection status of the adapter.">
-<figcaption>Interface of the MobileWonderGate browser.</figcaption>
+    <img src="/assets/posts/game-console-browsers/wonderswan-mobilewondergate.avif" width="400" alt="A simple, monochrome display with a basic browser interface. Along the top runs a list of browser actions, while the bottom shows the connection status of the adapter.">
+    <figcaption>Interface of the MobileWonderGate browser.</figcaption>
 </figure>
 
 MobileWonderGate is a physical [adapter using a phone connection](https://k-tai.watch.impress.co.jp/cda/article/news_toppage/790.html) that provided the WonderSwan with an internet connection and an extra 512KB of RAM. It allowed downloading additional content for some games, email, and an exceptionally limited browser.
@@ -155,8 +155,8 @@ The browser was released twice, once for the original model of the DS, and again
 Though limited, the DS's browser fit a niche for mobile internet access in a world where smartphones were not yet ubiquitous.
 
 <figure class="left">
-<img src="/assets/posts/game-console-browsers/ds-browser.avif" alt="A physical DS with the FrogFind webpage across both screens. The top screen has a status bar presenting the current address and internet connection status, as well as a banner reading 'Nintendo DS Browser'. The bottom screen has a scrollbar along the right side and a collection of buttons with iconography along the bottom edge.">
-<figcaption>The DS Browser open to <a href="http://frogfind.com">FrogFind!</a></figcaption>
+    <img src="/assets/posts/game-console-browsers/ds-browser.avif" alt="A physical DS with the FrogFind webpage across both screens. The top screen has a status bar presenting the current address and internet connection status, as well as a banner reading 'Nintendo DS Browser'. The bottom screen has a scrollbar along the right side and a collection of buttons with iconography along the bottom edge.">
+    <figcaption>The DS Browser open to <a href="http://frogfind.com">FrogFind!</a></figcaption>
 </figure>
 
 For a tiny browser on a very limited console, it is reasonably fully featured. It has support for JavaScript, images, history, bookmarks, searching, a reasonable degree of settings, zoom options, and display toggles. It doesn't have support for videos or other complex multimedia, though. Inputs can be performed using the DS's on-screen keyboard or by writing characters on the touchscreen to be interpreted via handwriting recognition. The browser lacked any inbuilt filtering system, instead [advising people to find and configure a proxy](https://en-americas-support.nintendo.com/app/answers/detail/a_id/4104/~/how-to-set-up-content-filtering-%28proxy-server%29). A password can also be configured to be required on launch. [The browser manual](https://archive.org/details/manuallib-id-2492252/page/n19/mode/2up) notes that the browser might run out of memory sometimes and humorously notes that if it does, you should turn your DS off and then on again.
@@ -180,8 +180,8 @@ Continuing their partnership with Opera, the Internet Channel was the browser fo
 It remained at this price until the start of September 2009, when it became free once again, and switched from Macromedia Flash Player 7 to Adobe Flash Lite 3.1, based on Flash 8. Starting in October 2009, users who had purchased the Internet Channel during this paid period were [offered a free Nintendo Entertainment System game valued at 500 points](https://www.nintendo.com/en-gb/Support/Legacy-system/Internet-Channel-243851.html#:~:text=Nintendo%20will%20be%20offering%20a%20NES%20title%20from%20Virtual%20Console%20worth%20500%20Wii%20Points%20to%20those%20Wii%20owners%20who%20have%20already%20spent%20500%20Wii%20Points%20on%20the%20Wii%20Internet%20Channel).
 
 <figure class="right">
-<img src="/assets/posts/game-console-browsers/wii-internet-channel.avif" alt="A glossy white page with a set of three big blue buttons reading 'Search', 'Favourites', and 'Web Address'. To the right is an illustration of the Wiimote labelled 'Controls'. Along the bottom edge is a row of navigation buttons.">
-<figcaption>The Internet Channel's start page.</figcaption>
+    <img src="/assets/posts/game-console-browsers/wii-internet-channel.avif" alt="A glossy white page with a set of three big blue buttons reading 'Search', 'Favourites', and 'Web Address'. To the right is an illustration of the Wiimote labelled 'Controls'. Along the bottom edge is a row of navigation buttons.">
+    <figcaption>The Internet Channel's start page.</figcaption>
 </figure>
 
 On October 10th of 2007, the Internet Channel saw an update, which brought USB keyboard support; interface improvements; the ability to favourite 56 pages, up from 48; functions to copy text from webpages into the search field; and further integrations into the Wii system so that users could send links to users in their Wii Address Book via the Wii Message Board.
@@ -219,8 +219,8 @@ The PlayStation 3 released in 2006 with NetFront's browser running on NetFront's
 It has a wealth of features: disableable JavaScript support, the ability to change the page resolution, a zoom function, multiple display sizes so pages could conform to standard desktop sizes or take up the whole screen, website screenshot functionality, options to copy the address, a bookmark and history system, the ability to save images, and tabbed browsing support via windows which can be slid between with the shoulder buttons.
 
 <figure class="shorter">
-<img src="/assets/posts/game-console-browsers/ps3-browser.avif" alt="Reddit's old interface from the 2000s displaying the PS3 subreddit. At the top of the screen are the page title and current URL, and a fly-out menu is open on the right displaying a list of browser options and controls. Everything is glossy and glowing, and in the background the system wallpaper can be seen.">
-<figcaption>Internet Browser open to r/PS3 on Old Reddit.</figcaption>
+    <img src="/assets/posts/game-console-browsers/ps3-browser.avif" alt="Reddit's old interface from the 2000s displaying the PS3 subreddit. At the top of the screen are the page title and current URL, and a fly-out menu is open on the right displaying a list of browser options and controls. Everything is glossy and glowing, and in the background the system wallpaper can be seen.">
+    <figcaption>Internet Browser open to r/PS3 on Old Reddit.</figcaption>
 </figure>
 
 In November of 2007, version 2.00 was released which introduced Trend Micro Web Security and Kids Safety as options in the browse settings. Version 2.20 from March of 2008 allowed playback of some videos while they download. In July version 2.40 launched, which added an internet search option in the XMB and search as an option in the browse mode menu of the Internet Browser. However, this version was withdrawn later the same day due to instability, and the changes were more widely distributed a few days later in 2.41.
@@ -238,8 +238,8 @@ Sony's second (and far less successful) swing at the handheld gaming sector came
 Some models of the Vita had support for 3G networking, making the browser usable while away from a Wi-Fi connection.
 
 <figure class="right">
-<img src="/assets/posts/game-console-browsers/ps-vita-browser.avif" alt="The URL of the current page (Hacker News), a page refresh button, and a search field run along the top of the screen. On the right edge is a column of buttons with icons for navigation, bookmarking, and accessing settings. The browser chrome is glossy.">
-<figcaption>Vita Browser application open to <a href="https://news.ycombinator.com">Hacker News</a>.</figcaption>
+    <img src="/assets/posts/game-console-browsers/ps-vita-browser.avif" alt="The URL of the current page (Hacker News), a page refresh button, and a search field run along the top of the screen. On the right edge is a column of buttons with icons for navigation, bookmarking, and accessing settings. The browser chrome is glossy.">
+    <figcaption>Vita Browser application open to <a href="https://news.ycombinator.com">Hacker News</a>.</figcaption>
 </figure>
 
 Open windows appear on [the browser's LiveArea screen](https://manuals.playstation.net/document/en/psvita/browser/livearea.html), allowing quick access to them. As on the PlayStation 3, a button is present when viewing games in the system menu to perform a search for the game's title in the browser. Many system apps also have a help action icon in their LiveArea which opens the application's user guide in the browser. Via the Vita's Parental Controls app, the browser can be disabled entirely, or Trend Micro Kids Safety and Web Security could be subscribed to for the browser. Alongside the PlayStation Portable and PlayStation 3 services, the Trend Micro services [reached end-of-life in June 2022 and end of support a year later](https://helpcenter.trendmicro.com/en-us/article/tmka-11024).
@@ -255,8 +255,8 @@ In 2013 Sony released the short-lived PlayStation TV, a variant of the Vita desi
 The Nintendo 3DS launched in February 2011 but didn't receive its 'Internet Browser' until system update 2.0.0-2 in June 2011. Internet Browser uses the WebKit-based Netfront Browser NX v1.0. It is more like the later-released Wii U Internet Channel than the previous DS Browser, with a much more minimal interface that is in keeping with the 3DS's bubbly, glossy system theme.
 
 <figure class="left">
-<img src="/assets/posts/game-console-browsers/3ds-internet-browser.avif" alt="A Nintendo 3DS on the browser's main page. The top screen doesn't show anything notable, but the bottom screen shows a field to perform a search, buttons for managing bookmarks, and assorted other browser management functions.">
-<figcaption>3DS Internet Browser's main menu.</figcaption>
+    <img src="/assets/posts/game-console-browsers/3ds-internet-browser.avif" alt="A Nintendo 3DS on the browser's main page. The top screen doesn't show anything notable, but the bottom screen shows a field to perform a search, buttons for managing bookmarks, and assorted other browser management functions.">
+    <figcaption>3DS Internet Browser's main menu.</figcaption>
 </figure>
 
 The browser didn't support Flash, nor video playback, and saw minimal updates throughout the system's life, beyond patching exploits. The stylus can be slid across the lower screen to scroll pages, and unique to the 3DS Internet Browser is the ability to show `.mpo` image files in stereoscopic 3D on the top screen, though this doesn't work inline.
@@ -278,8 +278,8 @@ The Wii U released in 2012, and the launch system software was without a browser
 The Wii U's Internet Browser has a lot of the charm you'd expect from Wii-era Nintendo. The interface is displayed on the GamePad while the television displays spotlights over a stage curtain which can be opened and closed from the controller via a button. If the button is held down, the curtains are opened with a drum roll. If the curtain remains closed for a few seconds, a Mii appears in front of it and cycles through a collection of idle animations with various props. When the curtain is open, the page currently viewed on the gamepad takes up the entire television display.
 
 <figure>
-<img src="/assets/posts/game-console-browsers/wii-u-internet-browser.avif" alt="In the background TV output can be seen, with a Mii holding a top hat to their head against a purple curtain. In the foreground a Wii U GamePad shows the browser open to Nintendo's Internet Browser Start Guide. The top edge of the GamePad display shows the address bar, and the bottom edge shows browser navigation buttons.">
-<figcaption>The Internet Browser shown on the GamePad, with the television output behind.</figcaption>
+    <img src="/assets/posts/game-console-browsers/wii-u-internet-browser.avif" alt="In the background TV output can be seen, with a Mii holding a top hat to their head against a purple curtain. In the foreground a Wii U GamePad shows the browser open to Nintendo's Internet Browser Start Guide. The top edge of the GamePad display shows the address bar, and the bottom edge shows browser navigation buttons.">
+    <figcaption>The Internet Browser shown on the GamePad, with the television output behind.</figcaption>
 </figure>
 
 The bookmark menu is a literal book, and pages of bookmarks can be flipped through. There are sixteen pages with five bookmarks each. The button for the bookmarks page is the user's Mii holding a book, and as you flip through the pages of your virtual bookmarks book, your Mii can be seen flipping the pages in the bottom left corner of the GamePad.

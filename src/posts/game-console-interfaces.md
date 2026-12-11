@@ -17,8 +17,8 @@ The interface of the Series S is cold and clinical. We've abandoned environments
 Even today I can burn hours clicking around the Wii, for it was not designed like a computer or a tool. It was designed like a shared media tool. Like a DVD player or set-top box. Being aimed at a general, casual audience, it took cues from familiar television sets. The Wii does not have apps or programs -- it has channels. Turning the console on, you're greeted by a large grid of them.
 
 <figure class="right shorter">
-<img src="/assets/posts/game-console-interfaces/wii-system-menu.avif" alt="A largely white, glossy interface with a grid of channels. The background is striped. At the bottom is the time and dat, and some buttons.">
-<figcaption>The Wii's main menu.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/wii-system-menu.avif" alt="A largely white, glossy interface with a grid of channels. The background is striped. At the bottom is the time and dat, and some buttons.">
+    <figcaption>The Wii's main menu.</figcaption>
 </figure>
 
 The Wii menu feels like a destination in-and-of-itself. You can boot it up and check the message board, where you get reports, messages from friends, and channels. You can mess about with Miis, then parade them about. You can bring Miis into your games, have them mingle with your friends, and load them into your Wiimote to take to a friend's house. Each section of the interface plays its own music,[^1] helping orient the user and ensuring there is never a dull moment. Even without a game or an internet connection, the console feels active and alive.
@@ -28,8 +28,8 @@ The experience was well designed, and advantage was taken of it. New channels ca
 And the Wii came after the GameCube, which itself has a unique menu. An undulating glossy cube, reminiscent of the console itself. As a simple console, the GameCube didn't justify much complexity in its interface, yet it was built with polish and kept interesting. As each setting is hovered over within the menu, a series of squares arrange themselves into the shape of a relevant icon within the glass cube. When you follow through to a configuration page, the content is represented as more floating cubes that arrange themselves as needed.
 
 <figure class="left">
-<img src="/assets/posts/game-console-interfaces/gamecube-system-menu.avif" alt="A glassy cube with rounded corners. It has hues of green blue and red, like oil on wet asphalt. Written around the side of the cube are 'Game Play', 'Calendar', 'Memory Card', and 'Options'.">
-<figcaption>The GameCube's system menu.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/gamecube-system-menu.avif" alt="A glassy cube with rounded corners. It has hues of green blue and red, like oil on wet asphalt. Written around the side of the cube are 'Game Play', 'Calendar', 'Memory Card', and 'Options'.">
+    <figcaption>The GameCube's system menu.</figcaption>
 </figure>
 
 This could have just been a flat interface -- it would certainly have been less effort to create -- but it wouldn't have given the GameCube its identity. The GameCube's interface perfectly captures the mildly edgy marketing Nintendo was pursuing at the time, and the cube design language ties it into the physical squared-off design of the actual console. It also has little secrets, like the alternate startup sounds triggered by holding <kbd>Z</kbd> on a single controller or all four at once.
@@ -45,8 +45,8 @@ Booting the console plays a startup sequence [showing a range of pillars at vari
 The PlayStation Portable (PSP) introduced a much more comprehensive UI in the XrossMediaBar (XMB), which was reused for the PlayStation 3. The PlayStation 3 is much more lively than the PlayStation 2 but didn't do away with a defined identity. It plays the sound of an orchestra tuning when turning on, as if the console is warming up for you, and introduced great refinements to the XMB.
 
 <figure class="right">
-<img src="/assets/posts/game-console-interfaces/ps3-xmb.avif" alt="XMB open to settings section. A ribbon surrounded by twinkling sparkles runs horizontally along the purple gradient background. Slightly down from the top are a horiontal list of icons, one of which is a toolbox labelled 'Settings'. Running vertically above and bellow that icon forming a cross are more icons, each with their own label.">
-<figcaption>The PlayStation 3's XMB.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/ps3-xmb.avif" alt="XMB open to settings section. A ribbon surrounded by twinkling sparkles runs horizontally along the purple gradient background. Slightly down from the top are a horiontal list of icons, one of which is a toolbox labelled 'Settings'. Running vertically above and bellow that icon forming a cross are more icons, each with their own label.">
+    <figcaption>The PlayStation 3's XMB.</figcaption>
 </figure>
 
 The XMB can be customised via a selection of options or by virtue of themes. Themes allow not only changing the background but also changing the icons and interface font. The default background appearance has a waving ribbon and twinkling sparkles which have a special feature of their own -- the tilt of the controller influences the directions in which the sparkles move. A tiny little flourish that indicates the utmost care. The XMB is such an effective and beloved navigation system that it remains commonly replicated for use in emulator front-ends and media servers.
@@ -54,8 +54,8 @@ The XMB can be customised via a selection of options or by virtue of themes. The
 Following the PSP, the PlayStation Vita chose not to continue with the XMB but instead took a different approach. The menu, dubbed the 'LiveArea', takes visual cues from the PlayStation 3, but layout and flows from the then burgeoning touch smartphone sector. The Vita's superior processing power allowed the interface to be much more visually detailed with movement and dynamic animations. Every application on the Vita is represented as a glossy oblate spheroid that slowly floats in place.
 
 <figure class="left">
-<img src="/assets/posts/game-console-interfaces/ps-vita-menu.avif" alt="Ten shiny folder bubbles on a wavy bright yellow to deep orange gradient background. The folders are full of games and system utilities.">
-<figcaption>Main menu of my PS Vita.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/ps-vita-menu.avif" alt="Ten shiny folder bubbles on a wavy bright yellow to deep orange gradient background. The folders are full of games and system utilities.">
+    <figcaption>Main menu of my PS Vita.</figcaption>
 </figure>
 
 The console also never feels dull or static, with each application having a LiveArea screen which presents assorted actions that can be taken and containing panes that can be dynamically updated to show information and the activity of friends without needing to have the application actively open. Even just turning on the console involves peeling back the lock screen to access the main interface. Despite some of the playfulness, it doesn't feel unpolished or juvenile but instead complementary to whatever game you're playing.
@@ -65,15 +65,15 @@ The console also never feels dull or static, with each application having a Live
 I was late to experience the original Xbox. Yet, turning on the console to be greeted by a full real-time rendered 3D animation of a warping green blob before the camera pulls back into the Xbox logo still felt alien and magical. Landing on the system menu presents a 3D space you move through when accessing different menus. Every single action comes with clunks and chimes, making it sound substantial -- like heavy machinery with hydraulics and solenoids behind the scenes. The Xbox doesn't just have sound effects, though. It also has ambience. It hums and plays chopped, garbled sounds interspersed with heavily processed clips sourced from the Apollo mission transmissions. The original Xbox entirely feels like some extraterrestrial tool. The alien interface only complements the solid size of the console and its detailed, angular shell. It is a perfect marriage: the interface design matching the physical design, and the physical design matching the interface design.
 
 <figure class="shorter">
-<img src="/assets/posts/game-console-interfaces/original-xbox-memory-management.avif" alt="A very green interface with lots of angled edges showing my saves on my Xbox hard disk for the games Conker: Live and Reloaded, Halo, Halo 2, and Project Gotham Racing 2.">
-<figcaption>The memory management page of the original Xbox.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/original-xbox-memory-management.avif" alt="A very green interface with lots of angled edges showing my saves on my Xbox hard disk for the games Conker: Live and Reloaded, Halo, Halo 2, and Project Gotham Racing 2.">
+    <figcaption>The memory management page of the original Xbox.</figcaption>
 </figure>
 
 The Xbox 360 launched with the fantastic Blades dashboard, laden with audio-tactile feedback in the form of swishes as the sections slide back and forth. However, it understandably wasn't suited for the full social and interactive features Microsoft wished to pursue with the 360. This was addressed in 2008 with the New Xbox Experience (NXE), which brought avatars and a game marketplace. In 2010, the Kinect dashboard launched. Still layered and detailed, but simplified. The next year the Metro interface launched, which flattened everything into several screens of icons with openings for advertisements front and centre. Even at the time, the departure from the 3D style into the flatness of Metro was disliked.
 
 <figure class="right">
-<img src="/assets/posts/game-console-interfaces/nxe-dashboard.avif" alt="A glossy green, white, and grey interface. It is vertically orangised with a list of collapsed categories, and horizontally organised with a selection of cards that are grow smaller the further away they are.">
-<figcaption>The NXE dashboard. In pre-release versions the waves in the lower-right surrounding the Xbox logo represented the console's serial number so that leakers could be identified.</figcaption>
+    <img src="/assets/posts/game-console-interfaces/nxe-dashboard.avif" alt="A glossy green, white, and grey interface. It is vertically orangised with a list of collapsed categories, and horizontally organised with a selection of cards that are grow smaller the further away they are.">
+    <figcaption>The NXE dashboard. In pre-release versions the waves in the lower-right surrounding the Xbox logo represented the console's serial number so that leakers could be identified.</figcaption>
 </figure>
 
 The evolution of the 360's dashboard into the Xbox One depicts the crux of this article in stages. Each dashboard interface brought the 360 closer to 'safe'. The Kinect dashboard still had character and a clear identity, but it was representative of a flatter, more basic direction that would come to plague game consoles in the years to come.

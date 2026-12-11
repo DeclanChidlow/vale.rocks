@@ -30,8 +30,8 @@ Apple has dropped support for the two Thunderbolt version of the 2020 MacBook Pr
 I can't say I'm too enamoured with Liquid Glass from a general design and usability perspective (though I do find the refractive glass technically stunning), but I've admired from afar the design language introduced in Big Sur and refined through Monterey, Ventura, Sonoma, and finally Sequoia. A lovely balance of usability and class.
 
 <figure class="shorter">
-<img src="/assets/posts/25-dollar-macbook/macos-sequoia-desktop.avif" alt="The rubtly rounded, sleek, blurred interface of macOS Sequoia. Vale.Rocks is open in Safari, the Applications folder is open in Finder, and a simulator is displaying an iPhone 17 Pro running iOS 26. Seen behind the apps is the dynamic Macintosh theme, in purple.">
-<figcaption>The MacBook's desktop.</figcaption>
+    <img src="/assets/posts/25-dollar-macbook/macos-sequoia-desktop.avif" alt="The rubtly rounded, sleek, blurred interface of macOS Sequoia. Vale.Rocks is open in Safari, the Applications folder is open in Finder, and a simulator is displaying an iPhone 17 Pro running iOS 26. Seen behind the apps is the dynamic Macintosh theme, in purple.">
+    <figcaption>The MacBook's desktop.</figcaption>
 </figure>
 
 ## Fixing It

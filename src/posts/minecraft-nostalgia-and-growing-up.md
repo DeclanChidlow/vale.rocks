@@ -22,8 +22,8 @@ It was a carefree time where my responsibilities were nil and time wasn't a luxu
 I first got hands-on with the game via Minecraft Pocket Edition Lite, a cut-down version of the game designed as a demo. I played it for hours. It was limited and lacked much of anything. It had a limited block palette and an even more limited world. It wasn't much, but it was Minecraft, and, to me at the time, that was a lot.
 
 <figure class="right">
-<img src="https://minecraft.wiki/images/thumb/Pocket_Edition_v0.2.1_alpha2_%28Demo%29.png/600px-Pocket_Edition_v0.2.1_alpha2_%28Demo%29.png" alt="Simple menu featuring 3 options.">
-<figcaption>Main menu of Minecraft PE Lite.</figcaption>
+    <img src="https://minecraft.wiki/images/thumb/Pocket_Edition_v0.2.1_alpha2_%28Demo%29.png/600px-Pocket_Edition_v0.2.1_alpha2_%28Demo%29.png" alt="Simple menu featuring 3 options.">
+    <figcaption>Main menu of Minecraft PE Lite.</figcaption>
 </figure>
 
 In 2013, I bought Pocket Edition for my iPad. I still remember being out the front of my house when my mother, whom I had been nagging to let me buy it, finally said yes.
@@ -43,8 +43,8 @@ Our household computers were ageing and barely equipped to run Windows, let alon
 In 2012, 4J Studios released _Minecraft: Xbox 360 Edition_ on Xbox Live Arcade. 4J didn't just settle with a direct port of the game. They went further and improved it. They crafted an experience that did more than just mimic the flagship Java edition by improving upon it with quality-of-life improvements and changes that adapted it to the controller experience.
 
 <figure class="right">
-<img src="https://minecraft.wiki/images/Retail_SplashScreen.png" alt="Splash screen featuring a sandstone castle built in Minecraft with several players standing on it.">
-<figcaption>Title Update 9 splash screen for Minecraft: Xbox 360 Edition.</figcaption>
+    <img src="https://minecraft.wiki/images/Retail_SplashScreen.png" alt="Splash screen featuring a sandstone castle built in Minecraft with several players standing on it.">
+    <figcaption>Title Update 9 splash screen for Minecraft: Xbox 360 Edition.</figcaption>
 </figure>
 
 The first thing that appears in my mind when I think of the Legacy Console Editions of Minecraft (or Minecraft as a whole for that matter) is the tutorial world. The tutorial world served as a way to introduce the player to the mechanics of the game. Something no other version does. It was beautifully crafted and let the player explore and learn at their own pace.
@@ -54,8 +54,8 @@ The tutorial world of Minecraft expanded alongside the game itself, evolving gra
 There were also many smaller alterations, such as minecarts moving at twice their Java Edition speed, leading to them being far more practical. Plus, an exclusive song titled 'Dog' playing following the completion of the 'Cat' music disc.
 
 <figure class="right">
-<img src="https://minecraft.wiki/images/Crafting_Table_LCE.png" alt="Screenshot of the crafting table menu.">
-<figcaption>Legacy Console Edition Crafting Interface.</figcaption>
+    <img src="https://minecraft.wiki/images/Crafting_Table_LCE.png" alt="Screenshot of the crafting table menu.">
+    <figcaption>Legacy Console Edition Crafting Interface.</figcaption>
 </figure>
 
 They also completely redesigned the user interface for controller. I find myself blindly fumbling through the UI of the modern Bedrock Edition but can smoothly glide through Legacy Console's UI with ease. The crafting UI specifically is one of the best controller oriented user experiences I've ever had, although the option to use the standard crafting grid from the desktop experience was left available for players who preferred it.

@@ -26,8 +26,8 @@ I decided I'd make the move to a custom ROM to escape the issues and figured it'
 I thought about trying my hand at making one, but discovered that HMD has failed to comply with the GPL and hasn't distributed the source needed. [As you can see on this page](https://www.hmd.com/en_int/opensource), there is no G22 listed.
 
 <figure class="right">
-<img src="https://www.chooseyourmobile.com/wp-content/uploads/2023/02/Nokia-G22-Image.jpg" alt="A side, back, and front view of the Nokia G22 in the colour 'Lagoon Blue'.">
-<figcaption>The Nokia G22 from a few angles.</figcaption>
+    <img src="https://www.chooseyourmobile.com/wp-content/uploads/2023/02/Nokia-G22-Image.jpg" alt="A side, back, and front view of the Nokia G22 in the colour 'Lagoon Blue'.">
+    <figcaption>The Nokia G22 from a few angles.</figcaption>
 </figure>
 
 I decided to simply reset the phone in the hope that the issues were user error. No luck; same issues. I decided I'd reset it again and replace all the apps I could with alternatives from F-Droid to see if it fixed any of the issues. Unfortunately, it did not. While many of the apps themselves were excellent, they still relied on the cooked version of Android to function. The phone's software has let me down, and the lack of alternate ROM options doesn't help.

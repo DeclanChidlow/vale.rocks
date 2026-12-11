@@ -45,8 +45,8 @@ Is there tangible benefit to a head shot or crotch shot? No -- but it certainly 
 Ratz Instagib is nothing if not crude. Player's anthropomorphic rat avatars are stylised and grotesque, presented in a range of gaudy cosmetics which can be acquired through playing the game. Upon being brutally lasered to death, an animation the player chooses from a selection is played. Some have the rats exploding into a shower of blood and giblets, one has them bloat, and another has them fried till only their skeleton remains. Each landing shot is also accompanied by a satisfying chime and a mildly perturbing squelch. That isn't to mention the range of different lasers which can be picked from and the ability to change their colour.
 
 <figure>
-<img src="/assets/posts/ratz-instagib/ratz-blasting.avif" alt="Stylised humanoid rat wearing armour shooting a lazer.">
-<figcaption>Modified rendition of the game's key art.</figcaption>
+    <img src="/assets/posts/ratz-instagib/ratz-blasting.avif" alt="Stylised humanoid rat wearing armour shooting a lazer.">
+    <figcaption>Modified rendition of the game's key art.</figcaption>
 </figure>
 
 In fact, you can customise just about every part of the experience: The colour of each individual character in your player name; the colours of enemies and teammates; the field of view (including when zooming), weapon visibility, horizontal weapon position; crosshair style, placement, size, and opacity; visual effects such as beamtypes and fragtypes, hit indicators, full-bright players, player outlines, and wall and object saturation; controls including mouse sensitivity, acceleration, and inversion; and graphical and audio settings including resolution, shadows, maximum frame rate, bloom, vignette, heads-up display size, music and sound volume, whether to display the currently playing track, and more.

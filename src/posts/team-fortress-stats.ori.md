@@ -53,8 +53,8 @@ The above-presented stats pages and the data sourced from the API each differ --
 My most played class is ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iPlayTime") }. I have the most kills with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iNumberOfKills") }, the most assists with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iKillAssists") }, have dealt the most damage with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iDamageDealt") }, have scored the most points with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iPointsScored") }, have got the most captures with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iPointCaptures") }, the most defences with ${ assets/posts/team-fortress-stats/stats.js(tf2, "top", "iPointDefenses") }, and have lived the longest life as ${ assets/posts/team-fortress-stats/stats.js(tf2, "topMax", "iPlayTime") }.
 
 <figure>
-<img src="/assets/posts/team-fortress-stats/team.avif" alt="The nine mercenaries all wearing assorted cosmetics and holding various weapons. They're posed like in the Meet The Team promotional material.">
-<figcaption>The mercenaries in the loadouts I typically equip. Taken with <a href="https://loadout.tf/@loadout/UlZHIAwidBz1B0Sw">Loadout.tf</a>.</figcaption>
+	<img src="/assets/posts/team-fortress-stats/team.avif" alt="The nine mercenaries all wearing assorted cosmetics and holding various weapons. They're posed like in the Meet The Team promotional material.">
+	<figcaption>The mercenaries in the loadouts I typically equip. Taken with <a href="https://loadout.tf/@loadout/UlZHIAwidBz1B0Sw">Loadout.tf</a>.</figcaption>
 </figure>
 
 <link rel="stylesheet" href="/assets/posts/team-fortress-stats/weapon-reviews.css">

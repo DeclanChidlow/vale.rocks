@@ -55,8 +55,8 @@ In 1998 [NotesWeb](https://www.newted.org/resources/notesweb/Read_Me_Japanese.ht
 [Courier](https://40hz.org/Pages/newton/packages/courier/) is a simple, text-only web browser for Newton OS 2.1 which first released in 2003. Unlike typical browsers, Courier treats webpages like notes in the Newton's notepad, which itself acts like a normal notepad. There are no 'bookmarks' for you can save a page by simply opening a new note, almost like a browser tab. However, these tabs can be filed into folders and renamed arbitrarily, and their individual history is saved. It is a very interesting system.
 
 <figure class="pixelated">
-<img src="/assets/posts/pda-browsers/newton-courier.avif" alt="A monochrome interface displaying the textual results of a DuckDuckGo search for 'Declan Chidlow'. The search engine's filter dropdowns have been rendered as text and are displaying every item in them at the top of the screen. A row of buttons is present at the bottom of the browser interface.">
-<figcaption>Courier version 1.1.1 on Newton OS 2.1 searching on DuckDuckGo.</figcaption>
+    <img src="/assets/posts/pda-browsers/newton-courier.avif" alt="A monochrome interface displaying the textual results of a DuckDuckGo search for 'Declan Chidlow'. The search engine's filter dropdowns have been rendered as text and are displaying every item in them at the top of the screen. A row of buttons is present at the bottom of the browser interface.">
+    <figcaption>Courier version 1.1.1 on Newton OS 2.1 searching on DuckDuckGo.</figcaption>
 </figure>
 
 ## Palm OS
@@ -68,8 +68,8 @@ Around the turn of the millennium, Softview [brought their very rudimentary prox
 Developed by ILINX, Palmscape was a very popular browser released in 1997 for Palm OS devices. Palmscape supports HTML 3.2, including frames and tables, and supported displaying images via a proprietary external proxy. A companion program for Windows called Palmscape Cruiser could download pages and send them to Palm OS devices for offline perusal. Sales of Palmscape [ended in 2002](https://web.archive.org/web/20021212141709/http://www.ilinx.co.jp/en/whatsnew/02-05-15.html).
 
 <figure class="left pixelated">
-<img src="/assets/posts/pda-browsers/palm-xiino.avif" alt="A colourful interface displaying a browser homepage, which lists information about the browser. The logo is rendered as an image. Just under the homepage are browser navigation buttons. Most of the screen displays buttons and device inputs.">
-<figcaption>Xiino on Palm OS v5.2.1</figcaption>
+    <img src="/assets/posts/pda-browsers/palm-xiino.avif" alt="A colourful interface displaying a browser homepage, which lists information about the browser. The logo is rendered as an image. Just under the homepage are browser navigation buttons. Most of the screen displays buttons and device inputs.">
+    <figcaption>Xiino on Palm OS v5.2.1</figcaption>
 </figure>
 
 After Palmscape, ILINX moved focus to Xiino, a successor to Palmscape. It kept Palmscape's features, but introduced support for JavaScript, SSL, and a few more minor configuration options. Like with Palmscape, a companion program for Windows called Xiino Cruiser was made available.
@@ -105,8 +105,8 @@ Pocket Internet Explorer was first released in late 1996 for Windows CE 1.0. Des
 A minor update, version 1.1, was released, adding support for cookies, HTTPS, and SSL. Version 2, in late 1997, added offline browsing, image resizing, and improved HTML support to include frames and tables. Version 3 from mid-1998 added JScript support and more secure protocols. Version 4 was a major release, introducing support for CSS, ActiveX, and VBScript, as well as improved HTML and HTTPS support. A slightly modified version was released for Pocket PC 2002 with WAP support. Very little information exists about Pocket Internet Explorer 5.
 
 <figure>
-<img src="/assets/posts/pda-browsers/ipaq-pocket-internet-explorer.avif" alt="A grey PDA in a dock open to a Pocket MSN subscription page in Internet Explorer. The browser has an address bar at the top and a menu at the bottom. The operating system menu can be seen at the very top, and the entire interface is Luna themed. In the background is 2000s tech miscellany.">
-<figcaption>Pocket Internet Explorer 4 on a HP iPAQ running Windows Mobile 2003 Second Edition</figcaption>
+    <img src="/assets/posts/pda-browsers/ipaq-pocket-internet-explorer.avif" alt="A grey PDA in a dock open to a Pocket MSN subscription page in Internet Explorer. The browser has an address bar at the top and a menu at the bottom. The operating system menu can be seen at the very top, and the entire interface is Luna themed. In the background is 2000s tech miscellany.">
+    <figcaption>Pocket Internet Explorer 4 on a HP iPAQ running Windows Mobile 2003 Second Edition.</figcaption>
 </figure>
 
 It was later rebranded to [Internet Explorer Mobile](https://learn.microsoft.com/en-us/archive/blogs/windowsmobile/internet-explorer-mobile-6) with version 6. Besides the name change, version 6 integrated Adobe Flash Lite 3.1 (based on Flash 8), Jscript v5.7 from Internet Explorer 8, the ability to wrap text for improved mobile display, better cursor navigation, easy switching between mobile/desktop versions of pages via User Agent manipulation, and multiple zoom levels. It also overhauled the interface to be more touch-friendly and added gesture support. Later, Internet Explorer Mobile and its bespoke lightweight engine would go on to be used on the Windows Phone platform.

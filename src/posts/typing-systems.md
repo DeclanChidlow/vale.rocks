@@ -35,101 +35,42 @@ Workman also tries to fix Colemak's <kbd>D</kbd><kbd>H</kbd> problem but introdu
 As the keyboard on [my laptop](/posts/a-year-with-the-framework-laptop-13) is ANSI, I also have <kbd>Z</kbd> placed in the center of the bottom row to avoid conflict with the left <kbd>Shift</kbd>.
 
 <figure>
-<svg viewBox="0 0 41.4 11.6" role="img">
-    <desc>A keyboard layout. The top row has 'Q', 'W', 'F', 'P', 'B', 'J', 'L', 'U', 'Y', and ';'. The middle row has 'A', 'R', 'S', 'T', 'G', 'M', 'N', 'E', 'I', and 'O'. The bottom row has 'X', 'C', 'D', 'V', Z', 'K', 'H', ',', and '.'.</desc>
-	<path fill="light-dark(var(--white), var(--grey))"
-		d="M0 0h3.3v3.3H0zm4.1 0h3.3v3.3H4.1zm4.1 0h3.3v3.3H8.2zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H24v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zM29 0h3.2v3.3H29zm4 0h3.3v3.3H33zm4.2 0h3.3v3.3h-3.3zM.8 4.1h3.3v3.3H.8zm4.2 0h3.3v3.3H5zm4.1 0h3.3v3.3H9.1zm4.1 0h3.3v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H29v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H34zm4 0h3.3v3.3H38zM2.5 8.2h3.3v3.3H2.5zm4.1 0H10v3.3H6.6zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H15zm4 0h3.3v3.3H19zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.2 0H39v3.3h-3.3z" />
-	<g font-size="0.18rem" fill="light-dark(var(--black), var(--bright_white))">
-		<text x="10" y="59.9" transform="translate(-9.5 -57.3)">
-			<tspan x="10" y="59.9">Q</tspan>
-		</text>
-		<text x="13.8" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="13.8" y="60">W</tspan>
-		</text>
-		<text x="18.3" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="18.3" y="60">F</tspan>
-		</text>
-		<text x="22.5" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="22.5" y="60">P</tspan>
-		</text>
-		<text x="26.6" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="26.6" y="60">B</tspan>
-		</text>
-		<text x="31" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="31" y="60">J</tspan>
-		</text>
-		<text x="34.9" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="34.9" y="60">L</tspan>
-		</text>
-		<text x="39" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="39" y="60">U</tspan>
-		</text>
-		<text x="43.3" y="60" transform="translate(-9.5 -57.3)">
-			<tspan x="43.3" y="60">Y</tspan>
-		</text>
-		<text x="47.9" y="59.7" transform="translate(-9.5 -57.3)">
-			<tspan x="47.9" y="59.7">;</tspan>
-		</text>
-		<text x="11" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="11" y="64.1">A</tspan>
-		</text>
-		<text x="15" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="15" y="64.1">R</tspan>
-		</text>
-		<text x="19.3" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="19.3" y="64.1">S</tspan>
-		</text>
-		<text x="23.5" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="23.5" y="64.1">T</tspan>
-		</text>
-		<text x="27.4" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="27.4" y="64.1">G</tspan>
-		</text>
-		<text x="31.3" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="31.3" y="64.1">M</tspan>
-		</text>
-		<text x="35.6" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="35.6" y="64.1">N</tspan>
-		</text>
-		<text x="39.8" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="39.8" y="64.1">E</tspan>
-		</text>
-		<text x="44.6" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="44.6" y="64.1">I</tspan>
-		</text>
-		<text x="48" y="64.1" transform="translate(-9.5 -57.3)">
-			<tspan x="48" y="64.1">O</tspan>
-		</text>
-		<text x="12.7" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="12.7" y="68.3">X</tspan>
-		</text>
-		<text x="16.7" y="68.2" transform="translate(-9.5 -57.3)">
-			<tspan x="16.7" y="68.2">C</tspan>
-		</text>
-		<text x="20.7" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="20.7" y="68.3">D</tspan>
-		</text>
-		<text x="25.1" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="25.1" y="68.3">V</tspan>
-		</text>
-		<text x="29.2" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="29.2" y="68.3">Z</tspan>
-		</text>
-		<text x="33.2" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="33.2" y="68.3">K</tspan>
-		</text>
-		<text x="37.3" y="68.3" transform="translate(-9.5 -57.3)">
-			<tspan x="37.3" y="68.3">H</tspan>
-		</text>
-		<text x="42.2" y="68.2" transform="translate(-9.5 -57.3)">
-			<tspan x="42.2" y="68.2">,</tspan>
-		</text>
-		<text x="46.3" y="68.2" transform="translate(-9.5 -57.3)">
-			<tspan x="46.3" y="68.2">.</tspan>
-		</text>
-	</g>
-</svg>
-<figcaption>My Colemak-DH ANSI keyboard layout.</figcaption>
+    <svg role="img" viewBox="0 0 41.4 11.6" aria-labelledby="typing-systems-keyboard-title">
+        <title id="typing-systems-keyboard-title">A keyboard layout. The top row has 'Q', 'W', 'F', 'P', 'B', 'J', 'L', 'U', 'Y', and ';'. The middle row has 'A', 'R', 'S', 'T', 'G', 'M', 'N', 'E', 'I', and 'O'. The bottom row has 'X', 'C', 'D', 'V', Z', 'K', 'H', ',', and '.'.</title>
+        <path fill="light-dark(var(--white), var(--grey))" d="M0 0h3.3v3.3H0zm4.1 0h3.3v3.3H4.1zm4.1 0h3.3v3.3H8.2zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H24v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zM29 0h3.2v3.3H29zm4 0h3.3v3.3H33zm4.2 0h3.3v3.3h-3.3zM.8 4.1h3.3v3.3H.8zm4.2 0h3.3v3.3H5zm4.1 0h3.3v3.3H9.1zm4.1 0h3.3v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H29v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H34zm4 0h3.3v3.3H38zM2.5 8.2h3.3v3.3H2.5zm4.1 0H10v3.3H6.6zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H15zm4 0h3.3v3.3H19zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.2 0H39v3.3h-3.3z" />
+        <g font-size="0.18rem" fill="light-dark(var(--black), var(--bright_white))" transform="translate(-9.5 -57.3)">
+            <text x="10" y="59.9">Q</text>
+            <text x="13.8" y="60">W</text>
+            <text x="18.3" y="60">F</text>
+            <text x="22.5" y="60">P</text>
+            <text x="26.6" y="60">B</text>
+            <text x="31" y="60">J</text>
+            <text x="34.9" y="60">L</text>
+            <text x="39" y="60">U</text>
+            <text x="43.3" y="60">Y</text>
+            <text x="47.9" y="59.7">;</text>
+            <text x="11" y="64.1">A</text>
+            <text x="15" y="64.1">R</text>
+            <text x="19.3" y="64.1">S</text>
+            <text x="23.5" y="64.1">T</text>
+            <text x="27.4" y="64.1">G</text>
+            <text x="31.3" y="64.1">M</text>
+            <text x="35.6" y="64.1">N</text>
+            <text x="39.8" y="64.1">E</text>
+            <text x="44.6" y="64.1">I</text>
+            <text x="48" y="64.1">O</text>
+            <text x="12.7" y="68.3">X</text>
+            <text x="16.7" y="68.2">C</text>
+            <text x="20.7" y="68.3">D</text>
+            <text x="25.1" y="68.3">V</text>
+            <text x="29.2" y="68.3">Z</text>
+            <text x="33.2" y="68.3">K</text>
+            <text x="37.3" y="68.3">H</text>
+            <text x="42.2" y="68.2">,</text>
+            <text x="46.3" y="68.2">.</text>
+        </g>
+    </svg>
+    <figcaption>My Colemak-DH ANSI keyboard layout.</figcaption>
 </figure>
 
 ## The Switching Experience
@@ -145,130 +86,130 @@ Some people opt for using transitionary layouts, such as Tarmak, which allow the
 The first two months following my switch showed the most improvement, jumping me to scores in the high 40s by mid-January. I continued to improve my speed before eventually surpassing my QWERTY speed with a test of 66.8WPM on the 20th of April, 2023. I imagine that the swift succession at the beginning is in one part due to the law of diminishing returns and in another part due to my decrease in active improvement, as is seen in the graph below showing my tests.
 
 <figure>
-<svg viewBox="0 0 555.1 322.5" role="img">
-    <desc>A graph starting in December 2022 and ending in November 2022 showing Colemak-DH typing speed over time. Begins at 4.9 WPM and finishes at 83.2 WPM.</desc>
-	<g>
-        <g stroke="light-dark(var(--bright_grey), var(--white))">
-			<path d="M51 259.3h504" />
-			<path d="M51 195.3h504m-504-63h504m-504-64h504M51 4.3h504" />
-			<path d="M51 238.3h504m-504-21h504m-504-43h504m-504-21h504m-504-43h504m-504-21h504" />
-			<path d="M51 96.1h504" stroke="var(--red)" />
-			<path d="M51 47.3h504m-504-22h504" />
-		</g>
-	</g>
-	<g fill="var(--blue)">
-		<path
-			d="M554.6 47.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M540 81.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-9.3 1.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M530.7 70.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M530.7 66.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M530.7 64.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 17.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M530.7 72.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 21.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-36.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M530.7 69a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.4 39.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M529.3 73.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-115.5-.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-30.5 38.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 14.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M266.4 105a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M266.4 107.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M194.7 126a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M194.7 120.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M194.7 126a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-26.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 39.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M194.7 140.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-8-16.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-53.1 26.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-6.6-10.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-18.6 3.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.4 17.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M107 156a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M107 155.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.6-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M104.4 153.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-21.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 28.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-12.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M103 151.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M103 149.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M103 148a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.3 5.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M100.4 154a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 8.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M97.8 165.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M97.8 160.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-4 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-6.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-5.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M91.1 171.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M91.1 169.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-5.3 2.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-15.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M79.2 185a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M79.2 180.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-11.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 17.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M77.8 181.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 5.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M77.8 181a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 7.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-13.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M77.8 176.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M77.8 174.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-3.9 17.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.7 5.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 5.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M71.2 201.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M71.2 197.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-6.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M71.2 199a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M71.2 197.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M71.2 197.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-7.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 194.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 199.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 197a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 195.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 200.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M69.9 205.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M68.5 206.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M65.9 210.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M65.9 205.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-4 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.7 9.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M59.2 221.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M59.2 223.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 37.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M59.2 223.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path
-			d="M59.2 223.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.2 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 230.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 227.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 230.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 232a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 235.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 233.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M58 234.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 233a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 236.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 236.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 238.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 238.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 238.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 240a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 245a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 246.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-		<path d="M56.6 246.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
-	</g>
-	<g fill="light-dark(var(--black), var(--bright_white))" font-size="0.75rem">
-		<text x="-200" y="9.7" transform="rotate(-90)" font-weight="bold">Words Per Minute</text>
-		<text x="37.7" y="263">0</text>
-		<text x="31" y="199.3">25</text>
-		<text x="30.7" y="135.5">50</text>
-		<text x="31.3" y="71.8">75</text>
-		<text x="25.3" y="8">100</text>
-		<text x="287.7" y="322.3" font-weight="bold">Date</text>
-		<text x="-173.2" y="254.8" transform="rotate(-45)">1/12/22</text>
-		<text x="-143.1" y="285.5" transform="rotate(-45)">1/01/23</text>
-		<text x="-115.7" y="315.2" transform="rotate(-45)">1/02/23</text>
-		<text x="-89.3" y="341.4" transform="rotate(-45)">1/03/23</text>
-		<text x="-60.6" y="370.7" transform="rotate(-45)">1/04/23</text>
-		<text x="-35.6" y="395.3" transform="rotate(-45)">1/05/23</text>
-		<text x="-3.3" y="427.9" transform="rotate(-45)">1/06/23</text>
-		<text x="26" y="455.7" transform="rotate(-45)">1/07/23</text>
-		<text x="53.9" y="485.2" transform="rotate(-45)">1/08/23</text>
-		<text x="83.2" y="514.3" transform="rotate(-45)">1/09/23</text>
-		<text x="111.5" y="540.1" transform="rotate(-45)">1/10/23</text>
-		<text x="142.6" y="568.5" transform="rotate(-45)">1/11/23</text>
-	</g>
-</svg>
-<figcaption>My first year of progress after switching, based on data exported from Monkeytype. The red line indicates my prior QWERTY speed of 64WPM.</figcaption>
+    <svg role="img" viewBox="0 0 555.1 322.5" aria-labelledby="typing-systems-speed-graph-title">
+        <title id="typing-systems-speed-graph-title">A graph starting in December 2022 and ending in November 2022 showing Colemak-DH typing speed over time. Begins at 4.9 WPM and finishes at 83.2 WPM.</title>
+        <g>
+            <g stroke="light-dark(var(--bright_grey), var(--white))">
+                <path d="M51 259.3h504" />
+                <path d="M51 195.3h504m-504-63h504m-504-64h504M51 4.3h504" />
+                <path d="M51 238.3h504m-504-21h504m-504-43h504m-504-21h504m-504-43h504m-504-21h504" />
+                <path d="M51 96.1h504" stroke="var(--red)" />
+                <path d="M51 47.3h504m-504-22h504" />
+            </g>
+        </g>
+        <g fill="var(--blue)">
+            <path
+                d="M554.6 47.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M540 81.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-9.3 1.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M530.7 70.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M530.7 66.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M530.7 64.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 20a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 17.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M530.7 72.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 21.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-36.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M530.7 69a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.4 39.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M529.3 73.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-115.5-.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-30.5 38.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 14.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M266.4 105a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M266.4 107.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M194.7 126a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M194.7 120.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M194.7 126a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-26.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 39.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M194.7 140.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-8-16.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-53.1 26.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-6.6-10.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-18.6 3.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.4 17.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M107 156a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M107 155.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.6-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M104.4 153.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-21.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 28.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-12.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M103 151.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M103 149.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M103 148a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.3 5.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M100.4 154a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 8.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M97.8 165.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M97.8 160.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-4 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-6.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-5.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M91.1 171.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M91.1 169.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-5.3 2.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-15.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M79.2 185a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-10.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M79.2 180.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-11.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 17.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M77.8 181.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 5.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M77.8 181a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 7.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-13.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M77.8 176.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M77.8 174.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-3.9 17.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.7 5.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 5.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M71.2 201.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M71.2 197.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-6.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M71.2 199a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M71.2 197.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M71.2 197.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-7.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 194.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 199.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 197a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 195.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 200.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M69.9 205.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M68.5 206.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M65.9 210.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M65.9 205.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-4 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-2.7 9.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M59.2 221.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M59.2 223.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0-30.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 37.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M59.2 223.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m0 6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path
+                d="M59.2 223.4a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m-1.2 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 230.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 227.1a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 230.9a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 232a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 235.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 233.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M58 234.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 233a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 236.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 236.6a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 238.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 238.7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 238.3a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 240a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 245a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 246.2a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+            <path d="M56.6 246.8a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0" />
+        </g>
+        <g fill="light-dark(var(--black), var(--bright_white))" font-size="0.75rem">
+            <text x="-200" y="9.7" transform="rotate(-90)" font-weight="bold">Words Per Minute</text>
+            <text x="37.7" y="263">0</text>
+            <text x="31" y="199.3">25</text>
+            <text x="30.7" y="135.5">50</text>
+            <text x="31.3" y="71.8">75</text>
+            <text x="25.3" y="8">100</text>
+            <text x="287.7" y="322.3" font-weight="bold">Date</text>
+            <text x="-173.2" y="254.8" transform="rotate(-45)">1/12/22</text>
+            <text x="-143.1" y="285.5" transform="rotate(-45)">1/01/23</text>
+            <text x="-115.7" y="315.2" transform="rotate(-45)">1/02/23</text>
+            <text x="-89.3" y="341.4" transform="rotate(-45)">1/03/23</text>
+            <text x="-60.6" y="370.7" transform="rotate(-45)">1/04/23</text>
+            <text x="-35.6" y="395.3" transform="rotate(-45)">1/05/23</text>
+            <text x="-3.3" y="427.9" transform="rotate(-45)">1/06/23</text>
+            <text x="26" y="455.7" transform="rotate(-45)">1/07/23</text>
+            <text x="53.9" y="485.2" transform="rotate(-45)">1/08/23</text>
+            <text x="83.2" y="514.3" transform="rotate(-45)">1/09/23</text>
+            <text x="111.5" y="540.1" transform="rotate(-45)">1/10/23</text>
+            <text x="142.6" y="568.5" transform="rotate(-45)">1/11/23</text>
+        </g>
+    </svg>
+    <figcaption>My first year of progress after switching, based on data exported from Monkeytype. The red line indicates my prior QWERTY speed of 64WPM.</figcaption>
 </figure>
 
 One significant worry I had was that I'd lose all ability to use a QWERTY keyboard, especially as I was working tech support at the time, which regularly required me to input information on client devices.

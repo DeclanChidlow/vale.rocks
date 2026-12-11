@@ -52,8 +52,8 @@ Upon leaving, the wound bled for a bit and soaked through some of the bandages. 
 That night, and for several proceeding the implant, I made sure to sleep with it ever so subtly elevated and kept it on top of my doonah. Though it is beneficial to elevate limbs during the healing process, the main benefit of this was preventing me from rolling into some odd position and tearing off the dressings, injuring myself, or pushing out the magnet.
 
 <figure class="right censor">
-<img src="/assets/posts/my-experience-biohacking/day-2-20092024.avif" alt="A hand showing the needle insertion point surrounded by some dried blood. There is a bracket drawn on the hand with marker indicating the magnet's position with steri-strips stuck around it.">
-<figcaption>Implantation site on the morning of day two before replacing dressing.</figcaption>
+    <img src="/assets/posts/my-experience-biohacking/day-2-20092024.avif" alt="A hand showing the needle insertion point surrounded by some dried blood. There is a bracket drawn on the hand with marker indicating the magnet's position with steri-strips stuck around it.">
+    <figcaption>Implantation site on the morning of day two before replacing dressing.</figcaption>
 </figure>
 
 As it heals, there is a tendency for the body to try push out any foreign objects, zippering them towards the opening. While that behaviour is generally great, I _didn't_ want it to push out the foreign object in this case, so I secured the area with steri-strips to prevent movement.
@@ -65,8 +65,8 @@ On day two, I stuck a tiny needle to it, much to my amusement.
 On day four, I noticed the area noticeably had begun to swell. It also turned a bruised yellow-green colour, but in the days following, it proceeded to dissipate, and it was greatly reduced by day 6.
 
 <figure class="right">
-<img src="/assets/posts/my-experience-biohacking/day-7-25092024.avif" alt="A slightly yellow, slightly swollen hand showing a small, mostly healed mark with a bracket indicating the magnet's position.">
-<figcaption>Implantation site on day 7. Note the swelling.</figcaption>
+    <img src="/assets/posts/my-experience-biohacking/day-7-25092024.avif" alt="A slightly yellow, slightly swollen hand showing a small, mostly healed mark with a bracket indicating the magnet's position.">
+    <figcaption>Implantation site on day 7. Note the swelling.</figcaption>
 </figure>
 
 Come the 26th (day 8), the bruise had reduced to a subtle yellow tinge. The next day, it hurt a little bit for the first time since implantation. I can best describe it as a slight tightness, but it was nothing too bad.
@@ -86,7 +86,7 @@ The needle insertion point left a small scar that has significantly faded but wh
 I've already talked about picking up paperclips, but that is a great joy. You can get a good trail going that dangles from your hand and follows it around almost like a snake if you guide it along a table. I tend to keep paperclips in my pocket now because they're such a good showcase and so expendable, making it a no-stress scenario should one be lost. Of course, I can also clip them to things to allow lifting or manipulating them. For example, I can make it look like a banknote is dangling directly from my hand if I position things correctly to hide the paperclip. _Magic_.
 
 <figure>
-<img src="https://fedi.vale.rocks/media/4f4ae7ce325820a450e194461270a50f202876ffdde6658f184feb28ce6a35dc.avif" alt="A copy of Windows XP dangling from a chain of paper clips connected to my hand.">
+    <img src="https://fedi.vale.rocks/media/4f4ae7ce325820a450e194461270a50f202876ffdde6658f184feb28ce6a35dc.avif" alt="A copy of Windows XP dangling from a chain of paper clips connected to my hand.">
 </figure>
 
 As for sensing, the first time I truly felt something was when I passed my hand over my laptop charger. My laptop was almost dead and pulling a charge, and I _felt_ it. I can best describe the sensation as fluttering. Imagine the sensation of somebody blowing on your hand but feeling it slightly under your skin. It's certainly odd.

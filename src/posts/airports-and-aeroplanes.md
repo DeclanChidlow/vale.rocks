@@ -24,8 +24,8 @@ All is in flux. Everyone is coming and going -- rushing businesspeople, hurried 
 Even the stress of a tight layover with limited time seems a tad abstract. Disassociated perhaps. There's a stress, an understanding that _it will be bad_ if you don't rush to your next flight, but yet it seems barely like an event.
 
 <figure class="right">
-<img src="https://images.unsplash.com/photo-1659698836158-3beb2c96f3b3?q=80&auto=format" alt="A modern airport terminal interior, viewed through glass doors marked with red 'no entry' signs. Inside, a person stands next to a stroller while travellers move along a travellator. The space is brightly lit with linear ceiling lights, and a digital flight information display is visible on the left.">
-<figcaption>An airport interior. Credit: <a href="https://unsplash.com/@marksphoto">Alexander Markin</a> on <a href="https://unsplash.com/photos/a-person-sitting-in-a-chair-in-a-large-room-with-glass-walls-IPKyHZxPgLQ">Unsplash</a>.</figcaption>
+    <img src="https://images.unsplash.com/photo-1659698836158-3beb2c96f3b3?q=80&auto=format" alt="A modern airport terminal interior, viewed through glass doors marked with red 'no entry' signs. Inside, a person stands next to a stroller while travellers move along a travellator. The space is brightly lit with linear ceiling lights, and a digital flight information display is visible on the left.">
+    <figcaption>An airport interior. Credit: <a href="https://unsplash.com/@marksphoto">Alexander Markin</a> on <a href="https://unsplash.com/photos/a-person-sitting-in-a-chair-in-a-large-room-with-glass-walls-IPKyHZxPgLQ">Unsplash</a>.</figcaption>
 </figure>
 
 As you progress through the spiralling warren of concrete and tile, you get glimpses of planes through various windows and viewing decks. Little slices of your end goal, or at least a representation of it, as you traverse through the corridors and lobbies.

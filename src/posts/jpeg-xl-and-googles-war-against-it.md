@@ -56,10 +56,10 @@ Thanks to many browsers having already implemented AV1 for the purpose of video,
 Having been finalised in 2021, JPEG XL is a rather new format, and a good one at that. It's created by the same group as the original JPEG and based off of [Google's Pik proposal](https://github.com/google/pik) and [Cloudinary's FUIF](https://github.com/cloudinary/fuif).
 
 <figure class="right">
-<picture>
-	<source srcset="/assets/posts/jpeg-xl-and-googles-war-against-it/jxl-support.jxl" type="image/jxl">
-	<img src="/assets/posts/jpeg-xl-and-googles-war-against-it/no-jxl-support.avif" alt="Image stating 'Your browser supports JPEG XL' or 'Your browser doesn't support JPEG XL' depending on browser support.">
-</picture>
+    <picture>
+        <source srcset="/assets/posts/jpeg-xl-and-googles-war-against-it/jxl-support.jxl" type="image/jxl">
+        <img src="/assets/posts/jpeg-xl-and-googles-war-against-it/no-jxl-support.avif" alt="Image stating 'Your browser supports JPEG XL' or 'Your browser doesn't support JPEG XL' depending on browser support.">
+    </picture>
 </figure>
 
 Looking at [Wikipedia's Comparison of Graphics File Formats](https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats), it's evident that it trumps every other raster image format. Some of its many features include:
