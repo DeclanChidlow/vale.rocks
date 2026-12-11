@@ -40,8 +40,8 @@ The web components are open-source under the MIT License and are distributed on 
 Wanting to ensure their availability and to ensure convenience in using them, I developed first-class WordPress support by authoring [a **WordPress plugin**](https://tangled.org/vale.rocks/developer-embeds/). In the future I intend to port the plugin to other content management systems (CMS) for more universal access. The clean structure of the code makes this easily possible.
 
 <figure class="shorter">
-<img src="https://tangled.org/vale.rocks/developer-embeds/raw/main/WordPress/.wordpress-org/screenshot-1.png" alt="The WordPress post editor with three different embeds shown on a page. To the right is a sidebar for managing the Repository Card.">
-<figcaption>Cards embedded being previewed in the WordPress post editor.</figcaption>
+    <img src="https://tangled.org/vale.rocks/developer-embeds/raw/main/WordPress/.wordpress-org/screenshot-1.png" alt="The WordPress post editor with three different embeds shown on a page. To the right is a sidebar for managing the Repository Card.">
+    <figcaption>Cards embedded being previewed in the WordPress post editor.</figcaption>
 </figure>
 
 <style>
