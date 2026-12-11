@@ -58,8 +58,7 @@ You can't got wrong picking a feed reader and you can usually easily move to ano
 
 In your selected feed reader there will be a way to input the URL of a feed. Some sites even have auto-detection, so you can just paste in the normal link and the feed will be found. For others, you'll need to track down a direct link to the feed. They're often represented with a simple icon which was first introduced by Firefox:
 
-<svg viewBox="0 0 456 456" height="3lh" style="display: block; margin-inline: auto;">
-    <title>An orange square with a white wireless icon upon it.</title>
+<svg viewBox="0 0 456 456" height="3lh" style="display: block; margin-inline: auto;" role="img" aria-label="An orange square with a white wireless icon upon it.">
     <rect width="455.7" height="455.7" rx="70" ry="70" fill="#f78422"/>
     <g fill="#fff">
         <path d="M296 159C234 97 152 63 65 63v65a261 261 0 0 1 263 263h64c0-88-34-170-96-232"/>

@@ -25,10 +25,10 @@
 
 			<div class="micro-content">
 				<aside class="socials" data-pagefind-ignore>
-					${ micro.fedi_link ? `<a href="https://fedi.vale.rocks/notice/${ micro.fedi_link }" title="Fediverse">${ (icons.yaml).fediverse } View on the Fediverse</a>` : '' }
-					${ micro.bsky_link ? `<a href="https://bsky.app/profile/${ micro.bsky_link }" title="Bluesky">${ (icons.yaml).bluesky } View on Bluesky</a>` : '' }
-					${ micro.linkedin_link ? `<a href="https://www.linkedin.com/posts/${ micro.linkedin_link }" title="LinkedIn">${ (icons.yaml).linkedin } View on LinkedIn</a>` : '' }
-					${ micro.lesswrong_link ? `<a href="https://www.lesswrong.com/posts/${ micro.lesswrong_link }" title="LessWrong">${ (icons.yaml).lesswrong } View on LessWrong</a>` : '' }
+					${ micro.fedi_link ? `<a href="https://fedi.vale.rocks/notice/${ micro.fedi_link }" title="Fediverse"><span aria-hidden="true">${ (icons.yaml).fediverse }</span> View on the Fediverse</a>` : '' }
+					${ micro.bsky_link ? `<a href="https://bsky.app/profile/${ micro.bsky_link }" title="Bluesky"><span aria-hidden="true">${ (icons.yaml).bluesky }</span> View on Bluesky</a>` : '' }
+					${ micro.linkedin_link ? `<a href="https://www.linkedin.com/posts/${ micro.linkedin_link }" title="LinkedIn"><span aria-hidden="true">${ (icons.yaml).linkedin }</span> View on LinkedIn</a>` : '' }
+					${ micro.lesswrong_link ? `<a href="https://www.lesswrong.com/posts/${ micro.lesswrong_link }" title="LessWrong"><span aria-hidden="true">${ (icons.yaml).lesswrong }</span> View on LessWrong</a>` : '' }
 				</aside>
 
 				<div class="readable e-content">
