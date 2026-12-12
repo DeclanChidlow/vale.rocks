@@ -34,40 +34,40 @@ Workman also tries to fix Colemak's <kbd>D</kbd><kbd>H</kbd> problem but introdu
 
 As the keyboard on [my laptop](/posts/a-year-with-the-framework-laptop-13) is ANSI, I also have <kbd>Z</kbd> placed in the center of the bottom row to avoid conflict with the left <kbd>Shift</kbd>.
 
-<figure>
+<figure class="shorter">
     <svg role="img" viewBox="0 0 41.4 11.6" aria-labelledby="typing-systems-keyboard-title">
         <title id="typing-systems-keyboard-title">A keyboard layout. The top row has 'Q', 'W', 'F', 'P', 'B', 'J', 'L', 'U', 'Y', and ';'. The middle row has 'A', 'R', 'S', 'T', 'G', 'M', 'N', 'E', 'I', and 'O'. The bottom row has 'X', 'C', 'D', 'V', Z', 'K', 'H', ',', and '.'.</title>
         <path fill="light-dark(var(--white), var(--grey))" d="M0 0h3.3v3.3H0zm4.1 0h3.3v3.3H4.1zm4.1 0h3.3v3.3H8.2zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H24v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zM29 0h3.2v3.3H29zm4 0h3.3v3.3H33zm4.2 0h3.3v3.3h-3.3zM.8 4.1h3.3v3.3H.8zm4.2 0h3.3v3.3H5zm4.1 0h3.3v3.3H9.1zm4.1 0h3.3v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0H29v3.3h-3.3zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H34zm4 0h3.3v3.3H38zM2.5 8.2h3.3v3.3H2.5zm4.1 0H10v3.3H6.6zm4.2 0h3.3v3.3h-3.3zm4.2 0h3.2v3.3H15zm4 0h3.3v3.3H19zm4.2 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.1 0h3.3v3.3h-3.3zm4.2 0H39v3.3h-3.3z" />
-        <g font-size="0.18rem" fill="light-dark(var(--black), var(--bright_white))" transform="translate(-9.5 -57.3)">
-            <text x="10" y="59.9">Q</text>
-            <text x="13.8" y="60">W</text>
-            <text x="18.3" y="60">F</text>
-            <text x="22.5" y="60">P</text>
-            <text x="26.6" y="60">B</text>
-            <text x="31" y="60">J</text>
-            <text x="34.9" y="60">L</text>
-            <text x="39" y="60">U</text>
-            <text x="43.3" y="60">Y</text>
-            <text x="47.9" y="59.7">;</text>
-            <text x="11" y="64.1">A</text>
-            <text x="15" y="64.1">R</text>
-            <text x="19.3" y="64.1">S</text>
-            <text x="23.5" y="64.1">T</text>
-            <text x="27.4" y="64.1">G</text>
-            <text x="31.3" y="64.1">M</text>
-            <text x="35.6" y="64.1">N</text>
-            <text x="39.8" y="64.1">E</text>
-            <text x="44.6" y="64.1">I</text>
-            <text x="48" y="64.1">O</text>
-            <text x="12.7" y="68.3">X</text>
-            <text x="16.7" y="68.2">C</text>
-            <text x="20.7" y="68.3">D</text>
-            <text x="25.1" y="68.3">V</text>
-            <text x="29.2" y="68.3">Z</text>
-            <text x="33.2" y="68.3">K</text>
-            <text x="37.3" y="68.3">H</text>
-            <text x="42.2" y="68.2">,</text>
-            <text x="46.3" y="68.2">.</text>
+        <g font-size="0.10rem" fill="light-dark(var(--black), var(--bright_white))" transform="translate(-9.5 -57.3)">
+            <text x="10.55" y="59.45">Q</text>
+            <text x="14.48" y="59.49">W</text>
+            <text x="18.86" y="59.49">F</text>
+            <text x="23.06" y="59.49">P</text>
+            <text x="27.13" y="59.49">B</text>
+            <text x="31.34" y="59.49">J</text>
+            <text x="35.47" y="59.49">L</text>
+            <text x="39.53" y="59.49">U</text>
+            <text x="43.68" y="59.49">Y</text>
+            <text x="48.11" y="59.49">;</text>
+            <text x="11.42" y="63.59">A</text>
+            <text x="15.58" y="63.59">R</text>
+            <text x="19.67" y="63.59">S</text>
+            <text x="23.86" y="63.59">T</text>
+            <text x="27.97" y="63.59">G</text>
+            <text x="31.96" y="63.59">M</text>
+            <text x="36.21" y="63.59">N</text>
+            <text x="40.44" y="63.59">E</text>
+            <text x="44.86" y="63.59">I</text>
+            <text x="48.55" y="63.59">O</text>
+            <text x="13.16" y="67.69">X</text>
+            <text x="17.25" y="67.69">C</text>
+            <text x="21.37" y="67.69">D</text>
+            <text x="25.58" y="67.69">V</text>
+            <text x="29.65" y="67.69">Z</text>
+            <text x="33.82" y="67.69">K</text>
+            <text x="37.86" y="67.69">H</text>
+            <text x="42.34" y="67.69">,</text>
+            <text x="46.59" y="67.69">.</text>
         </g>
     </svg>
     <figcaption>My Colemak-DH ANSI keyboard layout.</figcaption>
