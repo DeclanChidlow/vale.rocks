@@ -1,0 +1,9 @@
+(section) => ({
+	index.html = section.wrap(section.page(Tree.first(section.paginated)))
+	...paginated-pages.ori(section.paginated, section.page, section.wrap)
+	...(section.template ? Tree.map(section.data, section.template) : {})
+	...(section.syndication ? {
+		feed.json = Origami.json(section.syndication(Tree.take(section.data, section.limit)))
+		feed.xml = Origami.rss(section.syndication(Tree.take(section.data, section.limit)))
+	} : {})
+})

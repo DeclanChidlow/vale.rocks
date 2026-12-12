@@ -22,7 +22,7 @@
 				`)}
 			</div>
 
-			${ pagination.ori(paginated_videos, "/videos") }
+			${ helpers/pagination.ori(paginated_videos, "/videos") }
 		</div>
 	`
 })

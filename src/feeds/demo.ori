@@ -1,0 +1,20 @@
+(demos) => json_feed.ori({
+	title: "Vale.Rocks Demos"
+	description: "Front-end experiments and code demos."
+	home: `${ variables.yaml/site_url }/demos`
+	feed: `${ variables.yaml/site_url }/demos/feed.json`
+
+	items: Tree.values(Tree.map(demos, (demo, fileName) => {
+		id: `${ variables.yaml/site_url }/demos/${ Origami.basename(fileName) }`
+		url: `${ variables.yaml/site_url }/demos/${ Origami.basename(fileName) }`
+		title: demo.title
+		image: demo.screenshot_urls.xlarge
+		content_html: `
+			${ demo.description }
+			<p><a href="${ variables.yaml/site_url }/demos/${ Origami.basename(fileName) }"><img src="${ demo.screenshot_urls.large }" alt=""></a></p>
+		`
+		...(demo.description ? { summary: demo.description } : {})
+		date_published: demo.pub_time
+		date_modified: demo.mod_time
+	}))
+})

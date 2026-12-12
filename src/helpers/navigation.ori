@@ -1,0 +1,5 @@
+(area) => Tree.filter(navigation.yaml, (item) =>
+	item[area] && (!item.condition || process.env[item.condition])
+)
+→ (_) => Tree.sort(_, (item) => item[area])
+→ (_) => Tree.map(_, (item) => `<li><a href="${ item.href }"${ item.rel ? ` rel="${ item.rel }"` : '' }${ item.class ? ` class="${ item.class }"` : '' }>${ item.title }</a></li>\n`)

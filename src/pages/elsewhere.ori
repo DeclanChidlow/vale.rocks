@@ -25,7 +25,7 @@
 				`)}
 			</ol>
 
-			${ pagination.ori(paginated_elsewhere, "/elsewhere") }
+			${ helpers/pagination.ori(paginated_elsewhere, "/elsewhere") }
 		</div>
 	`
 })

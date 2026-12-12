@@ -1,0 +1,10 @@
+({ title, description, home, feed, items }) => ({
+	version: "https://jsonfeed.org/version/1.1"
+	title
+	description
+	home_page_url: home
+	feed_url: feed
+	icon: `${ variables.yaml/site_url }/assets/favicon.svg`
+	favicon: `${ variables.yaml/site_url }/assets/favicon.svg`
+	items
+})

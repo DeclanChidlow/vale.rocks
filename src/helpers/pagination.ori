@@ -1,0 +1,21 @@
+(paginated, base, options = {}) => ({
+	(pageHref) = (page) => page === 1
+		? (options.pageOneHref ?? base)
+		: `${ base }/${ page }`
+	(previousHref) = paginated.previousPage
+		? pageHref(paginated.previousPage)
+		: options.previousFallbackHref
+	(previousLabel) = paginated.previousPage
+		? "Newer"
+		: (options.previousFallbackLabel ?? "Newer")
+	(nextHref) = paginated.nextPage
+		? pageHref(paginated.nextPage)
+		: undefined
+	result: `
+		<div class="pagination" data-pagefind-ignore>
+			${ previousHref ? `<a href="${ previousHref }" rel="prev"><span aria-hidden="true">←</span> ${ previousLabel }</a>` : "<span></span>" }
+			<p>Page ${ paginated.pageNumber } of ${ paginated.pageCount }</p>
+			${ nextHref ? `<a href="${ nextHref }" rel="next">Older <span aria-hidden="true">→</span></a>` : "<span></span>" }
+		</div>
+	`
+}).result

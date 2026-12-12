@@ -1,0 +1,39 @@
+[
+	...(post.ori → Tree.values)
+
+	...(photography.ori → Tree.values)
+
+	...(Origami.fetch(`${ variables.yaml/site_url }/external/elsewhere.json`) → (_) => Tree.map(_, {
+		value: (elsewhere) => {
+			...elsewhere
+			type: "elsewhere"
+		}
+	}) → Tree.values)
+
+	...(demo.ori → Tree.values)
+
+	...(sign-up_data.yaml → (_) => Tree.map(_, {
+		value: (signUp) => {
+			...signUp
+			type: "sign-up"
+		}
+	}) → Tree.values)
+
+	...(event_data.yaml → functions/expand-events.js → Tree.values)
+
+	...(video.ori → Tree.values)
+
+	...(pulse.ori → Tree.values)
+
+	...(micro.ori → Tree.values)
+
+	...(now.ori → (_) => Tree.map(_, {
+		value: (now) => {
+			...now
+			pub_time: now.date_raw
+			type: "now-update"
+		}
+	}) → Tree.values)
+]
+→ (_) => Tree.sort(_, (item) => item.pub_time)
+→ Tree.reverse

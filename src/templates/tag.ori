@@ -1,0 +1,24 @@
+(tagPage) => main.ori({
+	title: `Tag: ${ tagPage.name }`
+	description: `Articles, micro posts, videos, and other content on Vale.Rocks tagged with ${ tagPage.name }. Everything relating to ${ tagPage.info.description }`
+	og_description: `Content tagged with ${ tagPage.name }.`
+	image: `/assets/og/tags/${ tagPage.slug }.png`
+	stylesheet: "pages/firehose.css"
+	canonical: `/tags/${ tagPage.slug }`
+
+	_body: `
+		<h1 class="section" data-pagefind-ignore>Tags</h1>
+
+		<div data-pagefind-ignore>
+			<p class="readable">All ${ Tree.size(tagPage.items) } items on Vale.Rocks categorised with the tag '${ tagPage.name }'. Content relating to ${ tagPage.info.description }</p>
+
+			${ functions/sparkline.js(tagPage.items) }
+
+			<div>
+				${ Tree.map(tagPage.items, (item, key) => content_item.ori(item, key)) }
+			</div>
+		</div>
+
+		<script defer src="/assets/scripts/random-tag-item.js"></script>
+	`
+})

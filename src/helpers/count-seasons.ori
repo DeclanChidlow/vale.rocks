@@ -1,0 +1,4 @@
+(series) => Tree.reduce(
+	Tree.map(series, { value: (item) => item.seasons?.length || 0 }),
+	(node) => Tree.values(node).reduce((a, b) => a + b, 0)
+)

@@ -1,4 +1,4 @@
-(grouped_by_tag, tags) => main_template.ori({
+(tags_by_slug) => ({
 	title: "Tags"
 	description: "An overview of all categorisation tags used across Vale.Rocks."
 	og_description: "All site content categorised with tags."
@@ -11,7 +11,7 @@
 		<h1 class="section" data-pagefind-ignore>Tags</h1>
 
 		<div class="readable" data-pagefind-ignore>
-			<p>An overview of all ${ Tree.size(grouped_by_tag) } categorisation tags used across Vale.Rocks to categorise content. Tags are general categorisation methods and as such a tag is not applied to content if the content doesn't have a major focus on the tag's topic.</p>
+			<p>An overview of all ${ Tree.size(tags_by_slug) } categorisation tags used across Vale.Rocks to categorise content. Tags are general categorisation methods and as such a tag is not applied to content if the content doesn't have a major focus on the tag's topic.</p>
 
 			<form id="refine-tags">
 				<div class="sort">
@@ -27,10 +27,10 @@
 			</form>
 
 			<ul id="tags-list">
-				${ Tree.map(grouped_by_tag, (items, tag) => `
-					<li data-tag-name="#${ tag }" data-item-count="${ Tree.size(items) }" data-last-date="${ Tree.first(items).pub_time || '' }">
-						<a href="/tags/${ Origami.slug(tag) }">#${ tag }</a> (${ Tree.size(items)} items)
-						<br>${ functions/tag-info.js(tags, Origami.slug(tag)).short_description }
+				${ Tree.map(tags_by_slug, (tagPage) => `
+					<li data-tag-name="#${ tagPage.name }" data-item-count="${ Tree.size(tagPage.items) }" data-last-date="${ Tree.first(tagPage.items).pub_time || '' }">
+						<a href="/tags/${ tagPage.slug }">#${ tagPage.name }</a> (${ Tree.size(tagPage.items) } items)
+						<br>${ tagPage.info.short_description }
 					</li>
 				`) }
 			</ul>

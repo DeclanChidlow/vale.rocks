@@ -1,0 +1,14 @@
+(micros) => json_feed.ori({
+	title: "Vale.Rocks Micros"
+	description: "A collection of unhinged (yet not completely insane) ramblings."
+	home: `${ variables.yaml/site_url }/micros`
+	feed: `${ variables.yaml/site_url }/micros/feed.json`
+
+	items: Tree.values(Tree.map(micros, (micro, fileName) => {
+		id: `${ variables.yaml/site_url }/micros/${ Origami.basename(fileName) }`
+		url: `${ variables.yaml/site_url }/micros/${ Origami.basename(fileName) }`
+		title: micro.title
+		content_html: micro._body
+		date_published: micro.pub_time
+	}))
+})

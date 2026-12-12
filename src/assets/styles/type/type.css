@@ -27,7 +27,9 @@
 body {
 	font-family: "Work Sans", sans-serif;
 	font-variant-numeric: oldstyle-nums proportional-nums;
-	font-weight: 430;
+
+	--base-font-weight: 430;
+	font-weight: var(--base-font-weight);
 }
 
 h1,

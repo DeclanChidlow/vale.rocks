@@ -5,7 +5,7 @@
 		${ data.pubTime ? `<dateCreated>${ data.pubTime }</dateCreated>` : '' }
 		${ data.modTime ? `<dateModified>${ data.modTime }</dateModified>` : '' }
 		<ownerName>Declan Chidlow (Vale)</ownerName>
-		<ownerId>https://vale.rocks/contact</ownerId>
+		<ownerId>${ variables.yaml/site_url }/contact</ownerId>
 		<docs>https://opml.org/spec2.opml</docs>
 	</head>
 	<body>

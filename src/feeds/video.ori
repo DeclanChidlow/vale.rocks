@@ -1,0 +1,16 @@
+(videos) => json_feed.ori({
+	title: "Vale.Rocks Videos"
+	description: "Pictures in motion."
+	home: `${ variables.yaml/site_url }/videos`
+	feed: `${ variables.yaml/site_url }/videos/feed.json`
+
+	items: Tree.values(Tree.map(videos, (video, fileName) => {
+		id: `${ variables.yaml/site_url }/videos/${ Origami.basename(fileName) }`
+		url: `${ variables.yaml/site_url }/videos/${ Origami.basename(fileName) }`
+		title: video.title
+		image: `https://i.ytimg.com/vi/${ video/youtube_id }/${ video/format === 'short' ? `oar2.jpg` : `hq720.jpg` }`
+		content_html: video._body
+		summary: video.description
+		date_published: video.pub_time
+	}))
+})

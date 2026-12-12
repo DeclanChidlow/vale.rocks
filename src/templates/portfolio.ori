@@ -1,0 +1,41 @@
+(post) => main.ori({
+	title: post.title
+	description: post.description
+	og_description: post.og_description
+	article: true
+	stylesheet: "pages/portfolio-individual.css"
+	canonical: `/portfolio/${ post.file_name }`
+	template_image: "portfolio"
+	image: post.og_image
+
+	_body: `
+		<style>:root{--header_background: ${ post.accent_colour }}</style>
+
+		<span class="section" data-pagefind-filter="Content Type" data-pagefind-ignore aria-hidden="true">Portfolio</span>
+
+		<article class="article-wrapper h-entry">
+			<header data-pagefind-ignore>
+				<h1 style="view-transition-name: ${ Origami.slug(post.title) }-title;">${ post.title }</h1>
+				<p style="view-transition-name: ${ Origami.slug(post.title) }-description;">${ post.og_description}</p>
+
+				${ post.repository ? `<ul id="repo-details"></ul>` : '' }
+
+				${ partials/tags.ori(post.tags) }
+			</header>
+
+			<div class="readable e-content">
+				${ post._body }
+			</div>
+		</article>
+
+		<script defer src="/assets/scripts/footnotes.js"></script>
+		<script defer src="/assets/scripts/figures.js"></script>
+		${ post.repository ? `
+			<script src="/assets/scripts/repo-details.js"></script>
+			<script>
+				const repo = new RepoDetails('${ post.repository }');
+				repo.render();
+			</script>
+		` : '' }
+	`
+})

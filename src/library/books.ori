@@ -45,7 +45,7 @@
 					<li id="${ Origami.slug(`${book.title}-${book.release_year}`) }">
 						<h2>${ book.title } <span data-pagefind-ignore>(${ book.release_year })</span></h2>
 						<p class="authors">${ book.authors }</p>
-						${ book.rating ? `<p class="star-rating" data-rating="${ book.rating }" data-pagefind-ignore>${ functions/num-to-stars.js(book.rating) }</p>` : '' }
+						${ book.rating ? `<p class="star-rating" data-rating="${ book.rating }" data-pagefind-ignore>${ helpers/num-to-stars.ori(book.rating) }</p>` : '' }
 					${ book.notes ? `
 						<details>
 							<summary data-pagefind-ignore>Notes${ book.spoiler ? ' (Spoilers)' : '' }</summary>

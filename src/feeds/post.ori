@@ -1,0 +1,20 @@
+(posts) => json_feed.ori({
+	title: "Vale.Rocks Posts"
+	description: "Long form writings about assorted topics."
+	home: `${ variables.yaml/site_url }/posts`
+	feed: `${ variables.yaml/site_url }/posts/feed.json`
+
+	items: Tree.values(Tree.map(posts, (post, fileName) => {
+		id: `${ variables.yaml/site_url }/${ post.type === "pulse" ? "pulse" : "posts" }/${ Origami.basename(fileName) }`
+		url: `${ variables.yaml/site_url }/${ post.type === "pulse" ? "pulse" : "posts" }/${ Origami.basename(fileName) }`
+		title: post.title
+		content_html: `
+			${ post.type === "pulse" ? `<p><strong>This is my annual pulse post, which is data heavy and contains visualisations and interactive elements. The experience of viewing it in a feed reader might be compromised, so I advise viewing it directly on the web <a href="${ variables.yaml/site_url }/pulse/${ Origami.basename(fileName) }">at Vale.Rocks</a>.</strong></p>` : '' }
+			${ post.site_recommended ? `<p><strong>This post is best viewed directly on the web <a href="${ variables.yaml/site_url }/posts/${ Origami.basename(fileName) }">at Vale.Rocks</a>, as it contains features unlikely to work in a feed reader.</strong></p>` : '' }
+			${ post._body }
+		`
+		summary: post.description
+		date_published: post.pub_time
+		date_modified: post.mod_time
+	}))
+})

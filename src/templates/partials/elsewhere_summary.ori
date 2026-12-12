@@ -1,0 +1,10 @@
+(elsewhere) => `
+	${ elsewhere.contribution === 'writer' ? `<p>Wrote <a href="https://${ elsewhere.url }">${ elsewhere.title }</a>${ elsewhere.location ? ` over on ${ elsewhere.location }` : '' }.</p>` : '' }
+	${ elsewhere.contribution === 'contributor' ? `<p>Contributed to <a href="https://${ elsewhere.url }">${ elsewhere.title }</a>${ elsewhere.location ? ` on ${ elsewhere.location }` : '' }.</p>` : '' }
+	${ elsewhere.contribution === 'speaker' ? `<p>Gave the talk <a href="https://${ elsewhere.url }">${ elsewhere.title }</a>${ elsewhere.location ? ` at ${ elsewhere.location }` : '' }.</p>` : '' }
+	${ elsewhere.contribution === 'guest' ? `<p>Appeared in <a href="https://${ elsewhere.url }">${ elsewhere.title }</a>${ elsewhere.location ? ` on ${ elsewhere.location }` : '' }.</p>` : '' }
+	${ elsewhere.contribution === 'source' ? `<p>Provided source material for <a href="https://${ elsewhere.url }">${ elsewhere.title }</a>${ elsewhere.location ? ` on ${ elsewhere.location }` : '' }.</p>` : '' }
+	${ elsewhere.note ? `<p>${ elsewhere.note }</p>` : '' }
+
+	${ elsewhere.image ? `<img src="https://${ elsewhere.image }" alt="">` : '' }
+`

@@ -30,23 +30,35 @@
 		music: ./library/music.ori(library_data.albums)
 		games: ./library/games.ori(library_data.games)
 	}
-	(grouped_by_tag) = Tree.groupBy(firehose_data.ori, (item) => item.tags)
-	(elsewhere_data) = Tree.reverse(Tree.sort((https://vale.rocks/external/elsewhere.json), (item) => item.pub_time))
-	(current_now) = functions/current-now.js(now_data.ori)
+	(grouped_by_tag) = Tree.groupBy(data/firehose.ori, (item) => item.tags)
+	(tags_by_slug) = Tree.map(grouped_by_tag, {
+		key: (items, tag) => Origami.slug(tag)
+		value: (items, tag) => ({
+			name: tag
+			slug: Origami.slug(tag)
+			items
+			info: Tree.plain(Tree.traverseOrThrow(tag_data.yaml, Origami.slug(tag)))
+		})
+	})
+	(elsewhere_data) = Tree.reverse(Tree.sort(
+		Origami.fetch(`${ variables.yaml/site_url }/external/elsewhere.json`),
+		(item) => item.pub_time
+	))
+	(current_now) = helpers/current-now.ori(data/now.ori)
 
 	(paginated) = {
-		micros = Tree.paginate(micro_data.ori, 30)
-		photography = Tree.paginate(photography_data.ori, 50)
-		videos = Tree.paginate(video_data.ori, 30)
+		micros = Tree.paginate(data/micro.ori, 30)
+		photography = Tree.paginate(data/photography.ori, 50)
+		videos = Tree.paginate(data/video.ori, 30)
 		elsewhere = Tree.paginate(elsewhere_data, 50)
-		now = Tree.paginate(now_data.ori, 50)
-		firehose = Tree.paginate(firehose_data.ori, 30)
-		demos = process.env.CODEPEN_API_KEY ? Tree.paginate(demo_data.ori, 30) : undefined
+		now = Tree.paginate(data/now.ori, 50)
+		firehose = Tree.paginate(data/firehose.ori, 30)
+		demos = process.env.CODEPEN_API_KEY ? Tree.paginate(data/demo.ori, 30) : undefined
 	}
 
 	(section_pages) = {
-		posts = pages/posts.ori(post_data.ori)
-		portfolio = pages/portfolio.ori(portfolio_data.ori, testimonials_data.yaml)
+		posts = pages/posts.ori(data/post.ori)
+		portfolio = pages/portfolio.ori(data/portfolio.ori, testimonials_data.yaml)
 		micros = pages/micros.ori(Tree.first(paginated.micros))
 		photography = pages/photography.ori(Tree.first(paginated.photography))
 		videos = pages/videos.ori(Tree.first(paginated.videos))
@@ -57,19 +69,19 @@
 	}
 
 	(section_cards) = functions/og/sections.js({
-		posts: { page: section_pages.posts, count: Tree.size(post_data.ori) }
-		micros: { page: section_pages.micros, count: Tree.size(micro_data.ori) }
-		photography: { page: section_pages.photography, count: Tree.size(photography_data.ori) }
-		videos: { page: section_pages.videos, count: Tree.size(video_data.ori) }
-		firehose: { page: section_pages.firehose, count: Tree.size(firehose_data.ori) }
+		posts: { page: section_pages.posts, count: Tree.size(data/post.ori) }
+		micros: { page: section_pages.micros, count: Tree.size(data/micro.ori) }
+		photography: { page: section_pages.photography, count: Tree.size(data/photography.ori) }
+		videos: { page: section_pages.videos, count: Tree.size(data/video.ori) }
+		firehose: { page: section_pages.firehose, count: Tree.size(data/firehose.ori) }
 		now: { page: section_pages.now }
 		elsewhere: { page: section_pages.elsewhere, count: Tree.size(elsewhere_data) }
-		portfolio: { page: section_pages.portfolio, count: Tree.size(portfolio_data.ori) }
-		demos: { page: section_pages.demos, count: process.env.CODEPEN_API_KEY ? Tree.size(demo_data.ori) : undefined }
+		portfolio: { page: section_pages.portfolio, count: Tree.size(data/portfolio.ori) }
+		demos: { page: section_pages.demos, count: process.env.CODEPEN_API_KEY ? Tree.size(data/demo.ori) : undefined }
 	})
 	assets/ = Tree.deepMerge(./assets, {
 		photography/ = Tree.map(
-			Tree.filter(photography_data.ori, (photo) => photo.og_image_source),
+			Tree.filter(data/photography.ori, (photo) => photo.og_image_source),
 			{
 				key: (photo) => `${ photo.file_name }.webp`
 				value: (photo) => Origami.image.format(
@@ -83,17 +95,17 @@
 			}
 		)
 		og/ = {
-			posts/ = Tree.mapExtension(post_data.ori, ".html→.png", {
+			posts/ = Tree.mapExtension(data/post.ori, ".html→.png", {
 				value: (post) => functions/og/card.js(post)
 			})
-			portfolio/ = Tree.mapExtension(portfolio_data.ori, ".html→.webp", {
+			portfolio/ = Tree.mapExtension(data/portfolio.ori, ".html→.webp", {
 				value: (post) => functions/og/portfolio-card.js(post)
 			})
 			micros/ = {
-				...Tree.mapExtension(Tree.filter(micro_data.ori, (micro) => !micro.image && !micro.image_source), ".html→.png", {
+				...Tree.mapExtension(Tree.filter(data/micro.ori, (micro) => !micro.image && !micro.image_source), ".html→.png", {
 					value: (micro) => functions/og/micro-card.js(micro)
 				})
-				...Tree.map(Tree.filter(micro_data.ori, (micro) => micro.image_source), {
+				...Tree.map(Tree.filter(data/micro.ori, (micro) => micro.image_source), {
 					key: (micro, fileName) => `${ Origami.basename(fileName) }.webp`
 					value: (micro) => functions/og/convert-image.js(micro)
 				})
@@ -109,7 +121,7 @@
 				}
 			}))
 			sections/ = section_cards
-			pulse/ = Tree.mapExtension(pulse_data.ori, ".html→.png", {
+			pulse/ = Tree.mapExtension(data/pulse.ori, ".html→.png", {
 				value: (pulse) => functions/og/pulse-card.js(pulse)
 			})
 			tags/ = {
@@ -122,12 +134,12 @@
 					prefix: ""
 					shape: false
 				})
-				...Tree.map(grouped_by_tag, {
-					key: (items, tag) => `${ Origami.slug(tag) }.png`
-					value: (items, tag) => functions/og/tag-card.js({
-						name: tag
-						info: functions/tag-info.js(tag_data.yaml, Origami.slug(tag))
-						count: Tree.size(items)
+				...Tree.map(tags_by_slug, {
+					key: (tagPage) => `${ tagPage.slug }.png`
+					value: (tagPage) => functions/og/tag-card.js({
+						name: tagPage.name
+						info: tagPage.info
+						count: Tree.size(tagPage.items)
 					})
 				})
 			}
@@ -141,109 +153,117 @@
 	app.webmanifest
 
 	...Tree.mapExtension(pages, ".md→.html", {
-		value: (path) => main_template.ori(functions/parse-markdown.js(path))
+		value: (path) => templates/main.ori(functions/parse-markdown.js(path))
 	})
 
-	(combined_post_feed) = Tree.reverse(Tree.sort({ ...post_data.ori, ...pulse_data.ori }, (item) => item.pub_time)) 
+	(combined_post_feed) = Tree.merge(data/post.ori, data/pulse.ori)
+	→ (_) => Tree.sort(_, (item) => item.pub_time)
+	→ Tree.reverse
 	posts/ = {
-		index.html = main_template.ori(section_pages.posts)
-		...Tree.map(post_data.ori, post_template.ori)
-		feed.json = Origami.json(post_syndication.ori(Tree.take(combined_post_feed, 10)))
-		feed.xml = Origami.rss(post_syndication.ori(Tree.take(combined_post_feed, 10)))
+		index.html = templates/main.ori(section_pages.posts)
+		...Tree.map(data/post.ori, templates/post.ori)
+		feed.json = Origami.json(feeds/post.ori(Tree.take(combined_post_feed, 10)))
+		feed.xml = Origami.rss(feeds/post.ori(Tree.take(combined_post_feed, 10)))
 	}
 
 	portfolio/ = {
-		index.html = main_template.ori(section_pages.portfolio)
-		...Tree.map(portfolio_data.ori, portfolio_template.ori)
+		index.html = templates/main.ori(section_pages.portfolio)
+		...Tree.map(data/portfolio.ori, templates/portfolio.ori)
 	}
 
-	micros/ = {
-		index.html = main_template.ori(section_pages.micros)
-		...paginated-pages.ori(paginated.micros, pages/micros.ori, main_template.ori)
-		...Tree.map(micro_data.ori, micro_template.ori)
-		feed.json = Origami.json(micro_syndication.ori(Tree.take(micro_data.ori, 30)))
-		feed.xml = Origami.rss(micro_syndication.ori(Tree.take(micro_data.ori, 30)))
-	}
+	micros/ = helpers/section.ori({
+		data: data/micro.ori
+		paginated: paginated.micros
+		page: pages/micros.ori
+		wrap: templates/main.ori
+		template: templates/micro.ori
+		syndication: feeds/micro.ori
+		limit: 30
+	})
 
-	photography/ = {
-		index.html = main_template.ori(section_pages.photography)
-		...paginated-pages.ori(paginated.photography, pages/photography.ori, main_template.ori)
-		...Tree.map(photography_data.ori, photography_template.ori)
-		feed.json = Origami.json(photography_syndication.ori(Tree.take(photography_data.ori, 50)))
-		feed.xml = Origami.rss(photography_syndication.ori(Tree.take(photography_data.ori, 50)))
-	}
+	photography/ = helpers/section.ori({
+		data: data/photography.ori
+		paginated: paginated.photography
+		page: pages/photography.ori
+		wrap: templates/main.ori
+		template: templates/photography.ori
+		syndication: feeds/photography.ori
+		limit: 50
+	})
 
-	videos/ = {
-		index.html = main_template.ori(section_pages.videos)
-		...paginated-pages.ori(paginated.videos, pages/videos.ori, main_template.ori)
-		...Tree.map(video_data.ori, video_template.ori)
-		feed.json = Origami.json(video_syndication.ori(Tree.take(video_data.ori, 30)))
-		feed.xml = Origami.rss(video_syndication.ori(Tree.take(video_data.ori, 30)))
-	}
+	videos/ = helpers/section.ori({
+		data: data/video.ori
+		paginated: paginated.videos
+		page: pages/videos.ori
+		wrap: templates/main.ori
+		template: templates/video.ori
+		syndication: feeds/video.ori
+		limit: 30
+	})
 
 	...(process.env.CODEPEN_API_KEY ? {
-		demos/ = {
-			index.html = main_template.ori(section_pages.demos)
-			...paginated-pages.ori(paginated.demos, pages/demos.ori, main_template.ori)
-			...Tree.map(demo_data.ori, demo_template.ori)
-			feed.json = Origami.json(demo_syndication.ori(Tree.take(demo_data.ori, 30)))
-			feed.xml = Origami.rss(demo_syndication.ori(Tree.take(demo_data.ori, 30)))
-		}
+		demos/ = helpers/section.ori({
+			data: data/demo.ori
+			paginated: paginated.demos
+			page: pages/demos.ori
+			wrap: templates/main.ori
+			template: templates/demo.ori
+			syndication: feeds/demo.ori
+			limit: 30
+		})
 	} : {})
 
-	elsewhere/ = {
-		index.html = main_template.ori(section_pages.elsewhere)
-		...paginated-pages.ori(paginated.elsewhere, pages/elsewhere.ori, main_template.ori)
-		feed.json = Origami.json(elsewhere_syndication.ori(Tree.take(elsewhere_data, 100)))
-		feed.xml = Origami.rss(elsewhere_syndication.ori(Tree.take(elsewhere_data, 100)))
-	}
+	elsewhere/ = helpers/section.ori({
+		data: elsewhere_data
+		paginated: paginated.elsewhere
+		page: pages/elsewhere.ori
+		wrap: templates/main.ori
+		syndication: feeds/elsewhere.ori
+		limit: 100
+	})
 
 	now/ = {
-		index.html = main_template.ori(section_pages.now)
+		index.html = templates/main.ori(section_pages.now)
 		...Tree.mapExtension(paginated.now, "→.html", {
-			value: (page) => main_template.ori(pages/now.ori(page, current_now))
+			value: (page) => templates/main.ori(pages/now.ori(page, current_now))
 		})
 	}
 
 	links/ = Tree.from({
-		index.html: main_template.ori(links_meta.index)
-		blogs.html: main_template.ori(links_meta.blogs)
+		index.html: templates/main.ori(links_meta.index)
+		blogs.html: templates/main.ori(links_meta.blogs)
 		blogs.opml: links/opml.ori(links_data.blogs)
-		tools-and-resources.html: main_template.ori(links_meta.tools)
-		podcasts.html: main_template.ori(links_meta.podcasts)
+		tools-and-resources.html: templates/main.ori(links_meta.tools)
+		podcasts.html: templates/main.ori(links_meta.podcasts)
 		podcasts.opml: links/opml.ori(links_data.podcasts)
-		video-channels.html: main_template.ori(links_meta.video)
+		video-channels.html: templates/main.ori(links_meta.video)
 		video-channels.opml: links/opml.ori(links_data.video)
-		miscellaneous.html: main_template.ori(links_meta.miscellaneous)
+		miscellaneous.html: templates/main.ori(links_meta.miscellaneous)
 	})
 
-	library/ = Tree.from({
-		index.html: main_template.ori(library_meta.index)
-		books.html: main_template.ori(library_meta.books)
-		films.html: main_template.ori(library_meta.films)
-		series.html: main_template.ori(library_meta.series)
-		music.html: main_template.ori(library_meta.music)
-		games.html: main_template.ori(library_meta.games)
+	library/ = Tree.mapExtension(library_meta, "→.html", {
+		value: templates/main.ori
 	})
 
-	firehose/ = {
-		index.html = main_template.ori(section_pages.firehose)
-		...paginated-pages.ori(paginated.firehose, pages/firehose.ori, main_template.ori)
-	}
+	firehose/ = helpers/section.ori({
+		paginated: paginated.firehose
+		page: pages/firehose.ori
+		wrap: templates/main.ori
+	})
 
 	tags/ = {
-		index.html = pages/tags.ori(grouped_by_tag, tag_data.yaml)
-		...Tree.map(grouped_by_tag, {
-			key: (items, tag) => `${ Origami.slug(tag) }.html`
-			value: (items, tag) => tag_template.ori(items, tag, Origami.slug(tag), functions/tag-info.js(tag_data.yaml, Origami.slug(tag)))
+		index.html = templates/main.ori(pages/tags.ori(tags_by_slug))
+		...Tree.map(tags_by_slug, {
+			key: (tagPage) => `${ tagPage.slug }.html`
+			value: (tagPage) => templates/tag.ori(tagPage)
 		})
 	}
 
-	pulse/ = Tree.map(pulse_data.ori, pulse_template.ori)
+	pulse/ = Tree.map(data/pulse.ori, templates/pulse.ori)
 }
 
 → (site) => {
-    ...site
-    pagefind/ = package:@weborigami/pagefind(site)
-    sitemap.xml = sitemap-improver.js(Origami.sitemap(site, { base: "https://vale.rocks" }))
+	...site
+	pagefind/ = package:@weborigami/pagefind(site)
+	sitemap.xml = sitemap-improver.js(Origami.sitemap(site, { base: variables.yaml/site_url }), variables.yaml/site_url)
 }

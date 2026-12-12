@@ -1,0 +1,17 @@
+functions/validate-schema.js(post-schema.yaml/)(posts)
+→ (_) => Tree.map(_, (post, fileName) => {
+	...post
+	type: "post"
+	file_name: Origami.basename(Origami.basename(fileName))
+	words: functions/word-count.js(post._body)
+})
+→ (_) => Tree.sort(_, (post) => post.pub_time)
+→ (_) => Tree.map(_, {
+	key: (post, fileName) => Origami.extension.replace(
+		Origami.extension.replace(fileName, ".ori.md", ".html"),
+		".md",
+		".html"
+	)
+	value: (post) => functions/parse-markdown.js(post)
+})
+→ Tree.reverse

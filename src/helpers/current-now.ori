@@ -1,0 +1,10 @@
+(nows) => Tree.merge(...Tree.values(Tree.reverse(nows)))
+→ (_) => ({
+	meta: Tree.filter(_, (value, key) => ["pub_time", "date_raw", "overall"].includes(key))
+	activities: Tree.filter(_, (value, key) =>
+		!key.startsWith("diff_")
+		&& !["pub_time", "date_raw", "overall"].includes(key)
+		&& value != null
+		&& `${ value }`.trim() !== ""
+	)
+})

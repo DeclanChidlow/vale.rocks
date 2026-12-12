@@ -1,0 +1,3 @@
+(tags) => tags ? `<ul class="tags" aria-label="Tags" data-pagefind-ignore>
+	${ Tree.map(tags, (tag) => `<li data-pagefind-filter="tags" class="p-category"><a href="/tags/${ Origami.slug(tag) }">#${ tag }</a></li>`) }
+</ul>` : ""

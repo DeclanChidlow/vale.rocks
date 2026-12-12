@@ -12,7 +12,7 @@
 		<div>
 			<div class="readable">
 				<h1 data-pagefind-ignore>Series</h1>
-				<p>${ series.length } series totalling ${ functions/count-seasons.js(series) } seasons I’ve watched, with thoughts and notes where relevant.</p>
+				<p>${ series.length } series totalling ${ helpers/count-seasons.ori(series) } seasons I’ve watched, with thoughts and notes where relevant.</p>
 				<p>Proper tracking began in 2025, so much watch logging prior to then is omitted. Some pre-2025 details have been recovered but may be noted with generalised specifics. It is very possible that I have watched listed content more times than is represented here.</p>
 				<p>Due to the nature of television viewing, and particularly self-contained episodes, there are many series that I’ve only caught in passing, some of which I’ve noted.</p>
 				<p id="currently-watching">At this very moment I'm watching </p>
@@ -46,7 +46,7 @@
 				${ Tree.map(series, (series) => `
 				<li id="${ Origami.slug(`${series.title}-${series.release_year}`) }">
 					<h2>${ series.title } <span data-pagefind-ignore>(${ series.release_year })</span></h2>
-					${ series.rating ? `<p class="star-rating" data-rating="${ series.rating }" data-pagefind-ignore>${ functions/num-to-stars.js(series.rating) }</p>` : '' }
+					${ series.rating ? `<p class="star-rating" data-rating="${ series.rating }" data-pagefind-ignore>${ helpers/num-to-stars.ori(series.rating) }</p>` : '' }
 					${ series.sporadically_watched ? `<small>Sporadically viewed.</small>` : '' }
 					${ series.notes ? `
 						<details>

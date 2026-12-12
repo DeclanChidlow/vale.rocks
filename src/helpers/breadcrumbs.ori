@@ -1,0 +1,8 @@
+(pathString) => pathString.replace(/^\//, "").split("/")
+→ (segments) => segments.length <= 1
+	? ""
+	: `<nav class="breadcrumbs" aria-label="Breadcrumb">
+			<ol>
+				${ Tree.map(segments, (segment, index) => `<li><a href="/${ segments.slice(0, Number(index) + 1).join("/") }"${ Number(index) === segments.length - 1 ? ` aria-current="page"` : "" }>${ segment }</a></li>`) }
+			</ol>
+		</nav>`

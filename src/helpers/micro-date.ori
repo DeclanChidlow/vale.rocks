@@ -1,0 +1,1 @@
+(dateString) => `${ dateString.slice(0, 4) }-${ dateString.slice(4, 6) }-${ dateString.slice(6, 8) }T${ dateString.slice(9, 11) }:${ dateString.slice(11, 13) }Z`

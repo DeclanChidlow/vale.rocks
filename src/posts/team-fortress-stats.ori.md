@@ -9,8 +9,8 @@
 	tags: ["gaming"]
     standardsite_rkey: "3mvd3mrs7q62h"
 	(tf2): assets/posts/team-fortress-stats/tf2-stats.json/playerstats/stats
-	(maps): Origami.yamlParse(assets/posts/team-fortress-stats/maps.yaml)
-	(weapons): Origami.yamlParse(assets/posts/team-fortress-stats/weapons.yaml)
+	(maps): assets/posts/team-fortress-stats/maps.yaml
+	(weapons): assets/posts/team-fortress-stats/weapons.yaml
 	_body: _template()
 }
 ---

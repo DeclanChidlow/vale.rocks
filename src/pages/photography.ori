@@ -21,7 +21,7 @@
 				`)}
 			</div>
 
-			${ pagination.ori(paginated_photography, "/photography") }
+			${ helpers/pagination.ori(paginated_photography, "/photography") }
 		</div>
 	`
 })

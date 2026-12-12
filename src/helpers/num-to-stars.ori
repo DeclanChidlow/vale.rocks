@@ -1,0 +1,6 @@
+(rating) => ({
+	(fullStars) = Math.floor(rating)
+	(hasHalfStar) = rating % 1 >= 0.5
+	(emptyStars) = 5 - fullStars - (hasHalfStar ? 1 : 0)
+	result: "■".repeat(fullStars) + (hasHalfStar ? "◧" : "") + "□".repeat(emptyStars)
+}).result

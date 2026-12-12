@@ -1,0 +1,14 @@
+(elsewhere) => json_feed.ori({
+	title: "Vale.Rocks Elsewhere"
+	description: "Writings, contributions, and appearances external to Vale.Rocks."
+	home: variables.yaml/site_url
+	feed: `${ variables.yaml/site_url }/elsewhere/feed.json`
+
+	items: Tree.values(Tree.map(elsewhere, (elsewhere, fileName) => {
+		id: `https://${ elsewhere.url }`
+		external_url: `https://${ elsewhere.url }`
+		title: elsewhere.title
+		content_html: templates/partials/elsewhere_summary.ori(elsewhere)
+		date_published: elsewhere.pub_time
+	}))
+})

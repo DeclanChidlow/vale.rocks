@@ -1,0 +1,9 @@
+(item, syndication = false) => ({
+	(attributes) = syndication ? ` rel="syndication" class="u-syndication"` : ""
+	result: `
+		${ item.fedi_link ? `<a href="https://fedi.vale.rocks/notice/${ item.fedi_link }" title="Fediverse"${ attributes }>${ (icons.yaml).fediverse }</a>` : '' }
+		${ item.bsky_link ? `<a href="https://bsky.app/profile/${ item.bsky_link }" title="Bluesky"${ attributes }>${ (icons.yaml).bluesky }</a>` : '' }
+		${ item.linkedin_link ? `<a href="https://www.linkedin.com/posts/${ item.linkedin_link }" title="LinkedIn"${ attributes }>${ (icons.yaml).linkedin }</a>` : '' }
+		${ item.lesswrong_link ? `<a href="https://www.lesswrong.com/posts/${ item.lesswrong_link }" title="LessWrong"${ attributes }>${ (icons.yaml).lesswrong }</a>` : '' }
+	`
+}).result
