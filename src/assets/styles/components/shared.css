@@ -1,0 +1,59 @@
+.pagination {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	align-items: center;
+	text-align: center;
+	max-inline-size: 65ch;
+	margin-block-start: 2rem;
+
+	a {
+		padding: 2rem;
+	}
+
+	@media (min-width: 26rem) {
+		p {
+			padding-block: 2rem;
+		}
+	}
+
+	@media (max-width: 26rem) {
+		grid-template-columns: none;
+	}
+}
+
+.tags {
+	display: flex;
+	gap: 0.5rem;
+	flex-wrap: wrap;
+	margin: 0;
+	margin-block-start: 1rem;
+	font-size: 0.8rem;
+
+	li {
+		list-style: none;
+		background: light-dark(var(--white), var(--grey));
+		padding-inline: 0.5rem;
+		margin: 0;
+		text-transform: none;
+		font-weight: normal;
+	}
+
+	a {
+		text-decoration: none;
+		outline-offset: 0.75rem;
+	}
+}
+
+.socials {
+	display: flex;
+	gap: 1rem;
+
+	a::after {
+		display: none;
+	}
+
+	svg {
+		inline-size: 1.25rem;
+		min-inline-size: 1.25rem;
+	}
+}

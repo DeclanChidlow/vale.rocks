@@ -55,26 +55,3 @@
 		}
 	}
 }
-
-.pagination {
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	align-items: center;
-	text-align: center;
-	max-width: 75ch;
-	margin-block-start: 2rem;
-
-	a {
-		padding: 2rem;
-	}
-
-	@media (min-width: 26rem) {
-		p {
-			padding-block: 2rem;
-		}
-	}
-
-	@media (max-width: 26rem) {
-		grid-template-columns: none;
-	}
-}

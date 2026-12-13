@@ -1,6 +1,7 @@
 html {
 	scroll-padding-block-start: 5rem;
 	scrollbar-color: var(--bright_grey) transparent;
+	scrollbar-gutter: stable;
 }
 
 :root {
@@ -49,7 +50,6 @@ body {
 	margin-inline: var(--wide-margin);
 	color: light-dark(var(--black), var(--bright_white));
 	background: light-dark(var(--bright_white), var(--black));
-	transition: 0.25s;
 }
 
 main {

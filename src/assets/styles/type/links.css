@@ -1,7 +1,7 @@
 :where(a:not([class])),
 .footnote-button {
 	color: inherit;
-	text-decoration: underline 0.08rem light-dark(var(--cyan), var(--blue));
+	text-decoration: underline 0.08rem light-dark(var(--blue), var(--cyan));
 	text-decoration-skip-ink: none;
 	text-decoration-skip-spaces: none;
 	text-underline-offset: 0.25rem;
@@ -26,7 +26,7 @@
 		font-size: 0.7rem;
 	}
 
-	&[href]:not([href*="vale.rocks"], [href^="/"], [href^="#"])::after {
+	&[href]:not([href^="/"], [href^="#"], [href^="https://vale.rocks/"], [href="https://vale.rocks"])::after {
 		content: "\00A0↗" / " (External)";
 		font-size: 0.8rem;
 	}

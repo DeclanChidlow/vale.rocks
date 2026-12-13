@@ -14,8 +14,11 @@ class HeadingLinks {
 
 	createCopyButton(headingText) {
 		const button = document.createElement("button");
-		button.title = `Copy link to section '${headingText}'.`;
-		button.textContent = "§";
+		button.setAttribute("aria-label", `Copy link to section '${headingText}'`);
+		const icon = document.createElement("span");
+		icon.setAttribute("aria-hidden", "true");
+		icon.textContent = "§";
+		button.appendChild(icon);
 		return button;
 	}
 
@@ -30,23 +33,26 @@ class HeadingLinks {
 		const url = new URL(window.location.href);
 		url.hash = headingId;
 		const linkUrl = url.toString();
+		const icon = button.querySelector("span");
+		clearTimeout(button.copyTimer);
+		button.classList.remove("copied", "error");
 
 		try {
 			await navigator.clipboard.writeText(linkUrl);
-			const originalText = button.textContent;
-			button.textContent = "✓";
+			icon.textContent = "✓";
 			button.classList.add("copied");
-			setTimeout(() => {
-				button.textContent = originalText;
+			document.ariaNotify?.("Link copied");
+			button.copyTimer = setTimeout(() => {
+				icon.textContent = "§";
 				button.classList.remove("copied");
 			}, 2000);
 		} catch (err) {
 			console.error("Failed to copy link:", err);
-			const originalText = button.textContent;
-			button.textContent = "!";
+			icon.textContent = "!";
 			button.classList.add("error");
-			setTimeout(() => {
-				button.textContent = originalText;
+			document.ariaNotify?.("Copy failed");
+			button.copyTimer = setTimeout(() => {
+				icon.textContent = "§";
 				button.classList.remove("error");
 			}, 2000);
 		}
@@ -57,6 +63,8 @@ class HeadingLinks {
 		const headingText = heading.textContent;
 		heading.innerHTML = "";
 		const anchor = this.createAnchorLink(heading.id, headingText);
+		anchor.id = `${heading.id}-label`;
+		heading.setAttribute("aria-labelledby", anchor.id);
 		const copyButton = this.createCopyButton(headingText);
 		heading.appendChild(anchor);
 		heading.appendChild(copyButton);

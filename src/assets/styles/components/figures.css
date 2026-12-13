@@ -32,7 +32,7 @@ figure {
 	}
 
 	&:not(.left, .right),
-	&:not(:has table) {
+	&:not(:has(table)) {
 		margin-block: 3rem;
 		padding-inline: 3rem;
 	}
@@ -90,7 +90,7 @@ figure {
 			backdrop-filter: blur(0.75rem);
 			padding: 0.15rem;
 			opacity: 0;
-			transition: 0.1s;
+			transition: opacity 0.1s;
 		}
 	}
 
@@ -137,7 +137,7 @@ figcaption {
 .censor img {
 	filter: blur(0.5rem) grayscale(50%);
 	cursor: pointer;
-	transition: 0.3s;
+	transition: filter 0.3s;
 }
 
 .censor:hover img,

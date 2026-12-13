@@ -56,9 +56,11 @@ main > div {
 		font-variant-numeric: lining-nums;
 		font-variant-caps: titling-caps;
 
-		animation: fade-in-up;
-		animation-timeline: view();
-		animation-fill-mode: both;
+		@media (prefers-reduced-motion: no-preference) {
+			animation: fade-in-up;
+			animation-timeline: view();
+			animation-fill-mode: both;
+		}
 
 		&:focus,
 		&:hover {

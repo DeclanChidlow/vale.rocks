@@ -10,9 +10,4 @@ main > .readable > ul li a {
 	line-height: 2;
 	text-decoration: none;
 	background: light-dark(var(--white), var(--grey));
-
-	&:hover,
-	&:focus-visible {
-		background: var(--blue);
-	}
 }

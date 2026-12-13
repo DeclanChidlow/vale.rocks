@@ -11,9 +11,12 @@
 		position: relative;
 		margin-block: auto;
 		scale: 0.98;
-		transition: scale 0.25s;
-		animation: fade-in-up;
-		animation-timeline: view();
+
+		@media (prefers-reduced-motion: no-preference) {
+			transition: scale 0.25s;
+			animation: fade-in-up;
+			animation-timeline: view();
+		}
 
 		img {
 			margin-inline: auto;
@@ -53,27 +56,5 @@
 			transform: translateY(0);
 			opacity: 1;
 		}
-	}
-}
-
-.pagination {
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	align-items: center;
-	text-align: center;
-	margin-block-start: 2rem;
-
-	a {
-		padding: 2rem;
-	}
-
-	@media (min-width: 26rem) {
-		p {
-			padding-block: 2rem;
-		}
-	}
-
-	@media (max-width: 26rem) {
-		grid-template-columns: none;
 	}
 }

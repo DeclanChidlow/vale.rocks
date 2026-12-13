@@ -42,20 +42,10 @@ main > div {
 			display: block;
 		}
 
-		> span:first-of-type {
-			animation: 1s hero-fade;
-		}
-
-		> span:nth-of-type(2) {
-			animation: 1.2s hero-fade;
-		}
-
-		> span:nth-of-type(3) {
-			animation: 1.4s hero-fade;
-		}
-
-		> span:nth-of-type(4) {
-			animation: 1.6s hero-fade;
+		@media (prefers-reduced-motion: no-preference) {
+			> span {
+				animation: calc(1s + (sibling-index() - 1) * 0.2s) hero-fade;
+			}
 		}
 
 		.developer {
@@ -112,7 +102,10 @@ section:not(.hero) {
 
 section.description {
 	margin-block-start: 2rem;
-	animation: 1.3s hero-fade;
+
+	@media (prefers-reduced-motion: no-preference) {
+		animation: 1.3s hero-fade;
+	}
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -265,7 +258,7 @@ section#featured-on {
 		list-style: none;
 
 		&:has(a) {
-			transition: 0.1s scale ease-in-out;
+			transition: scale 0.1s ease-in-out;
 
 			&:hover,
 			&:focus-within {
@@ -351,6 +344,7 @@ section#testimonials {
 				block-size: 3rem;
 				min-inline-size: 3rem;
 				margin-block: auto;
+				margin-inline: 0;
 				object-fit: cover;
 			}
 
@@ -508,9 +502,11 @@ section.contact {
 			conic-gradient(#000 0 0) content-box;
 		perspective: 60rem;
 
-		animation: perspective-warp;
-		animation-timeline: view();
-		animation-fill-mode: both;
+		@media (prefers-reduced-motion: no-preference) {
+			animation: perspective-warp;
+			animation-timeline: view();
+			animation-fill-mode: both;
+		}
 	}
 
 	&:has(a:hover) {

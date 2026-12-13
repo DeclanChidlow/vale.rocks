@@ -14,8 +14,8 @@
 		font-variant-numeric: lining-nums;
 		font-variant-caps: titling-caps;
 
-		&:focus,
-		&:hover {
+		&:hover,
+		&:focus-visible {
 			color: var(--blue);
 			border-color: var(--blue);
 		}
@@ -66,27 +66,5 @@
 				display: none;
 			}
 		}
-	}
-}
-
-.pagination {
-	display: grid;
-	grid-template-columns: repeat(3, 1fr);
-	align-items: center;
-	text-align: center;
-	margin-block-start: 2rem;
-
-	a {
-		padding: 2rem;
-	}
-
-	@media (min-width: 26rem) {
-		p {
-			padding-block: 2rem;
-		}
-	}
-
-	@media (max-width: 26rem) {
-		grid-template-columns: none;
 	}
 }

@@ -55,20 +55,37 @@ textarea {
 }
 
 input[type="checkbox"] {
+	--icon-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 10 L90 90 M90 10 L10 90' stroke='black' stroke-width='12' /%3E%3C/svg%3E");
+
 	appearance: none;
-	display: inline-block;
+	display: inline-grid;
+	place-content: center;
 	inline-size: 1rem;
 	block-size: 1rem;
+	padding: 0;
 	vertical-align: -0.25rem;
 	margin-inline-end: 1ch;
 
-	&:checked {
-		background: var(--blue) center / 200% no-repeat;
-		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M25 25 L75 75 M75 25 L25 75' stroke='oklch(94.75% 0.04 73)' stroke-width='5' /%3E%3C/svg%3E");
+	&::before {
+		content: "";
+		inline-size: 0.9rem;
+		block-size: 0.9rem;
+		background-color: currentColor;
+		mask: var(--icon-check) center / contain no-repeat;
+		scale: 0;
+	}
 
-		@media (prefers-color-scheme: dark) {
-			background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M25 25 L75 75 M75 25 L25 75' stroke='oklch(18% 0.003 17.5)' stroke-width='5' /%3E%3C/svg%3E");
+	&:checked {
+		background: var(--blue);
+		color: light-dark(var(--bright_white), var(--black));
+
+		&::before {
+			scale: 1;
 		}
+	}
+
+	@media (forced-colors: active) {
+		border: 1px solid ButtonText;
 	}
 }
 
@@ -128,7 +145,7 @@ ul:has(input) {
 
 ::placeholder {
 	opacity: 1;
-	color: light-dark(var(--bright_grey), var(--white));
+	color: light-dark(var(--grey), var(--white));
 }
 
 :focus-visible {

@@ -129,6 +129,14 @@
 				}
 			}
 
+			@media (prefers-reduced-motion: reduce) {
+				transition: opacity 0.25s;
+
+				@starting-style {
+					transform: none;
+				}
+			}
+
 			&::backdrop {
 				background: oklch(from light-dark(var(--bright_white), var(--black)) l c h / 0.4);
 			}
@@ -181,6 +189,10 @@
 		transform: translateY(calc(-100% - 2rem));
 		transition: transform 0.1s;
 		z-index: calc(infinity);
+
+		@media (prefers-reduced-motion: reduce) {
+			transition: none;
+		}
 
 		&:focus-within {
 			transform: translateY(0%);

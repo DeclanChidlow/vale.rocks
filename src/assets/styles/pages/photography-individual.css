@@ -54,9 +54,3 @@ figure {
 		}
 	}
 }
-
-@media (max-width: 45rem) {
-	span.section {
-		display: none;
-	}
-}

@@ -1,9 +1,3 @@
-@media (max-width: 45rem) {
-	.section {
-		display: none;
-	}
-}
-
 .article-wrapper {
 	inline-size: 100%;
 	margin-inline-start: 3.5rem;
@@ -61,33 +55,6 @@
 			inline-size: clamp(calc(100% + 2.5rem), calc(100% + 2.5rem + (100cqi - 45rem) * 0.28), calc(100% + 10.5rem));
 			margin-inline-start: -1rem;
 		}
-	}
-}
-
-.tags {
-	display: flex;
-	gap: 0.5rem;
-	flex-wrap: wrap;
-	margin: 0;
-	margin-block-start: 1rem;
-	font-size: 0.8rem;
-
-	li {
-		list-style: none;
-		background: light-dark(var(--white), var(--grey));
-		padding-inline: 0.5rem;
-		margin: 0;
-		text-transform: none;
-		font-weight: normal;
-
-		&:hover,
-		&:focus-visible {
-			background: var(--blue);
-		}
-	}
-
-	a {
-		text-decoration: none;
 	}
 }
 

@@ -19,6 +19,7 @@
 			<link rel="stylesheet" href="/assets/styles/components/input.css">
 			<link rel="stylesheet" href="/assets/styles/components/figures.css">
 			<link rel="stylesheet" href="/assets/styles/components/footnotes.css">
+			<link rel="stylesheet" href="/assets/styles/components/shared.css">
 			${ page.stylesheet ? `<link rel="stylesheet" href="/assets/styles/${ page.stylesheet}">` : '' }
 
 			<link rel="preload" href="/assets/typefaces/WorkSans.woff2" as="font" type="font/woff2" crossorigin>

@@ -56,16 +56,16 @@ h6 {
 	}
 
 	button {
-		background: transparent;
-		color: var(--bright_grey);
-		font-size: smaller;
-		padding-block: 0;
+		display: grid;
+		place-items: center;
+		min-inline-size: 2.75rem;
+		min-block-size: 2.75rem;
+		padding: 0;
+		margin-block: -0.5rem;
 		margin-inline-start: auto;
-		transition: scale 0.25s;
-
-		&:not(:hover, .copied, .error) {
-			scale: 0.9;
-		}
+		background: transparent;
+		color: light-dark(var(--grey), var(--white));
+		font-size: smaller;
 
 		&:hover {
 			background: transparent;
@@ -73,11 +73,11 @@ h6 {
 		}
 
 		&.copied {
-			color: var(--green);
+			color: light-dark(color-mix(in oklab, var(--green), var(--black) 30%), var(--green));
 		}
 
 		&.error {
-			color: var(--red);
+			color: light-dark(color-mix(in oklab, var(--red), var(--black) 20%), var(--red));
 		}
 
 		@media print {
@@ -87,16 +87,20 @@ h6 {
 
 	@media (hover: hover) and (min-width: 45rem) {
 		button {
-			visibility: hidden;
+			opacity: 0;
+			pointer-events: none;
 			position: absolute;
-			inset-inline-start: calc(-1ch + -0.8rem);
+			inset-block-start: 50%;
+			inset-inline-start: -2.75rem;
+			margin: 0;
+			translate: 0 -50%;
 		}
 
 		&:hover button,
 		&:focus-within button,
-		button:hover,
-		button:focus-within {
-			visibility: visible;
+		button:focus-visible {
+			opacity: 1;
+			pointer-events: auto;
 		}
 	}
 }
@@ -126,6 +130,12 @@ h6 {
 .section {
 	margin-block-end: 1.5rem;
 	display: block;
+}
+
+@media (max-width: 45rem) {
+	span.section {
+		display: none;
+	}
 }
 
 @media (min-width: 45rem) {
@@ -166,10 +176,6 @@ details {
 	}
 
 	* + hr {
-		margin-block: 2rem;
-	}
-	
-	* + figure:not(.left, .right) {
 		margin-block: 2rem;
 	}
 
