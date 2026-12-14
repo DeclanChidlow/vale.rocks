@@ -7,7 +7,8 @@ video {
 	image-rendering: pixelated;
 }
 
-.shorter img {
+.shorter img,
+.shorter svg {
 	max-block-size: 40vb;
 }
 
@@ -34,7 +35,6 @@ figure {
 	&:not(.left, .right),
 	&:not(:has(table)) {
 		margin-block: 3rem;
-		padding-inline: 3rem;
 	}
 
 	&.left,

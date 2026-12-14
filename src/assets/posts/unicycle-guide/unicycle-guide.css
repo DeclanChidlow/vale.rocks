@@ -1,0 +1,425 @@
+:host {
+	display: block;
+}
+
+:host([hidden]) {
+	display: none;
+}
+
+.demo {
+	padding: 1rem;
+	background: light-dark(color-mix(var(--white) 30%, transparent), var(--dark_grey));
+}
+
+fieldset {
+	min-inline-size: 0;
+	padding: 0;
+	border: 0;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+.controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem 1.25rem;
+	align-items: center;
+	justify-content: center;
+	margin-block-start: 1rem;
+}
+
+.slider-row {
+	display: flex;
+	flex: 1 1 100%;
+	gap: 1rem;
+	align-items: center;
+	justify-content: center;
+
+	span {
+		font-size: 0.85rem;
+	}
+
+	input {
+		flex: 1 1 auto;
+		min-inline-size: 0;
+		max-inline-size: 24rem;
+	}
+}
+
+.radio-controls {
+	display: flex;
+	flex: 1 1 100%;
+	flex-wrap: wrap;
+	gap: 0.75rem 1.5rem;
+	align-items: center;
+	justify-content: center;
+
+	label {
+		cursor: pointer;
+	}
+}
+
+canvas {
+	inline-size: 100%;
+}
+
+.canvas-sky {
+	background: #87ceeb;
+}
+
+.weight-canvas {
+	block-size: 300px;
+}
+
+.freewheel-demo {
+	.wheels {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
+		align-items: flex-start;
+		justify-content: space-evenly;
+	}
+
+	.unicycle {
+		flex: 0 1 180px;
+		min-inline-size: 0;
+		margin-block: 1rem;
+	}
+
+	.label {
+		margin-block-end: 0.75rem;
+		font-weight: 600;
+		text-align: center;
+	}
+
+	.wheel-container {
+		position: relative;
+		inline-size: 100%;
+		max-inline-size: 180px;
+		aspect-ratio: 1;
+		margin-inline: auto;
+	}
+
+	.wheel {
+		position: absolute;
+		inset: 0;
+		border: 15px solid #2c3e50;
+		border-radius: 50%;
+		background: repeating-conic-gradient(from 0deg, transparent 0deg 15deg, light-dark(var(--grey), var(--bright_white)) 15deg 18deg, transparent 18deg 30deg);
+	}
+
+	.crank {
+		position: absolute;
+		inset-block-start: 50%;
+		inset-inline-start: 50%;
+		inline-size: 77.78%;
+		block-size: 12px;
+		background: light-dark(var(--grey), var(--white));
+		border-radius: 6px;
+		translate: -50% -50%;
+		transform-origin: 50% 50%;
+		z-index: 2;
+	}
+
+	.pedal {
+		position: absolute;
+		inset-block-start: -2px;
+		inline-size: 35px;
+		block-size: 16px;
+		background: var(--red);
+		border-radius: 4px;
+	}
+
+	.pedal-left {
+		inset-inline-start: -12px;
+	}
+
+	.pedal-right {
+		inset-inline-end: -12px;
+	}
+
+	.axle {
+		position: absolute;
+		inset-block-start: 50%;
+		inset-inline-start: 50%;
+		inline-size: 24px;
+		block-size: 24px;
+		background: light-dark(var(--bright_white), var(--white));
+		border: 4px solid #2c3e50;
+		border-radius: 50%;
+		transform: translate(-50%, -50%);
+		z-index: 3;
+	}
+}
+
+/* Shared unicycle artwork */
+
+.unicycle-art {
+	display: block;
+	inline-size: 100%;
+	block-size: auto;
+	margin-inline: auto;
+
+	.tyre {
+		fill: none;
+		stroke: #2c3e50;
+	}
+
+	.rim {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+	}
+
+	.spokes {
+		stroke: light-dark(var(--grey), var(--bright_white));
+		opacity: 0.5;
+	}
+
+	.hub {
+		fill: light-dark(var(--grey), var(--bright_white));
+	}
+
+	.frame {
+		fill: none;
+		stroke: var(--blue);
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	.frame-back {
+		stroke: oklch(from var(--blue) calc(l - 0.08) c h);
+	}
+
+	.seatpost {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-linecap: round;
+	}
+
+	.clamp {
+		fill: var(--orange);
+	}
+
+	.saddle {
+		fill: var(--indigo);
+	}
+
+	.crank {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-linecap: round;
+	}
+
+	.pedal {
+		fill: var(--red);
+	}
+
+	.handlebar {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-linecap: round;
+	}
+
+	.handlebar-bracket {
+		fill: light-dark(var(--grey), var(--white));
+	}
+}
+
+.parts-layout {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+	gap: 1.25rem;
+	align-items: center;
+}
+
+.parts-visual {
+	min-inline-size: 0;
+}
+
+.parts-svg {
+	width: 15rem;
+	margin-block: 1rem;
+
+	.part {
+		&:not(.is-active) {
+			filter: grayscale(1);
+		}
+
+		&.is-active * {
+			fill: var(--bright_magenta);
+			stroke: var(--bright_magenta);
+		}
+
+		&.is-active :is(.tyre, .rim, .frame, .seatpost, .crank, .handlebar, .spokes) {
+			fill: none;
+		}
+	}
+
+	.bearing {
+		fill: light-dark(var(--bright_white), var(--black));
+	}
+}
+
+.parts-panel {
+	min-inline-size: 0;
+}
+
+.parts-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+
+	.part-option {
+		display: flex;
+		align-items: center;
+		padding-block: 0.35rem;
+		padding-inline: 0.55rem;
+		font-size: 0.82rem;
+		background: light-dark(var(--white), var(--grey));
+		color: light-dark(var(--black), var(--bright_white));
+		cursor: pointer;
+		user-select: none;
+
+		input {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			padding: 0;
+			margin: -1px;
+			overflow: hidden;
+			clip: rect(0, 0, 0, 0);
+			white-space: nowrap;
+			border: 0;
+		}
+
+		&:hover {
+			background: light-dark(var(--grey), var(--white));
+			color: light-dark(var(--bright_white), var(--black));
+		}
+
+		&:has(input:checked) {
+			background: var(--blue);
+			color: light-dark(var(--bright_white), var(--black));
+		}
+
+		&:has(input:focus-visible) {
+			outline: var(--blue) solid 2px;
+		}
+	}
+}
+
+.part-detail {
+	min-block-size: 5.5rem;
+	margin-block-start: 1rem;
+	padding-block: 1rem;
+	border-block-start: 2px solid var(--grey);
+
+	h3 {
+		margin: 0;
+		font-size: 1rem;
+		font-weight: 700;
+		line-height: 1.2;
+		text-transform: none;
+	}
+
+	p {
+		margin-block-start: 0.35rem;
+		font-size: 0.9rem;
+		line-height: 1.45;
+	}
+}
+
+.type-svg {
+	max-inline-size: 9rem;
+
+	.knobby {
+		fill: none;
+		stroke: #2c3e50;
+	}
+
+	.hub-outline {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--bright_white));
+	}
+
+	.brake {
+		fill: color-mix(var(--grey) 30%, transparent);
+		stroke: light-dark(var(--grey), var(--bright_white));
+	}
+
+	.chain {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-dasharray: 3 3;
+	}
+
+	.axle {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-linecap: round;
+	}
+
+	.shell {
+		fill: light-dark(color-mix(in oklab, var(--blue) 28%, var(--bright_white)), color-mix(in oklab, var(--blue) 34%, var(--dark_grey)));
+		stroke: var(--blue);
+		stroke-linejoin: round;
+	}
+}
+
+.mount-svg {
+	max-block-size: 40vb;
+	overflow: visible;
+
+	.depth {
+		filter: saturate(0.8);
+	}
+
+	.ground {
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-width: 3;
+	}
+
+	.rail {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-width: 6;
+		stroke-linecap: round;
+	}
+
+	.rider-torso {
+		fill: none;
+		stroke: var(--orange);
+		stroke-width: 18;
+		stroke-linecap: round;
+	}
+
+	.rider-arm {
+		fill: none;
+		stroke: var(--orange);
+		stroke-width: 10;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	.rider-leg {
+		fill: none;
+		stroke: light-dark(var(--grey), var(--white));
+		stroke-width: 15;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	.rider-leg-back {
+		stroke: light-dark(var(--bright_grey), var(--grey));
+	}
+
+	.rider-head {
+		fill: var(--bright_orange);
+	}
+
+	.rider-hand {
+		fill: var(--orange);
+	}
+}
