@@ -18,7 +18,7 @@ site_recommended: true
 
 </noscript>
 
-Unicycling is a fun and exciting activity, albeit one that is daunting at first evaluation. Lets be blunt: _unicycling is tricky_. Even once you know the ins and outs, unicycling is more difficult than, say, riding a bicycle. Fundamentally, there is just more to it.
+Unicycling is a fun and exciting activity, albeit one that is daunting at first evaluation. Let's be blunt: _unicycling is tricky_. Even once you know the ins and outs, unicycling is more difficult than, say, riding a bicycle. Fundamentally, there is just more to it.
 
 It is a brilliant feeling though. Moving about _directly_ under your own power. You drive down with your foot and it directly moves you forward. There is no disconnect. I love riding about on my unicycle just for the sake of it. To cruise down smooth asphalt in the coolness of night or to smash down a trail through a forest by unicycle is a pleasure uncaptured by any other experience in life.
 
@@ -42,7 +42,7 @@ Most notably, you have the single wheel. The wheel can be considered in a few pa
 
 Connected to the hub are the cranks, and on the end of the cranks not connected to the hub, are the pedals. At the top of a unicycle is the saddle, which is where you sit. Coming down from the saddle is the seatpost, which slots into the frame (or body) of the unicycle and is held in place with a clamp. The frame then connects to the hub via the bearings, which are held by the bearing housing.
 
-You might also find some additional parts. Some unicycles are fitted with a disc brake, which has a rotor connected to the hub and is clamped down on by pads mounted to the frame. Some unicycles are also fitted with handlebars, which usually connect under the saddle. Handlebars doesn't offer any direct steering capabilities but can be used to redirect some weight otherwise directed into the saddle and is a good place to mount accessories, like a brake lever or bell.
+You might also find some additional parts. Some unicycles are fitted with a disc brake, which has a rotor connected to the hub and is clamped down on by pads mounted to the frame. Some unicycles are also fitted with handlebars, which usually connect under the saddle. Handlebars don't offer any direct steering capabilities but can be used to redirect some weight otherwise directed into the saddle and is a good place to mount accessories, like a brake lever or bell.
 
 ### Types
 
@@ -199,7 +199,7 @@ If second-hand isn't an option, then you'll probably want to try online. The go 
 
 If unicycle.com isn't an option for you, then you can try each brand's website directly. Alternatively, you can look for local circus shops. Many circus shops have a small selection available, though often at higher prices.
 
-If you are buying on second-hand, you'll want to check a few things. Unicycles are simple machines, so there isn't much that can go wrong, but here's the checklist:
+If you are buying one second-hand, you'll want to check a few things. Unicycles are simple machines, so there isn't much that can go wrong, but here's the checklist:
 
 - What condition is the tyre in? Does it still have sufficient tread?
 - Does the tube still hold air?
@@ -296,6 +296,13 @@ With a comprehensive understanding of _how_ a unicycle works and some of the rid
 
 You'll want to start with a railing of some description. A wall or the likes can do, but you'll ideally want a railing at a height comfortable for you to hold onto and steady yourself upon. If you're reaching too low or high, you'll find the unicycle twisting towards your support. _Make sure this railing is sturdy enough to support you_. The railing should be located on a solid surface, such as concrete or asphalt, not a soft terrain like grass.[^1]
 
+[^1]:
+    Don't try riding on grass. As a beginner I spent hours on grass trying to learn but had to spend ludicrous amounts of time for very little reward. The moment I moved my learning to a large, smooth, concrete expanse I started to improve at a much faster rate. Grass simply isn't firm enough and provides unneeded resistance. The natural unevenness of grass is also a hindrance.
+
+    I know that riding on concrete appears dangerous for someone beginning or practising, but it is actually rather safe. Almost every 'unplanned dismount' when learning involves nothing more than stepping off the unicycle and running off any speed you might have.
+
+    Unlike a bike, you don't have to swing your leg over the frame to dismount, so it is genuinely pretty easy to avoid injury when coming off. I can count on one hand the number of times that I've come off and made contact with the ground while riding, and most of those falls were on account of me hitting a bump while not paying attention.
+
 Parallel to your chosen railing, place the pedal closest to the railing at the bottom of its revolution, with the other at the apex. Next, with one hand on the railing and the other holding the front of the saddle. Bring the saddle into your crotch, then place your foot on the low pedal. Now, let the saddle follow you up as you bring your other foot to the other pedal, mounting your unicycle.
 
 You should now have one foot at the bottom of the revolution, one at the top of the revolution, one hand steadying you on the railing, and the other under the saddle (most unicycles have a handle built into the front of the saddle). Like this:
@@ -315,6 +322,8 @@ Now, using the rail to steady yourself, you can hop your other foot up onto the 
 <script src="/assets/posts/unicycle-guide/mounting-diagrams.js" defer></script>
 
 Atop your unicycle, you can pendulum back and forth to get a feel for the dynamics.[^2] Slightly push your bottom foot down while letting the other foot go up, and then reverse the action. You'll slightly rock back and forward. By applying more pressure, you'll rock more intensely. Through doing this, you should begin to notice how the wheel moves out from under you, and you need to move your body with the unicycle to keep the frame, seatpost, saddle, and yourself upright.
+
+[^2]: When done on-the-spot independent of an aid, this pendulum movement is called 'idling' and is a valuable skill for remaining stationary in a position without dismounting.
 
 After experimenting for a little bit and understanding the behaviour, try riding forwards in a straight line along the railing. With all of your weight on your seat, pedal, updating your grip on the railing and moving it forward as you do so. Don't use the railing to pull yourself along -- only to steady yourself. Try turning yourself around by reaching over with your other hand and letting the wheel rotate under you.
 
@@ -360,12 +369,3 @@ There are other methods to mount without support, too, including the rolling mou
 With the ability to get on a unicycle, ride it unassisted, and dismount gracefully, you've got the basic skills of unicycling understood. You can confidently call yourself a unicyclist.
 
 Next up is to learn more. Try riding off-road or on difficult terrain, stand up on the pedals while holding your saddle with your hands, then try moving the saddle out in front of you, learn some different mounts, try riding differently sized wheels or different unicycle types, learn how to hop, learn how to idle, learn how to ride backwards, learn how to ride with one foot, and experiment with some of the different mounts we discussed. The unicycling world is your oyster. Have fun out there!
-
-[^1]:
-    Don't try riding on grass. As a beginner I spent hours on grass trying to learn but had to spend ludicrous amounts of time for very little reward. The moment I moved my learning to a large, smooth, concrete expanse I started to improve at a much faster rate. Grass simply isn't firm enough and provides unneeded resistance. The natural unevenness of grass is also a hindrance.
-
-    I know that riding on concrete appears dangerous for someone beginning or practising, but it is actually rather safe. Almost every 'unplanned dismount' when learning involves nothing more than stepping off the unicycle and running off any speed you might have.
-
-    Unlike a bike, you don't have to swing your leg over the frame to dismount, so it is genuinely pretty easy to avoid injury when coming off. I can count on one hand the number of times that I've come off and made contact with the ground while riding, and most of those falls were on account of me hitting a bump while not paying attention.
-
-[^2]: When done on-the-spot independent of an aid, this pendulum movement is called 'idling' and is a valuable skill for remaining stationary in a position without dismounting.

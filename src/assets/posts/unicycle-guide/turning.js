@@ -43,6 +43,8 @@
 
 			this.canvas = this.shadowRoot.querySelector("[data-canvas]");
 			this.ctx = this.canvas.getContext("2d");
+			this.canvas.style.setProperty("--design-aspect", `${DESIGN_WIDTH} / ${DESIGN_HEIGHT}`);
+			this.canvas.style.setProperty("--crop-aspect", `${DESIGN_WIDTH / 2} / ${DESIGN_HEIGHT}`);
 			this.slider = this.shadowRoot.querySelector("[data-slider]");
 			this.toggleButton = this.shadowRoot.querySelector('[data-action="toggle"]');
 
@@ -181,7 +183,9 @@
 			ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
 			if (!this.canvas.width || !this.canvas.height) return;
 
-			ctx.setTransform(this.canvas.width / this.width, 0, 0, this.canvas.height / this.height, 0, 0);
+			// Scale uniformly to the canvas height and centre the scene horizontally, so that a taller canvas crops the sides evenly around the rider.
+			const scale = this.canvas.height / this.height;
+			ctx.setTransform(scale, 0, 0, scale, (this.canvas.width - this.width * scale) / 2, 0);
 
 			ctx.fillStyle = palette.road;
 			ctx.fillRect(0, HORIZON_Y, this.width, this.height - HORIZON_Y);

@@ -9,6 +9,7 @@
 .demo {
 	padding: 1rem;
 	background: light-dark(color-mix(var(--white) 30%, transparent), var(--dark_grey));
+	container-type: inline-size;
 }
 
 fieldset {
@@ -67,6 +68,13 @@ canvas {
 
 .canvas-sky {
 	background: #87ceeb;
+	/* Explicit so that the JS bitmap resize can't influence framing. */
+	aspect-ratio: var(--design-aspect);
+
+	@container (max-width: 30rem) {
+		/* On narrow screens, crop to the central half of the scene so the rider fills the frame. */
+		aspect-ratio: var(--crop-aspect);
+	}
 }
 
 .weight-canvas {
