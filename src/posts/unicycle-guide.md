@@ -2,7 +2,7 @@
 title: The Interactive Guide to Unicycling
 description: A complete and comprehensive guide to unicycles and how to ride a unicycle. This illustrative guide includes interactive components, illustrations, and documentation of the various types of unicycles, how to best acquire one, maintenance information, explanation of various mechanics, and how to get started riding.
 og_description: or, 'How to Get People to Shout "Lost the Other Wheel?" at You'.
-pub_time: 2026-12-14
+pub_time: 2026-12-15
 section: Tutorial
 tags: [unicycling]
 standardsite_rkey: 3n4myyxmzte2q
@@ -88,7 +88,7 @@ Believe it or not, there are several different types of unicycle, each best suit
 
 ### Freestyle
 
-Unicycles designed for tricks, mainly on flat surfaces (flatland). They're often of small sizes, usually between 16″ and 24″, with simple tyres. Their frames usually have a flat top or squared crown, rather than one that smooths into the body, for the purpose of allowing the rider to place a foot there during tricks.
+Unicycles designed for tricks, mainly on flat surfaces (flatland). They're often of small sizes, usually between 16″ and 24″, with simple tyres. Their frames usually have a flat top or squared crown, rather than one that smooths into the body, for the purpose of allowing the rider to place a foot (or feet) there during tricks.
 
 </div>
 
@@ -217,7 +217,7 @@ Unicycles are simple machines without much to fail. Unless a [giraffe](#giraffe)
 As your entire body weight and pedalling force go directly down onto a single wheel, you'll want to pump up the tube more than you would for a bicycle. Exactly what pressure you choose is personal preference, but for a beginner rider I'd advise making it rather firm such that there is only slight deformation when you're sat upon the unicycle. This'll provide the best handling.
 
 > [!NOTE]
-> Tyres and tubes often have advisories on the best pressure to run them at, but these figures are tailored for bicycles. You can generally ignore them and base the pressure on vibe.
+> Tyres and tubes often have advisories on the best pressure to run them at, but these figures are tailored for bicycles. You can generally ignore them and base the pressure on feeling.
 
 Try \~2 bar (~30 <abbr title="Pounds per Square Inch">PSI</abbr>) and see how it rides. If it feels sluggish or the wheel looks flat when you're on the unicycle, pump it up a bit more until it doesn't. A slight depression when you're seated is to be expected. Even just a few PSI has huge influence on handling, so as you learn, experiment a bit to see what is most comfortable. Just ensure that your tyre is never so flat that your rim makes contact with the ground, as that will damage it.
 
@@ -279,7 +279,7 @@ Not only does wobble cause instability, but it also causes the saddle to rub on 
 
 Turning is a surprisingly simple affair. To state what is blatantly obvious, with one wheel there is nowhere to integrate dedicated steering apparatus. Instead, you must direct your body to direct your unicycle. Starting by just moving straight, try to influence your direction by looking at a fixed point 25° to your right or left. Your body's posture will naturally adjust to match your head -- let it. You should now find yourself slowly trending in the direction you're looking. This is the basics of turning.
 
-To distill turning down to a single tip, _you move in the direction your shoulders point_. If your shoulders point left, you go left. If right, you go right. The more severe the angle, the more aggressive the turn. Moving one's body weight and centre of gravity more completely, such as by learning and extending an arm, allows further manipulation of the turn.
+To distill turning down to a single tip, _you move in the direction your shoulders point_. If your shoulders point left, you go left. If right, you go right. The more severe the angle, the more aggressive the turn. Moving one's body weight and centre of gravity more completely, such as by leaning and extending an arm, allows further manipulation of the turn.
 
 <figure class="unicycle-figure">
     <unicycle-turning></unicycle-turning>
@@ -288,7 +288,7 @@ To distill turning down to a single tip, _you move in the direction your shoulde
 
 <script src="/assets/posts/unicycle-guide/turning.js" defer></script>
 
-For very aggressive turns, one can throw their upper body -- including chest, arms, and head -- around in the direction they wish to orient themself. This is an almost pirouette-like motion and can provide an almost on the spot turn if done with vigour. For turning entirely on the spot, one must hop repeatedly, rotating on the spot while they do so.
+For very aggressive turns, one can throw their upper body -- including chest, arms, and head -- around in the direction they wish to orient themself. This is an almost pirouette-like motion and can provide an almost on the spot turn if done with vigour. For turning entirely on the spot, one must hop, rotating on the spot while they do so.
 
 ## Starting to Ride
 
@@ -297,9 +297,9 @@ With a comprehensive understanding of _how_ a unicycle works and some of the rid
 You'll want to start with a railing of some description. A wall or the likes can do, but you'll ideally want a railing at a height comfortable for you to hold onto and steady yourself upon. If you're reaching too low or high, you'll find the unicycle twisting towards your support. _Make sure this railing is sturdy enough to support you_. The railing should be located on a solid surface, such as concrete or asphalt, not a soft terrain like grass.[^1]
 
 [^1]:
-    Don't try riding on grass. As a beginner I spent hours on grass trying to learn but had to spend ludicrous amounts of time for very little reward. The moment I moved my learning to a large, smooth, concrete expanse I started to improve at a much faster rate. Grass simply isn't firm enough and provides unneeded resistance. The natural unevenness of grass is also a hindrance.
+    Don't learn by riding on grass. As a beginner I spent hours on grass trying to learn but had to spend ludicrous amounts of time for very little reward. The moment I moved my learning to a large, smooth, concrete expanse I started to improve at a much faster rate. Grass simply isn't firm enough and provides unneeded resistance. The natural unevenness of grass is also a hindrance.
 
-    I know that riding on concrete appears dangerous for someone beginning or practising, but it is actually rather safe. Almost every 'unplanned dismount' when learning involves nothing more than stepping off the unicycle and running off any speed you might have.
+    I know that riding on concrete appears dangerous for someone beginning or practising, but it is actually rather safe. Almost every 'unplanned dismount' when learning involves nothing more then stepping off the unicycle and running off any speed you might have.
 
     Unlike a bike, you don't have to swing your leg over the frame to dismount, so it is genuinely pretty easy to avoid injury when coming off. I can count on one hand the number of times that I've come off and made contact with the ground while riding, and most of those falls were on account of me hitting a bump while not paying attention.
 
@@ -343,7 +343,7 @@ You'll more likely than not fall quickly. It can take a while to even get a few 
 
 Keep trying. Be persistent. Don't try to nail it in a day. Try for a little while each day, and eventually it'll click for you. Almost every unicyclist has the shared experience of feeling like they're getting nowhere with it or only making incremental progress, and then it suddenly 'clicks' and they're able to ride.
 
-Once you're reasonably confident you can ride straight, unassisted, you can begin making an effort to turn, following the [previously outlined turning guidance](#turning). Now you've got the basics. The rest of your core skill will come directly from riding and gaining more experience.
+Once you're reasonably confident you can ride straight and unassisted, you can begin making an effort to turn, following the [previously outlined turning guidance](#turning). Now you've got the basics. The rest of your core skill will come directly from riding and gaining more experience.
 
 ### Free Mounting
 
@@ -351,7 +351,7 @@ With the ability to ride a unicycle, your next step is to mount it without assis
 
 To perform the easiest method, you'll first need to understand which foot is your dominant. Walk over to a step or kerb and step up it without thinking about it. What foot do you lead with? Your left or your right? Whichever you step up with is your dominant foot. With this in mind, we can move forward with mounting.
 
-Place your pedals and cranks _almost_ parallel to the ground with the pedal on your dominant side closest to you. Then _slightly_ roll your unicycle backwards such that the pedal on your dominant side (closest to you) is at an 8:30 position while the pedal on your non-dominant side (furthest from you) is at a 2 O'clock position.
+Place your pedals and cranks _almost_ parallel to the ground with the pedal on your dominant side closest to you. Then _slightly_ roll your unicycle backwards such that the pedal on your dominant side (closest to you) is at an 8:30 position while the pedal on your non-dominant side (furthest from you) is at a 2:30 position.
 
 <figure class="unicycle-figure left">
     <unicycle-type-diagram type="freemount"></unicycle-type-diagram>
@@ -368,4 +368,6 @@ There are other methods to mount without support, too, including the rolling mou
 
 With the ability to get on a unicycle, ride it unassisted, and dismount gracefully, you've got the basic skills of unicycling understood. You can confidently call yourself a unicyclist.
 
-Next up is to learn more. Try riding off-road or on difficult terrain, stand up on the pedals while holding your saddle with your hands, then try moving the saddle out in front of you, learn some different mounts, try riding differently sized wheels or different unicycle types, learn how to hop, learn how to idle, learn how to ride backwards, learn how to ride with one foot, and experiment with some of the different mounts we discussed. The unicycling world is your oyster. Have fun out there!
+Next up is to learn more. Try riding off-road or on difficult terrain, stand up on the pedals while holding your saddle with your hands, then try moving the saddle out in front of you, learn some different mounts, try riding differently sized wheels or different unicycle types, learn how to hop, learn how to idle, trying picking things up while you're riding, learn how to ride backwards, learn how to ride with one foot, ride with the saddle hooked around the outside of your thigh, play unicycle jousting or hockey, and experiment with some of the different mounts we discussed. The unicycling world is your oyster. Have fun out there!
+
+<small>_With thanks to Sam Hesp for his feedback on an iteration of this post._</small>
