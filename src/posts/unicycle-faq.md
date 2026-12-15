@@ -28,7 +28,8 @@ There are a few golden retorts and responses that most unicyclists have in their
   - If they're a tad rude, you can switch this to 'You still use a training wheel?' as a mild retort.
 - It had a flat.
 - Couldn't afford another.
-- Oh no! Did I lose it again? (This is best said while frantically looking behind oneself.)
+- Oh no! Did I lose it again?
+  - This is best said while frantically looking behind oneself.
 - It was a half-off sale.
 - I'm paying for it in instalments.
 - Don't stress. It'll be along in a bit.
@@ -65,11 +66,9 @@ Even if you do everything right, it only takes one fool behind the wheel of a ca
 
 It is difficult for me to say. I was spotty in my initial learning. For a period I was very studious and dedicated regular time each day for a couple of weeks, then I took a break, and then I returned in a slightly spotty fashion until I gained the ability to ride a fair distance reasonably. From there I rode more and more, which continued to refine my ability.
 
-It isn't something one is likely to pick up in an afternoon, but it isn't too difficult if you keep chipping away at it. I've got a full and comprehensive guide with interactive sections in the works to help teach the ins and outs.
+It isn't something one is likely to pick up in an afternoon, but it isn't too difficult if you keep chipping away at it. I've [published a full and comprehensive guide to unicycling](/posts/unicycle-guide) that teaches the ins and outs.
 
-At the time I learnt to ride, I was also taking regular figure skating lessons, so the balance benefits provided by that were no doubt to my benefit.
-
-I'm confident that if someone is to dedicate a little bit of time each day, they'll be able to ride confidently within a matter of weeks.
+At the time I learnt to ride, I was also taking regular figure skating lessons, so the balance benefits provided by that were no doubt to my benefit. I'm confident that if someone is to dedicate a little bit of time each day, they'll be able to ride confidently within a matter of weeks.
 
 ## Does It Have Brakes?
 
@@ -119,7 +118,7 @@ A few experimental folks have tried, but the consensus at large is that suspensi
 
 ## Do You Ever Fall Off?
 
-Not with much frequency. Once every several rides I might have a slightly less intentional or less graceful dismount, but not frequently. Most rides I don't dismount at all, with the primary reason for me having to dismount being crossing a large road.
+Not with much frequency. Once every several rides I might have a slightly less intentional or less graceful dismount, but not frequently. Many rides I don't dismount at all, with the primary reason for me having to dismount being crossing a large road.
 
 I fall off occasionally when doing something tricky or technical off-road, but that is expected from pushing the limits of one's ability.
 

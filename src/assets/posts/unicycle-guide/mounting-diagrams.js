@@ -8,9 +8,9 @@
 	const neckTopY = crownY - 20;
 	const saddleBottomY = 262;
 	const hipY = 236;
-	const torsoLength = 100;
-	const headOffset = 126;
-	const headRadius = 18;
+	const torsoLength = 96;
+	const headOffset = 130;
+	const headRadius = 22;
 	const crankLength = 30;
 
 	const rotatePoint = (x, y, angle) => {
@@ -52,8 +52,8 @@
 	`;
 
 	const railing = `
-		<line class="rail" x1="0" y1="190" x2="640" y2="190" />
-		${[60, 180, 300, 460, 580].map((x) => `<line class="rail" x1="${x}" y1="190" x2="${x}" y2="${groundY}" />`).join("")}
+		<line class="rail" x1="0" y1="222" x2="640" y2="222" />
+		${[60, 180, 300, 460, 580].map((x) => `<line class="rail" x1="${x}" y1="222" x2="${x}" y2="${groundY}" />`).join("")}
 	`;
 
 	const render = (stage) => {
@@ -80,18 +80,18 @@
 		const farLeg = `<polyline class="rider-leg rider-leg-back" points="${hip.x},${hip.y} ${farKnee.x},${farKnee.y} ${farFoot.x},${farFoot.y}" />`;
 		const nearLeg = `<polyline class="rider-leg" points="${hip.x},${hip.y} ${nearKnee.x},${nearKnee.y} ${nearFoot.x},${nearFoot.y}" />`;
 
-		const railHand = isSeated ? { x: 300, y: 190 } : { x: 370, y: 190 };
-		const railElbow = isSeated ? { x: 355, y: 168 } : { x: 410, y: 185 };
+		const railHand = isSeated ? { x: 300, y: 222 } : { x: 370, y: 222 };
+		const railElbow = isSeated ? { x: 355, y: 200 } : { x: 410, y: 217 };
 		const saddleElbow = isSeated ? { x: 430, y: 190 } : { x: 470, y: 205 };
 		const viewBoxTop = Math.round(headY - headRadius - 4);
 		const viewBoxHeight = Math.round(groundY + 2 - viewBoxTop);
 		const rider = `
 			<line class="rider-torso" x1="${hip.x}" y1="${hip.y}" x2="${hip.x}" y2="${shoulderY}" />
 			<circle class="rider-head" cx="${hip.x}" cy="${headY}" r="${headRadius}" />
-			<polyline class="rider-arm" points="${hip.x - 10},${shoulderY + 6} ${railElbow.x},${railElbow.y} ${railHand.x},${railHand.y}" />
-			<polyline class="rider-arm" points="${hip.x + 10},${shoulderY + 6} ${saddleElbow.x},${saddleElbow.y} ${saddleHand.x},${saddleHand.y}" />
-			<circle class="rider-hand" cx="${railHand.x}" cy="${railHand.y}" r="5" />
-			<circle class="rider-hand" cx="${saddleHand.x}" cy="${saddleHand.y}" r="5" />
+			<polyline class="rider-arm" points="${hip.x - 12},${shoulderY + 6} ${railElbow.x},${railElbow.y} ${railHand.x},${railHand.y}" />
+			<polyline class="rider-arm" points="${hip.x + 12},${shoulderY + 6} ${saddleElbow.x},${saddleElbow.y} ${saddleHand.x},${saddleHand.y}" />
+			<circle class="rider-hand" cx="${railHand.x}" cy="${railHand.y}" r="6" />
+			<circle class="rider-hand" cx="${saddleHand.x}" cy="${saddleHand.y}" r="6" />
 		`;
 
 		const title = isSeated ? "Seated position after mounting" : "Mounting position at a railing";

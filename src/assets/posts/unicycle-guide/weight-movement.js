@@ -50,7 +50,7 @@
 
 			this.currentSpeed = 0;
 			this.wheelRotation = 0;
-			this.dismountProgress = 0;
+			this.dismountProgress = 1;
 			this.lastLeanAngle = 0;
 			this.lastTime = 0;
 			this.frame = 0;

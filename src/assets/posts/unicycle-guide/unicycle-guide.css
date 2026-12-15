@@ -399,14 +399,14 @@ canvas {
 	.rider-torso {
 		fill: none;
 		stroke: var(--orange);
-		stroke-width: 18;
+		stroke-width: 20;
 		stroke-linecap: round;
 	}
 
 	.rider-arm {
 		fill: none;
 		stroke: var(--orange);
-		stroke-width: 10;
+		stroke-width: 11;
 		stroke-linecap: round;
 		stroke-linejoin: round;
 	}
@@ -414,7 +414,7 @@ canvas {
 	.rider-leg {
 		fill: none;
 		stroke: light-dark(var(--grey), var(--white));
-		stroke-width: 15;
+		stroke-width: 16;
 		stroke-linecap: round;
 		stroke-linejoin: round;
 	}

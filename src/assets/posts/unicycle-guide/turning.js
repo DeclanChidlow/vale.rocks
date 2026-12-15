@@ -199,6 +199,11 @@
 			const curveStrength = lean * -300;
 			const horizonShift = lean * -100;
 
+			this.ctx.save();
+			this.ctx.beginPath();
+			this.ctx.rect(0, HORIZON_Y, this.width, this.height - HORIZON_Y);
+			this.ctx.clip();
+
 			this.ctx.lineWidth = 4;
 			this.ctx.lineCap = "round";
 
@@ -226,7 +231,8 @@
 				}
 				this.ctx.stroke();
 			}
-			this.ctx.setLineDash([]);
+
+			this.ctx.restore();
 		}
 
 		drawUnicyclist(lean) {
