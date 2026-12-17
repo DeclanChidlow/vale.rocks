@@ -24,6 +24,7 @@ figure {
 
 	img,
 	svg {
+		display: block;
 		margin-inline: auto;
 	}
 

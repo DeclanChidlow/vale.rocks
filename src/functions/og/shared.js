@@ -6,12 +6,12 @@ export { ACCENTS, COLOURS } from "./palette.js";
 
 export const WIDTH = 1200;
 export const HEIGHT = 630;
-export const MARGIN = 85;
+const MARGIN = 85;
 export const CONTENT_WIDTH = WIDTH - MARGIN * 2;
-export const LABEL_TOP = 56;
-export const BRAND_TOP = 548;
-export const TITLE_SIZES = [68, 62, 56, 50, 44];
-export const TITLE_MAX_HEIGHT = 158;
+const LABEL_TOP = 56;
+const BRAND_TOP = 548;
+const TITLE_SIZES = [68, 62, 56, 50, 44];
+const TITLE_MAX_HEIGHT = 158;
 
 export function contentTop(height) {
 	return Math.round(120 + Math.max(0, (400 - height) / 2));
@@ -178,7 +178,7 @@ export async function renderRightText(markup, font, width, options = {}) {
 	});
 }
 
-export async function fitText(text, options) {
+async function fitText(text, options) {
 	const { colour, family = "Work Sans", weight = "Bold", sizes, width = CONTENT_WIDTH, maxHeight = TITLE_MAX_HEIGHT, align = "left" } = options;
 
 	let last;
@@ -278,11 +278,11 @@ async function renderBrand() {
 	return { image: data, width: info.width, height: info.height };
 }
 
-export function brandLayer() {
+function brandLayer() {
 	return cachedText("brand", renderBrand);
 }
 
-export async function brandAlignedTop(layer) {
+async function brandAlignedTop(layer) {
 	const brand = await brandLayer();
 	return BRAND_TOP + brand.height - layer.height;
 }
@@ -314,7 +314,7 @@ export async function composeCard({ accent, label, content = [], accessory, back
 	return compose(layers, accent, imageBackground, { format });
 }
 
-export async function compose(layers, accent, imageBackground, { format = "png" } = {}) {
+async function compose(layers, accent, imageBackground, { format = "png" } = {}) {
 	for (const [index, layer] of layers.entries()) {
 		if (!layer?.input) {
 			throw new TypeError(`Open Graph layer ${index} has no input.`);
