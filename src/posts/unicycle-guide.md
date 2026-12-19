@@ -44,7 +44,7 @@ Connected to the hub are the cranks, and on the end of the cranks not connected 
 
 You might also find some additional parts. Some unicycles are fitted with a disc brake, which has a rotor connected to the hub and is clamped down on by pads mounted to the frame. Some unicycles are also fitted with handlebars, which usually connect under the saddle. Handlebars don't offer any direct steering capabilities but can be used to redirect some weight otherwise directed into the saddle and is a good place to mount accessories, like a brake lever or bell.
 
-### Types
+## Types
 
 Believe it or not, there are several different types of unicycle, each best suited for a different discipline.
 
