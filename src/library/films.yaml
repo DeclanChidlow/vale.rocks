@@ -701,6 +701,7 @@
   rating: 4
 - title: The Polar Express
   release_year: 2004
+  notes: I have an intense dislike for the visuals of this film. I never want to see this waxy-skinned, uncanny 2000s motion capture ever again.
 - title: "Scooby-Doo 2: Monsters Unleashed"
   release_year: 2004
   notes: Like the first film, this is hilarious to watch as an adult given how many they managed to get away with for an audience of children.
@@ -713,6 +714,12 @@
   notes: Arguably the best-directed film of the series. John William's score, particularly Window to the Past, fit so extremely well. I very much wish he'd kept on with the rest of the series, or at least that the motifs he'd established had remained in use.
   watches:
     - date: 2024-12-29
+      format: Streaming
+- title: Love Actually
+  release_year: 2003
+  notes: They should've dropped the rest of the film and left only the lovely relationship between Thomas Brodie-Sangster and Liam Neeson. Lúcia Moniz and Colin Firth's bit can stay too. I suppose Bill Nighy can remain if I'm making concessions. Actually, just keep everyone but Alan Rickman and Keira Knightley, as much as it pains me to say it.
+  watches:
+    - date: 2026-12-19
       format: Streaming
 - title: Scooby-Doo! and the Monster of Mexico
   release_year: 2003

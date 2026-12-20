@@ -10,7 +10,7 @@
 				<meta name="text-scale" content="scale" />
 				<title>Sitemap | Vale.Rocks</title>
 
-				<script data-goatcounter="https://stats.vale.rocks/count" async="true"
+				<script data-goatcounter="https://analytics.vale.rocks/count" async="true"
 					src="//gc.zgo.at/count.js"></script>
 
 				<link rel="stylesheet" href="/assets/styles/base/reset.css" />
