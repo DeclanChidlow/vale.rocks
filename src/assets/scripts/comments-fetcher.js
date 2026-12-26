@@ -4,16 +4,24 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 	const SOCIAL_LINKS = document.querySelectorAll(".socials .u-syndication");
 
+	const TIME_OPTIONS = {
+		year: "numeric",
+		month: "short",
+		day: "numeric",
+		hour: "2-digit",
+		minute: "2-digit",
+		timeZoneName: "short",
+	};
+	const EDIT_GRACE_PERIOD = 5 * 60 * 1000;
+
 	let totalLikes = 0;
 	let totalReposts = 0;
-	let rawTrees = [];
 	const failedSources = new Set();
 	let fediOwnerId = null;
 	let bskyOwnerDid = null;
 
 	class CommentNode {
-		constructor({ id, author, authorId, content, platform, url, timestamp, editedAt = null, children = [], sources = [], isOwner = false, likes = 0, reposts = 0, language = null }) {
-			this.id = id;
+		constructor({ author, authorId, content, platform, url, timestamp, editedAt = null, children = [], sources = [], isOwner = false, likes = 0, reposts = 0, language = null }) {
 			this.author = author;
 			this.authorId = authorId;
 			this.content = platform === "Fediverse" ? stripLeadingMentions(content) : content;
@@ -223,7 +231,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 				nodeMap.set(
 					d.id,
 					new CommentNode({
-						id: d.id,
 						author: d.account?.display_name || d.account?.username || "Unknown",
 						authorId: d.account?.id || "",
 						content: parsedContent,
@@ -249,7 +256,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 			});
 
 			return roots;
-		} catch (e) {
+		} catch {
 			failedSources.add("Fediverse");
 			return [];
 		}
@@ -315,7 +322,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 				const lang = post.record.langs && post.record.langs.length > 0 ? post.record.langs[0] : null;
 
 				const node = new CommentNode({
-					id: post.uri,
 					author: post.author.displayName || post.author.handle,
 					authorId: post.author.did,
 					content: `<p>${renderBlueskyText(post.record)}${attachmentText}</p>`,
@@ -338,7 +344,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 			}
 
 			return (data.thread.replies || []).map(convertToNode).filter((n) => n !== null);
-		} catch (e) {
+		} catch {
 			failedSources.add("Bluesky");
 			return [];
 		}
@@ -392,54 +398,48 @@ document.addEventListener("DOMContentLoaded", async () => {
 		return mergedNodes.sort((a, b) => a.timestamp - b.timestamp);
 	}
 
-	function renderTree(nodes, depth = 0) {
-		const timeOptions = {
-			year: "numeric",
-			month: "short",
-			day: "numeric",
-			hour: "2-digit",
-			minute: "2-digit",
-			timeZoneName: "short",
-		};
+	function countReplies(node) {
+		return node.children.reduce((count, child) => count + 1 + countReplies(child), 0);
+	}
 
+	function renderTree(nodes, depth = 0) {
 		return nodes
 			.map((node) => {
 				const dateStr = node.timestamp.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
-				const fullTimeStr = node.timestamp.toLocaleString(undefined, timeOptions);
+				const fullTimeStr = node.timestamp.toLocaleString(undefined, TIME_OPTIONS);
 				const timeHtml = `<time datetime="${node.timestamp.toISOString()}" title="${escapeHtml(fullTimeStr)}">${dateStr}</time>`;
-
-				const sourceLinks = node.sources.map((s) => `<a href="${escapeHtml(s.url)}" target="_blank" rel="nofollow ugc noreferrer">${escapeHtml(s.platform)}</a>`).join(" | ");
+				const dateLinkHtml = `<a href="${escapeHtml(node.url)}" target="_blank" rel="nofollow ugc noreferrer">${timeHtml}</a>`;
 
 				let editBadge = "";
 				if (node.editedAt) {
 					const timeDiff = node.editedAt.getTime() - node.timestamp.getTime();
-					const fiveMinutes = 5 * 60 * 1000;
-					let showEditBadge = timeDiff > fiveMinutes;
+					let showEditBadge = timeDiff > EDIT_GRACE_PERIOD;
 
 					if (!showEditBadge) {
 						showEditBadge = node.children.some((child) => child.timestamp < node.editedAt);
 					}
 
 					if (showEditBadge) {
-						const editTimeStr = node.editedAt.toLocaleString(undefined, timeOptions);
-						editBadge = `<small class="edit-badge" title="Edited: ${escapeHtml(editTimeStr)}"> (edited)</small>`;
+						const editTimeStr = node.editedAt.toLocaleString(undefined, TIME_OPTIONS);
+						editBadge = `<small class="edit-badge" title="Edited: ${escapeHtml(editTimeStr)}">(edited)</small>`;
 					}
 				}
 
 				const repostBadge =
 					node.reposts > 0
-						? `<span class="reply-reposts"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m23.25 10.25-1.43 1.4L20 9.82V18H7.82l2-2H18V9.82l-1.82 1.83-1.43-1.4L19 6zM16.18 6l-2 2H6v6.17l1.82-1.82 1.43 1.4L5 18 .75 13.75l1.42-1.4L4 14.17V6z"/></svg> ${node.reposts} <span class="sr-only">Reposts</span></span> `
+						? `<span class="reply-reposts"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="m23.25 10.25-1.43 1.4L20 9.82V18H7.82l2-2H18V9.82l-1.82 1.83-1.43-1.4L19 6zM16.18 6l-2 2H6v6.17l1.82-1.82 1.43 1.4L5 18 .75 13.75l1.42-1.4L4 14.17V6z"/></svg> ${node.reposts} <span class="sr-only">Reposts</span></span>`
 						: "";
 
 				const likeBadge =
 					node.likes > 0
-						? `<span class="reply-likes"><svg viewBox="0 -960 960 960" width="14" height="14" aria-hidden="true"><path d="m480-144-50-45q-100-89-165-152T163-454t-52-91-15-84q0-89 61-150t150-61q49 0 95 21t78 59q32-38 78-59t95-21q89 0 150 61t61 150q0 43-14 83t-51 89-103 114-168 156z"/></svg> ${node.likes} <span class="sr-only">Likes</span></span> `
+						? `<span class="reply-likes"><svg viewBox="0 -960 960 960" width="14" height="14" aria-hidden="true"><path d="m480-144-50-45q-100-89-165-152T163-454t-52-91-15-84q0-89 61-150t150-61q49 0 95 21t78 59q32-38 78-59t95-21q89 0 150 61t61 150q0 43-14 83t-51 89-103 114-168 156z"/></svg> ${node.likes} <span class="sr-only">Likes</span></span>`
 						: "";
 
 				let childrenHtml = "";
 				if (node.children.length > 0) {
-					if (depth < 3) childrenHtml = `<div class="comment-children">${renderTree(node.children, depth + 1)}</div>`;
-					else {
+					if (depth < 3) {
+						childrenHtml = `<div class="comment-children">${renderTree(node.children, depth + 1)}</div>`;
+					} else {
 						const cont = node.sources
 							.map((s) => `<div class="comment-item"><a href="${escapeHtml(s.url)}" target="_blank" rel="nofollow ugc noreferrer">Discussion continues on ${escapeHtml(s.platform)}</a></div>`)
 							.join(" | ");
@@ -448,10 +448,12 @@ document.addEventListener("DOMContentLoaded", async () => {
 				}
 
 				const langAttr = node.language ? ` lang="${escapeHtml(node.language)}"` : "";
+				const replyCount = countReplies(node);
+				const replyCountLabel = `${replyCount} ${replyCount === 1 ? "reply" : "replies"}`;
+				const toggleHtml = `<button class="comment-toggle" type="button" aria-expanded="true"><span class="sr-only">Collapse comment</span></button>`;
+				const badgesHtml = [repostBadge, likeBadge].filter(Boolean).join(" ");
 
-				const badgesContainer = repostBadge || likeBadge ? `${repostBadge}${likeBadge}• ` : "";
-
-				return `<div class="comment-item"><div class="comment-meta"><strong>${escapeHtml(node.author)}</strong> • ${timeHtml}${editBadge} • ${badgesContainer}${sourceLinks}</div><div class="comment-body readable"${langAttr}>${sanitiseHTML(node.content)}</div>${childrenHtml}</div>`;
+				return `<div class="comment-item">${toggleHtml}<div class="comment-meta"><strong>${escapeHtml(node.author)}</strong><span class="comment-date-group">${dateLinkHtml}${editBadge}</span>${badgesHtml ? `<span class="comment-stats">${badgesHtml}</span>` : ""}<span class="comment-reply-count">${replyCountLabel}</span></div><div class="comment-body readable"${langAttr}>${sanitiseHTML(node.content)}</div>${childrenHtml}</div>`;
 			})
 			.join("");
 	}
@@ -469,16 +471,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 		return null;
 	});
 
-	const results = await Promise.all(promises);
-
-	results.forEach((r) => {
-		if (r) rawTrees = rawTrees.concat(r);
-	});
-
+	const rawTrees = (await Promise.all(promises)).flatMap((tree) => tree ?? []);
 	const articleText = articleEl ? normalise(articleEl.innerText) : "";
-	rawTrees = filterNodes(rawTrees, articleText, pageUrls);
-
-	const finalTree = mergeTrees(rawTrees);
+	const finalTree = mergeTrees(filterNodes(rawTrees, articleText, pageUrls));
 
 	if (totalLikes > 0 || totalReposts > 0 || finalTree.length > 0 || failedSources.size > 0) {
 		container.style.display = "block";
@@ -513,5 +508,23 @@ document.addEventListener("DOMContentLoaded", async () => {
 
 		html += `<div class="comments-list">${commentsListHtml}</div>`;
 		container.innerHTML = html;
+
+		container.addEventListener("click", (event) => {
+			const directToggle = event.target.closest(".comment-toggle");
+			const item = directToggle?.closest(".comment-item") ?? event.target.closest(".comment-item");
+			if (!item || !container.contains(item)) return;
+
+			const toggle = directToggle ?? item.querySelector(":scope > .comment-toggle");
+			if (!toggle) return;
+
+			const expanded = toggle.getAttribute("aria-expanded") !== "false";
+			if (!directToggle && (expanded || event.target.closest("a"))) return;
+
+			toggle.setAttribute("aria-expanded", String(!expanded));
+
+			const label = expanded ? "Expand comment" : "Collapse comment";
+			const srLabel = toggle.querySelector(".sr-only");
+			if (srLabel) srLabel.textContent = label;
+		});
 	}
 });
