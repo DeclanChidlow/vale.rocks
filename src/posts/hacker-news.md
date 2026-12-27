@@ -146,7 +146,7 @@ Users with karma exceeding 250 can change the colour of Hacker News' top bar fro
 
 Following the death of significant individuals, the Hacker News navigation bar gains a thin black top border to commemorate them. The black bar was [first used in June 2009](https://news.ycombinator.com/item?id=644954) upon the passing of Rajeev Motwani. There isn't a consistent or built-in method to see who the black bar is for, however it can usually be surmised by viewing the front page.
 
-On Christmas day, Hacker News takes a festive colour scheme. There is typically a highly ranked post wishing everyone a merry Christmas. User's custom top bar colours take precedence over the Christmas red. The change is done with a [manual code change](https://news.ycombinator.com/item?id=46380662), rather than a conditional date statement.
+On Christmas day, Hacker News takes a festive colour scheme. There is typically a highly ranked post wishing everyone a merry Christmas. User's custom top bar colours take precedence over the Christmas red. The change is done with a [manual code change](https://news.ycombinator.com/item?id=46380662), rather than a conditional date statement. During Christmas in 2026 the navigation bar's text was [changed from black to <span style="background: #f0debd; color: var(--black);">alabaster gleam</span>](https://news.ycombinator.com/item?id=51053352) in order to better contrast with the red background colour.
 
 <figure class="shorter">
     <svg role="img" viewBox="8 1 805.5 407.3" aria-labelledby="hacker-news-interface-title">
