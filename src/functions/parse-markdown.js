@@ -97,6 +97,55 @@ const svg = {
 	],
 };
 
+const ALERT_PREFIX_RX = /^\[![^\]]+\]\s*?\n*/i;
+
+/**
+ * Wrap markedAlert to handle inline tokens that were eagerly lexed and split into multiple tokens by marked-smartypants.
+ * marked-alert only strips the alert marker from the first inline token, which fails when that token is just the opening bracket.
+ *
+ * @returns {import("marked").MarkedExtension}
+ */
+function markedAlertFixed() {
+	const ext = markedAlert();
+	const walkTokens = ext.walkTokens;
+
+	ext.walkTokens = function (token) {
+		walkTokens.call(this, token);
+
+		if (token.type !== "alert") return;
+
+		const paragraph = token.tokens?.[0];
+		if (paragraph?.type !== "paragraph" || !paragraph.tokens) return;
+
+		const inline = paragraph.tokens;
+		const joined = inline.map((t) => t.raw ?? "").join("");
+		const match = ALERT_PREFIX_RX.exec(joined);
+		if (!match) return;
+
+		let remaining = match[0].length;
+		while (remaining > 0 && inline.length) {
+			const first = inline[0];
+			if (first.type !== "text") break;
+
+			const raw = first.raw ?? "";
+			if (raw.length <= remaining) {
+				remaining -= raw.length;
+				inline.shift();
+			} else {
+				first.raw = raw.slice(remaining);
+				first.text = (first.text ?? "").slice(remaining);
+				remaining = 0;
+			}
+		}
+		if (inline[0]?.type === "br") inline.shift();
+
+		paragraph.raw = paragraph.raw?.replace(ALERT_PREFIX_RX, "");
+		paragraph.text = paragraph.text?.replace(ALERT_PREFIX_RX, "");
+	};
+
+	return ext;
+}
+
 const ORDINAL_RX = /^\b(\d+)(st|nd|rd|th)\b/i;
 const ORDINAL_SEARCH_RX = /\b(\d+)(st|nd|rd|th)\b/i;
 
@@ -180,7 +229,7 @@ const processor = new Marked(
 	{
 		gfm: true,
 	},
-	markedAlert(),
+	markedAlertFixed(),
 	markedFootnote(),
 	markedBaseUrl("https://vale.rocks"),
 	mathMarked(),
