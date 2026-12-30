@@ -88,6 +88,7 @@ const COMMAS = [
 ];
 
 const backgroundCache = new Map();
+const solidBackgroundCache = new Map();
 const staticTextCache = new Map();
 let commaLayerCache;
 
@@ -142,6 +143,19 @@ function background(accent) {
 	return backgroundCache.get(key);
 }
 
+function solidBackground(colour) {
+	if (!solidBackgroundCache.has(colour)) {
+		const svg = `
+			<svg width="${WIDTH}" height="${HEIGHT}">
+				<rect width="${WIDTH}" height="${HEIGHT}" fill="${colour}"/>
+				<rect x="0.5" y="0.5" width="${WIDTH - 1}" height="${HEIGHT - 1}" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+			</svg>
+		`;
+		solidBackgroundCache.set(colour, sharp(Buffer.from(svg)).png().toBuffer());
+	}
+	return solidBackgroundCache.get(colour);
+}
+
 export function escapePango(value) {
 	return String(value ?? "")
 		.replace(/&/g, "&amp;")
@@ -192,13 +206,13 @@ async function fitText(text, options) {
 }
 
 export function fitHeading(text, options = {}) {
-	const { sizes = TITLE_SIZES, width = CONTENT_WIDTH, maxHeight = TITLE_MAX_HEIGHT } = options;
-	return fitText(text, { colour: COLOURS.brightWhite, sizes, width, maxHeight });
+	const { sizes = TITLE_SIZES, width = CONTENT_WIDTH, maxHeight = TITLE_MAX_HEIGHT, colour = COLOURS.brightWhite } = options;
+	return fitText(text, { colour, sizes, width, maxHeight });
 }
 
 export function fitDescription(text, options = {}) {
-	const { sizes = [30, 27, 24], width = CONTENT_WIDTH, maxHeight = 70 } = options;
-	return fitText(text, { colour: COLOURS.muted, weight: "", sizes, width, maxHeight });
+	const { sizes = [30, 27, 24], width = CONTENT_WIDTH, maxHeight = 70, colour = COLOURS.muted } = options;
+	return fitText(text, { colour, weight: "", sizes, width, maxHeight });
 }
 
 function cachedText(key, factory) {
@@ -217,19 +231,17 @@ export function labelLayer(accent, primary, secondary = "", separator = "\u2002"
 	});
 }
 
-export function countLayer(count, unit) {
-	const key = `count|${count}|${unit}`;
+export function countLayer(count, unit, colour = COLOURS.muted) {
+	const key = `count|${count}|${unit}|${colour}`;
 	return cachedText(key, () => {
-		const countMarkup = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 25">${count}</span>`;
-		const unitMarkup = `<span foreground="${COLOURS.muted}">${escapePango(unit.toUpperCase())}</span>`;
+		const countMarkup = `<span foreground="${colour}" font_desc="Work Sans Bold 25">${count}</span>`;
+		const unitMarkup = `<span foreground="${colour}">${escapePango(unit.toUpperCase())}</span>`;
 		return renderRightText(`${countMarkup} ${unitMarkup}`, "Work Sans 25", 400);
 	});
 }
 
 const BRAND_BLUR = 5.0;
 const BRAND_BLUR_PADDING = Math.ceil(BRAND_BLUR * 3);
-const BRAND_MARKUP = `<span foreground="${COLOURS.muted}" font_desc="Work Sans Bold 37">VALE.ROCKS</span>`;
-const BRAND_NAME_MARKUP = `<span foreground="${COLOURS.brightWhite}" font_desc="Work Sans Bold 37">VALE</span>`;
 
 async function horizontalBlur(image, width, height) {
 	const padding = BRAND_BLUR_PADDING;
@@ -246,8 +258,10 @@ async function horizontalBlur(image, width, height) {
 	return sharp(Buffer.from(svg)).png().toBuffer();
 }
 
-async function renderBrand() {
-	const [brand, name] = await Promise.all([renderText(BRAND_MARKUP, "Work Sans 37", 500), renderText(BRAND_NAME_MARKUP, "Work Sans 37", 500)]);
+async function renderBrand(nameColour = COLOURS.brightWhite, restColour = COLOURS.muted) {
+	const brandMarkup = `<span foreground="${restColour}" font_desc="Work Sans Bold 37">VALE.ROCKS</span>`;
+	const nameMarkup = `<span foreground="${nameColour}" font_desc="Work Sans Bold 37">VALE</span>`;
+	const [brand, name] = await Promise.all([renderText(brandMarkup, "Work Sans 37", 500), renderText(nameMarkup, "Work Sans 37", 500)]);
 	const { width, height } = brand;
 	const blurredBrand = await horizontalBlur(brand.image, width, height);
 	const padding = BRAND_BLUR_PADDING;
@@ -278,12 +292,14 @@ async function renderBrand() {
 	return { image: data, width: info.width, height: info.height };
 }
 
-function brandLayer() {
-	return cachedText("brand", renderBrand);
+function brandLayer(foreground) {
+	const nameColour = foreground ?? COLOURS.brightWhite;
+	const restColour = foreground ?? COLOURS.muted;
+	return cachedText(`brand|${nameColour}|${restColour}`, () => renderBrand(nameColour, restColour));
 }
 
-async function brandAlignedTop(layer) {
-	const brand = await brandLayer();
+async function brandAlignedTop(layer, foreground) {
+	const brand = await brandLayer(foreground);
 	return BRAND_TOP + brand.height - layer.height;
 }
 
@@ -299,28 +315,29 @@ export function stackLayers(items) {
 	});
 }
 
-export async function composeCard({ accent, label, content = [], accessory, background: imageBackground, format = "png" }) {
-	const [brand, accessoryLayer] = await Promise.all([brandLayer(), accessory]);
+export async function composeCard({ accent, label, content = [], accessory, background: imageBackground, backgroundColour, foreground, format = "png" }) {
+	const [brand, accessoryLayer] = await Promise.all([brandLayer(foreground), accessory]);
 	const layers = [{ input: label.image, top: LABEL_TOP, left: MARGIN }, ...content, { input: brand.image, top: BRAND_TOP, left: MARGIN }];
 
 	if (accessoryLayer) {
 		layers.push({
 			input: accessoryLayer.image,
-			top: await brandAlignedTop(accessoryLayer),
+			top: await brandAlignedTop(accessoryLayer, foreground),
 			left: WIDTH - MARGIN - accessoryLayer.width,
 		});
 	}
 
-	return compose(layers, accent, imageBackground, { format });
+	return compose(layers, accent, imageBackground, { backgroundColour, format });
 }
 
-async function compose(layers, accent, imageBackground, { format = "png" } = {}) {
+async function compose(layers, accent, imageBackground, { backgroundColour, format = "png" } = {}) {
 	for (const [index, layer] of layers.entries()) {
 		if (!layer?.input) {
 			throw new TypeError(`Open Graph layer ${index} has no input.`);
 		}
 	}
-	const image = sharp(imageBackground ?? (await background(accent))).composite(layers);
+	const base = imageBackground ?? (backgroundColour ? await solidBackground(backgroundColour) : await background(accent));
+	const image = sharp(base).composite(layers);
 	const output =
 		format === "webp" ? await image.webp({ quality: 90, effort: 6, smartSubsample: true }).toBuffer() : await image.png({ palette: true, quality: 100, effort: 7, compressionLevel: 9 }).toBuffer();
 	return new Uint8Array(output);

@@ -58,6 +58,7 @@
 
 	(section_pages) = {
 		posts = pages/posts.ori(data/post.ori)
+		pulse = pages/pulse.ori(data/pulse.ori)
 		portfolio = pages/portfolio.ori(data/portfolio.ori, testimonials_data.yaml)
 		micros = pages/micros.ori(Tree.first(paginated.micros))
 		photography = pages/photography.ori(Tree.first(paginated.photography))
@@ -70,6 +71,7 @@
 
 	(section_cards) = functions/og/sections.js({
 		posts: { page: section_pages.posts, count: Tree.size(data/post.ori) }
+		pulse: { page: section_pages.pulse, count: Tree.size(data/pulse.ori) }
 		micros: { page: section_pages.micros, count: Tree.size(data/micro.ori) }
 		photography: { page: section_pages.photography, count: Tree.size(data/photography.ori) }
 		videos: { page: section_pages.videos, count: Tree.size(data/video.ori) }
@@ -259,7 +261,10 @@
 		})
 	}
 
-	pulse/ = Tree.map(data/pulse.ori, templates/pulse.ori)
+	pulse/ = {
+		index.html = templates/main.ori(section_pages.pulse)
+		...Tree.map(data/pulse.ori, templates/pulse.ori)
+	}
 }
 
 → (site) => {

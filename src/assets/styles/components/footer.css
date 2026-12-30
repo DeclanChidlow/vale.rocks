@@ -1,4 +1,7 @@
 footer {
+	--footer-background-color: light-dark(var(--bright_yellow), var(--grey));
+	--footer-link-color: light-dark(var(--indigo), var(--yellow));
+
 	display: flex;
 	flex-direction: column;
 	gap: 1rem;
@@ -7,7 +10,7 @@ footer {
 	padding-inline: var(--wide-margin);
 	padding-block-end: calc(env(safe-area-inset-bottom) + 3rem);
 	font-size: 0.9rem;
-	background: linear-gradient(transparent, light-dark(var(--bright_yellow), var(--grey)) 75%);
+	background: linear-gradient(transparent, var(--footer-background-color) 75%);
 
 	.footer-top,
 	.footer-bottom {
@@ -107,7 +110,7 @@ footer {
 
 	.footer-top nav ul a,
 	.footer-bottom p a {
-		color: light-dark(var(--indigo), var(--yellow));
+		color: var(--footer-link-color);
 		text-decoration: none;
 		font-weight: 600;
 

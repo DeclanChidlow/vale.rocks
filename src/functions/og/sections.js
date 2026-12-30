@@ -6,6 +6,11 @@ const SECTIONS = {
 		unit: "posts",
 		accent: ACCENTS.magenta,
 	},
+	pulse: {
+		unit: "pulses",
+		accent: ACCENTS.red,
+		plain: true,
+	},
 	micros: {
 		unit: "micros",
 		accent: ACCENTS.blue,
@@ -45,7 +50,7 @@ export default async function sections(sources) {
 			if (!page) return undefined;
 			const [meta, total] = await Promise.all([page, count]);
 			const [title, description] = await Promise.all([meta.title, meta.og_description || meta.description]);
-			const { unit, accent } = SECTIONS[name];
+			const { unit, accent, plain } = SECTIONS[name];
 
 			return [
 				`${name}.png`,
@@ -56,6 +61,7 @@ export default async function sections(sources) {
 					kind: title.toUpperCase(),
 					unit,
 					accent,
+					plain,
 				}),
 			];
 		}),

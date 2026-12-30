@@ -1,3 +1,8 @@
+::view-transition-group(*.pulse-year) {
+	animation-timing-function: cubic-bezier(0, 1, 0, 1);
+	animation-duration: 0.5s;
+}
+
 main header {
 	margin-block-end: 3rem;
 	inline-size: calc(100vi - 13rem);
@@ -87,34 +92,93 @@ article .readable > p:first-child {
 	position: relative;
 }
 
-.github-contrib {
-	display: grid;
-	grid-template-rows: repeat(7, 1fr);
-	grid-auto-flow: column;
-	gap: 0.2rem;
+.publication-graph {
+	font-size: 0.8rem;
 
-	div {
-		aspect-ratio: 1;
-		--activity_base: light-dark(var(--bright_grey), var(--bright_white));
-		background-color: var(--activity_base);
+	path {
+		fill: none;
+	}
 
-		&:hover {
-			scale: 1.75;
-			box-shadow: 0 0 0.25rem black;
-			outline: 2px solid light-dark(var(--bright_white), var(--black));
+	.grid {
+		stroke: var(--grey);
+	}
+
+	.bold {
+		font-weight: bold;
+	}
+
+	.line {
+		stroke-width: 2;
+	}
+
+	.posts {
+		stroke: var(--magenta);
+	}
+
+	.micros {
+		stroke: var(--blue);
+		stroke-dasharray: 6 2;
+	}
+
+	.photography {
+		stroke: var(--green);
+		stroke-dasharray: 1 2;
+	}
+
+	.videos {
+		stroke: var(--red);
+		stroke-dasharray: 6 2 1 2;
+	}
+
+	.demos {
+		stroke: var(--white);
+		stroke-dasharray: 3 2;
+	}
+
+	.elsewhere {
+		stroke: var(--yellow);
+		stroke-dasharray: 2 4;
+	}
+}
+
+.git-contrib {
+	--activity_base: light-dark(var(--bright_grey), var(--bright_white));
+
+	rect {
+		fill: var(--activity_base);
+
+		&:hover,
+		&:focus-visible {
+			stroke: light-dark(var(--bright_white), var(--black));
+			outline: none;
 		}
 	}
 
 	.level-1 {
-		background-color: color-mix(in srgb, var(--activity_base), var(--green));
+		fill: color-mix(in srgb, var(--activity_base), var(--green));
 	}
 
 	.level-2 {
-		background-color: color-mix(in srgb, var(--activity_base) 50%, var(--green));
+		fill: color-mix(in srgb, var(--activity_base) 50%, var(--green));
 	}
 
 	.level-3 {
-		background-color: var(--green);
+		fill: var(--green);
+	}
+}
+
+.git-contrib-tooltip {
+	position: fixed;
+	padding: 0.3rem 0.5rem;
+	border: 1px solid var(--white);
+	background: light-dark(var(--bright_white), var(--black));
+	box-shadow: 0 0.2rem 0.6rem rgb(0 0 0 / 0.25);
+	color: light-dark(var(--black), var(--bright_white));
+	font-size: 0.8rem;
+	pointer-events: none;
+
+	&[hidden] {
+		display: none;
 	}
 }
 

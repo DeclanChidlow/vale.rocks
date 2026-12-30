@@ -11,7 +11,7 @@
 
 		<article class="article-wrapper h-entry">
 			<header data-pagefind-ignore>
-				<h1>${ post.svg_year }</h1>
+				<h1>${ post.svg_year.replace("<svg", '<svg style="view-transition-name: pulse-' + post.file_name + '-year; view-transition-class: pulse-year;"') }</h1>
 				<p>Anno Domini ${ post.file_name }</p>
 			</header>
 
@@ -70,6 +70,8 @@
 			</div>
 		</article>
 
+		<script defer src="/assets/scripts/figures.js"></script>
 		<script defer src="/assets/scripts/number-ticker.js"></script>
+		<script defer src="/assets/scripts/git-contrib.js"></script>
 	`
 })

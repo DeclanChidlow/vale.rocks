@@ -1,0 +1,84 @@
+(pulses_data) => ({
+	title: "Pulses"
+	description: "Annual posts reflecting on the year that has been and all that it has meant for me. Detailed data reflected upon and life recapped. Inclusive of forward-looking thoughts of the coming year."
+	og_description: "Annual retrospective posts."
+	stylesheet: "pages/pulse.css"
+	canonical: "/pulse"
+	image: "/assets/og/sections/pulse.png"
+
+	_body: `
+		<h1 class="section" data-pagefind-ignore>Pulse</h1>
+		<div>
+			<section class="readable">
+				<p>Time doesn't stop. It continues aggressively, taking youth and health and life from all. Yet, we live and experience life. We choose to persist despite knowing it will one day end.</p>
+				<p>We're insignificant in a universe expanding far beyond even our own comprehension. Insignificance means not meaningless, however, because there is great meaning in existing.</p>
+				<p>This is the index page for my annual posts, where I reflect on the year that has been as it slips into past tense. Finger on the wrist, feeling for a <em>pulse</em>.</p>
+			</section>
+
+			<section class="pulse-intro" data-pulse-intro aria-label="Time remaining">
+				<div class="pulse-sticky">
+					<div class="pulse-ranges-viewport">
+						<!-- Keep number of items in sync with --pulse-range-count -->
+						<ol class="pulse-ranges">
+							<li class="pulse-range" data-pulse-range="year">There are <span data-pulse-time="days-year-end"></span> days until the year ends.</li>
+							<li class="pulse-range" data-pulse-range="decade">There are <span data-pulse-time="days-decade-end"></span> days until the decade ends.</li>
+							<li class="pulse-range" data-pulse-range="century">There are <span data-pulse-time="years-century-end"></span> years until the century ends.</li>
+							<li class="pulse-range" data-pulse-range="millennium">There are <span data-pulse-time="years-millennium-end"></span> years until the millennium ends.</li>
+							<li class="pulse-range">There are approximately 250,000,000 years until Earth's continents will converge into a new supercontinent.</li>
+							<li class="pulse-range">There are 5,000,000,000 years until our Sun, having exhausted its hydrogen core, becomes a red giant.</li>
+							<li class="pulse-range">There are 1,000,000,000,000,000 years until our solar system perishes.</li>
+							<li class="pulse-range">There are 100,000,000,000,000,000,000 years until our galaxy dies, as most stars and stellar remnants have been ejected and everything else collapses into Sagittarius A*.</li> 
+							<li class="pulse-range">There are 10,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000 years until the heat death of the universe, where even the black holes evaporate and all that is left is an entropic sludge.</li>
+							<li class="pulse-closing readable">
+								<p>And yet we live now.</p>
+								<p><em>In spite.</em></p>
+								<p>Not only will we die and be forgotten, but everything we have ever known will be destroyed, then everything we do not know, and eventually the very concept of physics will cease to exist or apply. The very reality of reality will no longer be real.</p>
+							</li>
+						</ol>
+					</div>
+
+					<div class="pulse-ecg" data-pulse-ecg aria-hidden="true">
+						<div class="pulse-ecg-track">
+							<svg viewBox="0 0 1000 90" preserveAspectRatio="none">
+								<path class="pulse-ecg-path"></path>
+							</svg>
+							<svg viewBox="0 0 1000 90" preserveAspectRatio="none">
+								<path class="pulse-ecg-path"></path>
+							</svg>
+							<svg viewBox="0 0 1000 90" preserveAspectRatio="none">
+								<path class="pulse-ecg-path"></path>
+							</svg>
+						</div>
+					</div>
+				</div>
+
+				<div class="pulse-sentinel sr-only" data-pulse-sentinel></div>
+			</section>
+
+			<section class="pulse-entries" aria-label="Pulse entries" data-pagefind-ignore>
+				<p>But for now, you and I both have a pulse, and that surely means <em>something</em>.</p>
+
+				<svg aria-hidden="true" class="svg-filter">
+					<defs>
+						<filter id="distort">
+							<feTurbulence baseFrequency="1 1" numOctaves="1" />
+							<feDisplacementMap in="SourceGraphic" scale="2" xChannelSelector="R" yChannelSelector="R" />
+						</filter>
+					</defs>
+				</svg>
+
+				<ol id="pulses">
+					${ Tree.map(pulses_data, (pulse, key) => `
+						<li class="pulse">
+							${ pulse.svg_year.replace("<svg", '<svg style="view-transition-name: pulse-' + Origami.basename(key) + '-year; view-transition-class: pulse-year;"') }
+							<h2><a href="/pulse/${ Origami.basename(key) }">${ pulse.title }</a></h2>
+							${ pulse.section ? `<p>${ pulse.section }</p>` : "" }
+						</li>
+					`) }
+				</ol>
+			</section>
+		</div>
+
+		<script defer src="/assets/scripts/pulse-time.js"></script>
+	`
+})

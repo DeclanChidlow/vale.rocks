@@ -8,3 +8,4 @@ functions/validate-schema.js(pulse-schema.yaml/)(pulse)
 → (_) => Tree.mapExtension(_, ".md→.html", {
 	value: (pulse) => functions/parse-markdown.js(pulse)
 })
+→ Tree.reverse
