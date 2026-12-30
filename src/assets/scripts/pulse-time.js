@@ -94,15 +94,16 @@ class PulseScene {
 			});
 		});
 
+		document.fonts?.ready.then(() => this.updateLayout());
+
 		if (this.reducedMotion) return;
 
-		this.lastHapticAt = 0;
 		this.lastScrollAt = -Infinity;
 		this.heartbeatTimeout = null;
-		this.hapticTimer = null;
+		this.beatTimer = null;
 
 		this.setupEcg();
-		this.startHaptics();
+		this.startHeartbeat();
 
 		if (this.sentinel && this.ecg) {
 			this.lockObserver = new IntersectionObserver(([entry]) => {
@@ -116,17 +117,19 @@ class PulseScene {
 	updateLayout() {
 		const rootStyle = document.documentElement.style;
 		const viewportWidth = document.documentElement.clientWidth;
-		const stickyRect = this.sticky?.getBoundingClientRect();
+		const columnRect = this.intro.getBoundingClientRect();
 		const closingRect = this.closing?.getBoundingClientRect();
 
 		const isRTL = getComputedStyle(this.intro).direction === "rtl";
-		const stickyLeft = stickyRect?.left ?? 0;
-		const stickyRight = stickyRect?.right ?? viewportWidth;
-		const stickyInsetStart = isRTL ? viewportWidth - stickyRight : stickyLeft;
-		rootStyle.setProperty("--pulse-viewport-inset", `${-stickyInsetStart}px`);
-		rootStyle.setProperty("--pulse-column-width", `${stickyRect?.width ?? viewportWidth}px`);
-		rootStyle.setProperty("--pulse-ecg-clip-left", `${stickyLeft}px`);
-		rootStyle.setProperty("--pulse-ecg-clip-right", `${Math.max(0, viewportWidth - stickyRight)}px`);
+		rootStyle.setProperty("--pulse-viewport-width", `${viewportWidth}px`);
+
+		const columnLeft = columnRect.left;
+		const columnRight = columnRect.right;
+		const columnInsetStart = isRTL ? viewportWidth - columnRight : columnLeft;
+		rootStyle.setProperty("--pulse-viewport-inset", `${-columnInsetStart}px`);
+		rootStyle.setProperty("--pulse-column-width", `${columnRect.width}px`);
+		rootStyle.setProperty("--pulse-ecg-clip-left", `${columnLeft}px`);
+		rootStyle.setProperty("--pulse-ecg-clip-right", `${Math.max(0, viewportWidth - columnRight)}px`);
 
 		if (closingRect) {
 			const closingInsetStart = isRTL ? viewportWidth - closingRect.right : closingRect.left;
@@ -203,64 +206,35 @@ class PulseScene {
 		return parts.join(" ");
 	}
 
-	startHaptics() {
+	startHeartbeat() {
 		const tick = () => {
-			this.hapticTimer = null;
+			this.beatTimer = null;
 
 			if (document.hidden || this.locked || performance.now() - this.lastScrollAt > 900) return;
 
 			const decay = parseFloat(getComputedStyle(this.sticky).getPropertyValue("--pulse-decay")) || 0;
-			const amplitude = Math.max(0, 1 - decay);
-			if (amplitude > 0.12) this.triggerBeat(amplitude);
+			if (1 - decay > 0.12) this.triggerBeat();
 
-			this.hapticTimer = setTimeout(tick, 1100);
+			this.beatTimer = setTimeout(tick, 1100);
 		};
 
 		window.addEventListener(
 			"scroll",
 			() => {
 				this.lastScrollAt = performance.now();
-				if (this.hapticTimer === null && !this.locked) this.hapticTimer = setTimeout(tick, 550);
+				if (this.beatTimer === null && !this.locked) this.beatTimer = setTimeout(tick, 550);
 			},
 			{ passive: true },
 		);
 	}
 
-	triggerBeat(amplitude) {
-		const intensity = PulseScene.clamp(0.2 + amplitude * 0.65, 0.2, 0.85);
-		this.triggerHaptic(intensity);
-
+	triggerBeat() {
 		if (!this.ecg) return;
 
 		this.ecg.classList.add("is-beating");
 
 		clearTimeout(this.heartbeatTimeout);
 		this.heartbeatTimeout = setTimeout(() => this.ecg.classList.remove("is-beating"), 460);
-	}
-
-	triggerHaptic(intensity) {
-		const now = performance.now();
-		if (now - this.lastHapticAt < 70) return;
-		this.lastHapticAt = now;
-
-		if (typeof navigator === "undefined") return;
-
-		if (typeof navigator.playHaptics === "function") {
-			try {
-				navigator.playHaptics("tick", intensity);
-				return;
-			} catch {
-				// Fall through to the older Vibration API when available.
-			}
-		}
-
-		if (typeof navigator.vibrate === "function") {
-			try {
-				navigator.vibrate(Math.round(8 + intensity * 16));
-			} catch {
-				// Haptics are an enhancement so ignore failures.
-			}
-		}
 	}
 }
 
