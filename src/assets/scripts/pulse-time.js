@@ -37,7 +37,12 @@ class PulseTime {
 
 		for (const element of this.elements) {
 			const value = values[element.dataset.pulseTime];
-			if (value !== undefined) element.textContent = this.formatter.format(value);
+			if (value === undefined) continue;
+
+			const [unit] = element.dataset.pulseTime.split("-");
+			const label = value === 1 ? unit.slice(0, -1) : unit;
+			const verb = value === 1 ? "There is" : "There are";
+			element.textContent = `${verb} ${this.formatter.format(value)} ${label}`;
 		}
 	}
 

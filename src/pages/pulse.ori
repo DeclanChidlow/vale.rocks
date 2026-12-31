@@ -20,10 +20,10 @@
 					<div class="pulse-ranges-viewport">
 						<!-- Keep number of items in sync with --pulse-range-count -->
 						<ol class="pulse-ranges">
-							<li class="pulse-range" data-pulse-range="year">There are <span data-pulse-time="days-year-end"></span> days until the year ends.</li>
-							<li class="pulse-range" data-pulse-range="decade">There are <span data-pulse-time="days-decade-end"></span> days until the decade ends.</li>
-							<li class="pulse-range" data-pulse-range="century">There are <span data-pulse-time="years-century-end"></span> years until the century ends.</li>
-							<li class="pulse-range" data-pulse-range="millennium">There are <span data-pulse-time="years-millennium-end"></span> years until the millennium ends.</li>
+							<li class="pulse-range" data-pulse-range="year"><span data-pulse-time="days-year-end">There are days</span> until the year ends.</li>
+							<li class="pulse-range" data-pulse-range="decade"><span data-pulse-time="days-decade-end">There are days</span> until the decade ends.</li>
+							<li class="pulse-range" data-pulse-range="century"><span data-pulse-time="years-century-end">There are years</span> until the century ends.</li>
+							<li class="pulse-range" data-pulse-range="millennium"><span data-pulse-time="years-millennium-end">There are years</span> until the millennium ends.</li>
 							<li class="pulse-range">There are approximately 250,000,000 years until Earth's continents will converge into a new supercontinent.</li>
 							<li class="pulse-range">There are approximately 5,000,000,000 years until our Sun, having exhausted its hydrogen core, becomes a red giant.</li>
 							<li class="pulse-range">There are approximately 1,000,000,000,000,000 years until our solar system perishes.</li>

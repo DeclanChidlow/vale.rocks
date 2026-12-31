@@ -64,6 +64,11 @@ article .readable > p:first-child {
 	font-variant: oldstyle-nums;
 	overflow: hidden;
 
+	> [aria-hidden="true"] {
+		user-select: none;
+		-webkit-user-select: none;
+	}
+
 	.digit {
 		position: relative;
 		display: inline-block;
@@ -71,7 +76,7 @@ article .readable > p:first-child {
 		block-size: 1.2em;
 		overflow: hidden;
 
-		span {
+		> span {
 			display: block;
 			transition: transform 1.5s cubic-bezier(0.4, 0, 0.2, 1);
 
@@ -79,7 +84,8 @@ article .readable > p:first-child {
 				transition: none;
 			}
 
-			div {
+			> span {
+				display: block;
 				block-size: 1.2em;
 			}
 		}
