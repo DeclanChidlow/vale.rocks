@@ -199,6 +199,68 @@ article .readable > p:first-child {
 	}
 }
 
+@media (prefers-reduced-motion: no-preference) {
+	@supports (animation-trigger: --signature play-once) and (timeline-trigger: --signature view() contain) {
+		.sign-off {
+			timeline-trigger: --signature view() contain;
+			trigger-scope: --signature;
+		}
+
+		.sign-off path {
+			stroke-dasharray: 1;
+			stroke-dashoffset: 1;
+			animation: sign-off-draw var(--sign-off-duration) var(--sign-off-ease) var(--sign-off-delay) both;
+			animation-trigger: --signature play-once;
+
+			&:nth-of-type(1) {
+				--sign-off-duration: 0.21s;
+				--sign-off-delay: 0s;
+				--sign-off-ease: cubic-bezier(0.2, 0, 0.3, 1);
+			}
+
+			&:nth-of-type(2) {
+				--sign-off-duration: 0.53s;
+				--sign-off-delay: 0.24s;
+				--sign-off-ease: cubic-bezier(0.35, 0, 0.25, 1);
+			}
+
+			&:nth-of-type(3) {
+				--sign-off-duration: 0.14s;
+				--sign-off-delay: 0.8s;
+				--sign-off-ease: cubic-bezier(0.25, 0, 0.3, 1);
+			}
+
+			&:nth-of-type(4) {
+				--sign-off-duration: 0.89s;
+				--sign-off-delay: 0.97s;
+				--sign-off-ease: cubic-bezier(0.4, 0, 0.2, 1);
+			}
+
+			&:nth-of-type(5) {
+				--sign-off-duration: 0.11s;
+				--sign-off-delay: 1.89s;
+				--sign-off-ease: cubic-bezier(0.2, 0, 0.4, 1);
+			}
+
+			&:nth-of-type(6) {
+				--sign-off-duration: 0.47s;
+				--sign-off-delay: 2.03s;
+				--sign-off-ease: cubic-bezier(0.3, 0, 0.35, 1);
+			}
+		}
+	}
+
+	@keyframes sign-off-draw {
+		from {
+			stroke-dashoffset: 1;
+		}
+
+		to {
+			stroke-dashoffset: 0;
+		}
+	}
+}
+
 .challenger-approaching-wrapper {
 	filter: drop-shadow(0 0 2rem #aa0022);
 }
