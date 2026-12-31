@@ -375,6 +375,11 @@
   watches:
     - date: 2021-06-24
       format: Streaming
+- title: Interstellar
+  release_year: 2014
+  watches:
+    - date: 2026-12-31
+      format: Streaming
 - title: The Internet's Own Boy
   release_year: 2014
 - title: Edge of Tomorrow
