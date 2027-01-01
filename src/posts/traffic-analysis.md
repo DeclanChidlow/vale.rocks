@@ -3,14 +3,14 @@ title: The Analytics of This Site
 description: A look at website traffic to Vale.Rocks and a general analysis of the analytics. Particularly looking at popular referrers and the variance from general web analytics.
 og_description: Nerding out on website analytics.
 pub_time: 2025-04-25
-mod_time: 2026-10-01
+mod_time: 2027-01-01
 section: Data
 standardsite_rkey: 3mn2eearnl32p
 ---
 
 I collect some anonymous analytics on Vale.Rocks. Not because I feel the need to spy on my users every move, but rather because I quite enjoy nerding out about statistics. I love being able to see what country people are showing up from, what devices they’re using, and their browsers. Being able to see view counts tick up also helps my motivation.[^1]
 
-I also find it endlessly interesting to go have a look at where people are finding my site. Sometimes I'll find that one of my posts has ended up in some obscure non-English newsletter or, at other times, on some niche forum straight out of the last century. It’s lovely being able to go down little rabbit holes inspecting such cases and to jump into discussions across the net.
+I also find it endlessly interesting to go have a look at where people are finding my site. Sometimes I'll find that one of my posts has ended up in some obscure non-English newsletter or, at other times, on some niche forum straight out of the last century. It's lovely being able to go down little rabbit holes inspecting such cases and to jump into discussions across the net.
 
 As I find work as a writer, being able to point to my website and cite view counts can be beneficial, though is a byproduct of my stat tracking rather than the reason I do it.
 
@@ -20,23 +20,50 @@ My analytics tool of choice, [GoatCounter](https://www.goatcounter.com), collect
 
 My readership is not representative of a general audience. As a byproduct of my chosen topics and most popular writings, my readership is largely technical. This is manifested in the data in multiple ways.
 
-As of August 2026, [statcounter's Browser Market Share Worldwide data](https://gs.statcounter.com/browser-market-share/) places Chrome at 69.28%, Edge at 5.39%, Safari at 15.92%, and Firefox at 2.98% market share. Vale.Rocks is at contrast to this with Chrome and Edge at 55%, Safari at 33%, and Firefox at 11%. Given that Firefox still supports [Manifest v2](/posts/everything-is-chrome#manifest-v3), it is the natural choice for adblockers. As such, it may actually be _under_-represented in this data.
+As of August 2026, [statcounter's Browser Market Share Worldwide data](https://gs.statcounter.com/browser-market-share/) places Chrome at 69.28%, Edge at 5.39%, Safari at 15.92%, and Firefox at 2.98% market share. Vale.Rocks is at contrast to this with Chrome and Edge at 56%, Safari at 33%, and Firefox at 11%. Given that Firefox still supports [Manifest v2](/posts/everything-is-chrome#manifest-v3), it is the natural choice for adblockers. As such, it may actually be _under_-represented in this data.
 
 _Going off the figure that [29.5% of people globally use adblockers](https://backlinko.com/ad-blockers-users) as of quarter 2, 2025, (a figure which [might be conservative](https://www.theregister.com/2024/03/27/america_ad_blocker/)), my statistics are possibly 30% or more larger_. Though it is likely even higher due to my technical audience, which is more likely to use adblockers and block tracking.
 
 [Plausible claims that, overall, 58% of people in tech-savy audiences block Google Analytics](https://plausible.io/blog/google-analytics-adblockers-missing-data). They consider tech-savvy audiences to mainly be Hacker News readers and Reddit users -- two of my biggest referrers. They claim that 88% of Firefox users block Google Analytics, and 82% of Linux users do as well, which are both already over-represented in my data.
 
-GoatCounter reports macOS as the most used operating system (28%), followed by iOS (26%), then Windows (21%), then Android (18%), then Linux (7%). MacOS and Linux are represented more than they are generally, but I would expect that from a technical audience. It also seems twisted people occasionally [tune in from Windows Phones](https://fedi.vale.rocks/notice/AhZNOGmyxVKCXHtW5I) and game consoles. The latter primarily due to [my writing on the topic](/posts/game-console-browsers).
+GoatCounter reports macOS as the most used operating system (29%), followed by iOS (26%), then Windows (20%), then Android (17%), then Linux (7%). MacOS and Linux are represented more than they are generally, but I would expect that from a technical audience. It also seems twisted people occasionally [tune in from Windows Phones](https://fedi.vale.rocks/notice/AhZNOGmyxVKCXHtW5I) and game consoles. The latter primarily due to [my writing on the topic](/posts/game-console-browsers).
 
 This all likely leads to _under_-representing what is already _over_-represented in my analytics -- at least as compared to a more general, less niche audience. If you'd like to attempt to extrapolate the actual values based on the above notes, you're welcome to, but I'll be presenting the data values as they come from GoatCounter even though that under-represents figures due to the reasons discussed above.
 
 By a sizable margin (~80%), most site visitors speak English, as you'd expect from a website written in English. This tends to be followed by German at around the 3-4% mark and then French and Spanish. Beyond that, there is too much flux and numbers get too small to be of much note.
 
-As you'd expect based on languages, Western countries are the biggest readers. The United States of America is in the lead at 34%. I'd assume this is in no small part due to Hacker News. The United Kingdom follows at 9% with Germany close behind at 7%. This is followed by Canada, India, the Netherlands, France, and Australia, all at 3-4%. I'd also like to extend a greeting to my small readership of tax evaders in the Cayman Islands.
+As you'd expect based on languages, Western countries are the biggest readers. The United States of America is in the lead at 35%. I'd assume this is in no small part due to Hacker News. The United Kingdom follows at 9% with Germany close behind at 7%. This is followed by Canada, the Netherlands, France, India, and Australia, all at 3-4%. I'd also like to extend a greeting to my small readership of tax evaders in the Cayman Islands.
 
 In the below lists of top referrers, alternate front-end are not counted. To keep track is too complex and never a complete task. As an example, there are _a lot_ of Hacker News front-ends. _A lot_.
 
 ## 2026
+
+I ended up on the front page of Hacker News _nine_ times this year. Not that I write to end up on Hacker News. If anything, I write in spite of ending up on Hacker News. I'm personally shocked that _Beauty in DVD Menus_ was my most read piece of 2026. Don't get me wrong, I think it was good, but I'd have expected _Web Browsers on Video Game Consoles_ if anything. I'm much prouder of that post and all the work that went into it, as well as my browser history series of posts at large. Of course, it is the nature of the internet that effort and popularity are not always correlated.
+
+As of 2026's conclusion, four of the five most viewed written works on Vale.Rocks are from 2026. I'm quite happy about that indicating a trend upwards rather than plateauing or falling.
+
+Total hits during this period: 146,227
+
+Overall, the most popular pages were:
+
+1. [Beauty in DVD Menus](/posts/dvd-menus) - 20,173 hits
+2. [Antiquated HTML Snippets and Artefacts](/posts/html-relics) - 12,853 hits
+3. [Web Browsers on Video Game Consoles](/posts/game-console-browsers) - 11,052 hits
+4. [CSS-Tricks in Limbo](/micros/20260915-0135) - 10,277 hits
+5. [Landing](/) - 8,083 hits
+6. [My HTML Boilerplate](/posts/html-boilerplate) - 6,324 hits
+7. [CSS Curiosities of the Past](/posts/css-relics) - 6,125 hits
+8. [My Opinionated CSS Reset](/posts/css-reset) - 5,088 hits
+9. [Portfolio](/portfolio) - 5,036 hits
+10. [The Death of Character in Game Console Interfaces](/posts/game-console-interfaces) - 5,015 hits
+
+Overall, the top referrers were:
+
+1. _Unknown_ - 51,046 hits
+2. [Hacker News](https://news.ycombinator.com) - 39,564 hits
+3. [Google](https://google.com) - 5,534 hits
+4. [Bluesky](https://bsky.app) - 5,335 hits
+5. [GitHub](https://github.com) - 2,497 hits
 
 ### Quarter 1
 
@@ -90,13 +117,15 @@ Top referrers:
 
 _For the quarter running from 01/07/2026 through 30/09/2026._
 
+The first time I've had a micro post among my most popular pages.
+
 Total hits during this period: 53,928
 
 Most popular pages:
 
 1. [Antiquated HTML Snippets and Artefacts](/posts/html-relics) - 12,369 hits
 2. [CSS-Tricks in Limbo](/micros/20260915-0135) - 10,084 hits
-3. [CSS Curiosities of the Past](http://vale.rocks/posts/css-relics) - 5,451 hits
+3. [CSS Curiosities of the Past](/posts/css-relics) - 5,451 hits
 4. [My HTML Boilerplate](/posts/html-boilerplate) - 5,341 hits
 5. [Landing](/) - 2,638 hits
 
@@ -107,6 +136,30 @@ Top referrers:
 3. [Bluesky](https://bsky.app) - 1,861 hits
 4. [Google](https://google.com) - 1,455 hits
 5. [Reddit](https://reddit.com) - 1,055 hits
+
+### Quarter 4
+
+_For the quarter running from 01/10/2026 through 31/12/2026._
+
+I got hit by a large amount of automated traffic throughout quarter 4. Much seemingly came from a single operation, which I can identify by [a large number of referrals from `aocr.org`](/micros/20261110-1531). Many more still came through from another source (or sources) that I haven't been able to identify. GoatCounter is typically very good at filtering out scrapers and only showing organic traffic from actual humans, but in this case I've manually removed the obviously automated page views I can identify. The total hit figure might be inflated across the whole site on the scale of tens or low hundreds as a result.
+
+Total hits during this period: 42,071
+
+Most popular pages:
+
+1. [Beauty in DVD Menus](/posts/dvd-menus) - 20,175 hits
+2. [The Interactive Guide to Unicycling](/posts/unicycle-guide) - 2,276 hits
+3. [Landing](/) - 1,946 hits
+4. [My HTML Boilerplate](/posts/html-boilerplate) - 975 hits
+5. [The Dire State of Developer Education](/posts/dire-developer-education-state) - 966 hits
+
+Top referrers:
+
+1. [Hacker News](https://news.ycombinator.com) - 16,092 hits
+2. _Unknown_ - 13,944 hits
+3. [Bluesky](https://bsky.app) - 1,388 hits
+4. [Google](https://google.com) - 937 hits
+5. [Reddit](https://reddit.com) - 514 hits
 
 ## 2025
 
