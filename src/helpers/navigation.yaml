@@ -51,13 +51,16 @@
 - title: Now
   href: /now
   footer: 14
+- title: Pulse
+  href: /pulse
+  footer: 15
 - title: Tags
   href: /tags
-  footer: 15
+  footer: 16
 - title: Tools
   href: https://tools.vale.rocks
-  footer: 16
+  footer: 17
   class: tool-footer
 - title: Sitemap
   href: /sitemap.xml
-  footer: 17
+  footer: 18

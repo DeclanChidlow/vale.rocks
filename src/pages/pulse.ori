@@ -1,5 +1,5 @@
-(pulses_data) => ({
-	title: "Pulses"
+(pulse_data) => ({
+	title: "Pulse"
 	description: "Annual posts reflecting on the year that has been and all that it has meant for me. Detailed data reflected upon and life recapped. Inclusive of forward-looking thoughts of the coming year."
 	og_description: "Annual retrospective posts."
 	stylesheet: "pages/pulse.css"
