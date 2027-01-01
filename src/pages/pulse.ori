@@ -68,7 +68,7 @@
 				</svg>
 
 				<ol id="pulses">
-					${ Tree.map(pulses_data, (pulse, key) => `
+					${ Tree.map(pulse_data, (pulse, key) => `
 						<li class="pulse">
 							${ pulse.svg_year.replace("<svg", '<svg style="view-transition-name: pulse-' + Origami.basename(key) + '-year; view-transition-class: pulse-year;"') }
 							<h2><a href="/pulse/${ Origami.basename(key) }">${ pulse.title }</a></h2>
