@@ -51,7 +51,7 @@ h6 {
 		display: none;
 	}
 
-	&:has(button) a:not(:hover) {
+	&:has(button):not(:hover, :target) a {
 		text-decoration: none;
 	}
 
@@ -99,6 +99,13 @@ h6 {
 		&:hover button,
 		&:focus-within button,
 		button:focus-visible {
+			opacity: 1;
+			pointer-events: auto;
+		}
+	}
+
+	&:target {
+		button {
 			opacity: 1;
 			pointer-events: auto;
 		}
